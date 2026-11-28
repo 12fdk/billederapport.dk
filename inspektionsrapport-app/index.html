@@ -186,7 +186,7 @@ button {
 .skip-link {
   position: fixed;
   left: 0;
-  top: -40px;
+  top: -64px;
   background: var(--ink);
   color: var(--paper);
   padding: 0.5rem 0.75rem;
@@ -434,7 +434,7 @@ button {
 
 /* ---------- Breadcrumbs ---------- */
 .crumbs {
-  padding: 1rem 0 0;
+  padding-top: 1rem;
   font-size: 0.875rem;
   color: var(--text-muted);
 }
@@ -720,6 +720,10 @@ button {
   font-feature-settings: 'tnum' 1, 'cv11', 'ss01', 'ss03';
 }
 .mock-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
   margin-top: auto;
   height: 42px;
   border: none;
@@ -1326,7 +1330,7 @@ button {
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
           "primaryImageOfPage": "https://billederapport.dk/assets/og/og-inspektionsrapport-app.png",
-          "dateModified": "2026-11-16",
+          "dateModified": "2026-11-28",
           "breadcrumb": { "@id": "https://billederapport.dk/inspektionsrapport-app/#breadcrumb" }
         },
         {
@@ -2040,7 +2044,7 @@ button {
                 konkurrent i din egen branche.
               </li>
               <li>
-                <strong>Også til tilsyn og skader.</strong> Samme app laver <a href="/byggetilsyn-app/">byggetilsyn</a> og <a href="/skadesrapport-app/">skadesrapporter</a> — én pris for det hele.
+                <strong>Også til flyttesyn, runderinger og skader.</strong> Samme app laver <a href="/fraflytningsrapport-app/">ind- og fraflytningsrapporter</a>, <a href="/ejendomsservice-rapport/">runderinger for ejendomsservice</a>, <a href="/legepladsinspektion-app/">legepladsinspektion</a> og <a href="/skadesrapport-app/">skadesrapporter</a> — én pris for det hele.
               </li>
             </ul>
           </div>
@@ -2250,13 +2254,14 @@ button {
 
         <nav class="footer-col" aria-label="Løsninger">
           <h3>Løsninger</h3>
-          <a href="/skadesrapport-app/">Skadesrapport-app</a>
           <a href="/servicerapport-app/">Servicerapport-app</a>
           <a href="/ks-dokumentation/">KS-dokumentation</a>
-          <a href="/rottespaerre-servicerapport/">Rottespærre-service</a>
-          <a href="/inspektionsrapport-app/" aria-current="page">Inspektionsrapport-app</a>
+          <a href="/fraflytningsrapport-app/">Fraflytningsrapport</a>
+          <a href="/afleveringsforretning-app/">Afleveringsforretning</a>
+          <a href="/skadesrapport-app/">Skadesrapport-app</a>
           <a href="/byggetilsyn-app/">Byggetilsyn-app</a>
-          <a href="/fotodokumentation-haandvaerker/">Fotodokumentation</a>
+          <a href="/inspektionsrapport-app/" aria-current="page">Inspektionsrapport-app</a>
+          <a href="/loesninger/">Alle løsninger →</a>
         </nav>
       </div>
 

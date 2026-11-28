@@ -161,6 +161,7 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 ### Footer
 - `--surface-2` background, four columns above `680px` (brand col is `1.4fr`, then three `1fr` link cols: App, Produkt, Løsninger).
 - Brand column carries the legal identity (`.footer-org`): "12F ApS · CVR 45362957", the address and `mailto:support@billederapport.dk`. Keep this on every page.
+- The "Løsninger" column lists the main use-case pages plus "Alle løsninger →" (`/loesninger/`, the hub that links every use-case page). Add new use-case pages to the hub, not to the footer.
 - Footer-bottom band separated by a border, `0.825rem` text — copyright + "Bygget af [12F.dk](https://www.12f.dk/)" credit left; Privatlivspolitik · Handelsbetingelser · "Hostet i EU · GDPR-venlig" right.
 
 ## Iconography
@@ -324,6 +325,7 @@ Conversion tracking is declarative via `data-umami-event` (+ `data-umami-event-*
 | `open-app-click` | `placement`: `cta-bottom` \| `footer` | Links to the app root |
 | `report-preview-click` | `placement`: `hero` | Hero ghost CTA anchoring to `#rapport` |
 | `report-pdf-download` | — | The example-report PDF button |
+| `template-view-click` | `placement`: `hero` | Ghost CTA on the skabelon pages anchoring to `#skabelon` |
 | `device-toggle` | `device`: `mobile` \| `tablet` \| `desktop` | Screenshot gallery toggle |
 | `faq-open` | `question`: the question text | Every `.faq-item` (scripted) |
 

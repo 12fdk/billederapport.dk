@@ -225,3 +225,55 @@ Til byggeledere, tilsynsfolk og bygherrerådgivere. Tilsyn pr. fag og etape, man
 ### Fotodokumentation til håndværkere — <https://billederapport.dk/fotodokumentation-haandvaerker/>
 
 Til håndværkere og servicemontører i alle fag (VVS, el, tømrer, murer, maler, kloak, tag). Før/efter-billeder af udført arbejde med tidsstempel, to linjers note, og en pæn PDF med firmaets logo som kvittering til kunden — færdig før bilen starter. Anmeldelses-link og QR-kode i bunden af hver rapport gør tilfredse kunder til anmeldelser. Ingen aften-administration.
+
+### Afleveringsforretning-app — <https://billederapport.dk/afleveringsforretning-app/>
+
+Til entreprenører, håndværkere og bygherrerådgivere. Mangelliste ved afleveringsforretningen med foto, pil og tidsstempel pr. mangel, placering, prioritet, frist og ansvarlig, og status fra ny over i gang til løst. Én branded PDF sendes til bygherre, entreprenør og rådgiver i samme afsendelse, og hele forløbet – aflevering, afhjælpning, 1-års og 5-års eftersyn – ligger samlet pr. kunde. Siden forklarer, hvad en afleveringsprotokol skal indeholde efter AB 18 § 46, og fristerne i §§ 44, 45, 56, 57 og 58 (ABT 18: §§ 42–44 og 54–56). Ingen digital underskrift: protokollen underskrives på papir, og PDF'en mailes til parterne. Virker offline.
+
+### Sikkerhedsrunde-app — <https://billederapport.dk/sikkerhedsrunde-app/>
+
+Til byggeledere, arbejdsmiljøkoordinatorer og entreprenører. Sikkerhedsrunderinger på byggepladsen med egen tjekliste (ok/bemærkning/fejl, foto krævet ved fejl), fund med foto, placering, prioritet, frist og ansvarlig – også en underentreprenør skrevet ind som fritekst – og én branded PDF til entreprenørerne fra pladsen. Siden opsummerer bekendtgørelsen om bygherrens pligter: koordinator ved to eller flere arbejdsgivere (§ 4), PSS på store byggepladser eller ved særligt farligt arbejde (§ 10), sikkerhedsmøder (§ 16) og sikkerhedsrunderinger mindst hver 14. dag på store byggepladser med flere end 10 personer (§ 19). Billederapport erstatter ikke PSS'en. Virker offline.
+
+### Dokumentation for elinstallatører — <https://billederapport.dk/elinstallatoer-dokumentation/>
+
+Til elinstallatører, elektrikere og serviceafdelinger. Billeder af tavler, føringer og samlinger, før de lukkes inde, med indbrændt tidsstempel og bevaret original, egne tjeklister til slutkontrol og felter til installation, montør og opgave. Kunden får en branded PDF fra adressen, og rapporten kan gemmes som bilag i virksomhedens KLS. Siden forklarer KLS-bekendtgørelsens krav (nr. 725/2024, bilag 1, pkt. III, nr. 1) om dokumentation for slutkontrol og opbevaring i 5 år. Billederapport erstatter ikke elinstallationsrapporten i huseftersynsordningen, verifikationsrapporteringen eller jeres KLS. Virker offline.
+
+### Fraflytningsrapport-app — <https://billederapport.dk/fraflytningsrapport-app/>
+
+Til private udlejere, ejendomsadministratorer og boligselskaber. "Fraflytningsrapporten er klar, før du låser døren." Gå lejligheden igennem rum for rum ved ind- eller fraflytningssynet med egen skabelon, sæt status (OK, bemærkning, fejl) på hvert punkt, tag billeder med indbrændt tidsstempel, og send rapporten som branded PDF på mail til lejeren, mens I står i boligen. Siden opsummerer lejelovens regler: udlejere med mere end én beboelseslejlighed skal holde ind- og fraflytningssyn (§ 90 og § 187, stk. 3), rapporten udleveres ved synet eller sendes senest 2 uger efter, og ellers bortfalder kravet på istandsættelse. Appen har ikke digital underskrift — PDF'en sendes på mail ved synet. Virker offline.
+
+### Ejendomsservice-rapport — <https://billederapport.dk/ejendomsservice-rapport/>
+
+Til viceværter, ejendomsservicefirmaer og driftsfolk. "Hele runderingen dokumenteret — med billede af hver fejl." Gå trappeopgange, kældre, tekniske rum og udearealer efter samme tjekliste hver gang, fotografér fejl med pile og indbrændt tidsstempel, og giv hver fejl prioritet, status (ny, i gang, løst), placering, frist og en ansvarlig. Rapporten sendes som branded PDF til administrator og bestyrelse i samme afsendelse. Siden forklarer, hvad en runderingsrapport bør indeholde, og kobler det til udlejers vedligeholdelsespligt i lejelovens § 112 og vedligeholdelsesplanen i § 113. Historik pr. ejendom; virker offline i kældre og varmecentraler.
+
+### Tagrapport-app — <https://billederapport.dk/tagrapport-app/>
+
+Til tagdækkere, blikkenslagere og taginspektører. "Tagrapporten er færdig, før stigen er pakket." Egen tjekliste til tagflade, rygning, inddækninger, skot- og tagrender, undertag og tagrum, med status ok/bemærkning/fejl pr. punkt. Billeder tages med telefonen eller vælges flere ad gangen fra kamerarullen, så billeder fra lift, drone eller et andet kamera kan lægges ind og markeres med pile og cirkler. Fund får prioritet og placering, og tagrapporten sendes som branded PDF til boligejer, administrator eller forsikringsselskab i samme afsendelse. Virker offline i tagrummet. Siden forklarer, hvad en tagrapport bør indeholde, og at den ikke er huseftersynsordningens tilstandsrapport.
+
+### Kvalitetskontrol af rengøring — <https://billederapport.dk/rengoering-kvalitetskontrol/>
+
+Til rengøringsfirmaer, serviceledere og facility managers. "Kvalitetskontrol af rengøring, dokumenteret lokale for lokale." Jeres egen kontrolliste pr. kunde som skabelon, status pr. punkt med krav om billede ved fejl, billeder af afvigelser med indbrændt tidsstempel, og afvigelser med prioritet, frist og ansvarlig. Kontrolrapporten sendes som branded PDF til kundens kontaktperson og egen serviceleder. Siden forklarer DS/INSTA 800-1:2018 (visuel kontrol, fire objektgrupper, to urenhedsgrupper, kvalitetsniveau 1–5 og stikprøver) og siger klart, at appen ikke udvælger stikprøver eller beregner kvalitetsniveauer, men kan rumme en kontrolliste bygget efter standarden.
+
+### Legepladsinspektion-app — <https://billederapport.dk/legepladsinspektion-app/>
+
+Til kommuner, daginstitutioner, skoler, boligforeninger og legepladsinspektører. Én skabelon pr. inspektionstype (rutinemæssig visuel inspektion, driftsinspektion, årlig hovedinspektion), status pr. punkt med krav om billede ved fejl, og fund med prioritet, frist og ansvarlig. Rapporten sendes som branded PDF til institution, driftsafdeling eller boligforening. Siden forklarer reglerne: BR18 kapitel 16 (§§ 358–367), vejledningen til § 367 (visuel inspektion dagligt, ugentligt eller efter behov, driftsinspektion hver 1–3 måned, årlig hovedinspektion ved certificeret legepladsinspektør eller anden kompetent person), DS/EN 1176 og DS/EN 1177 (§ 359) og DS/EN 1176-7 (§ 367, stk. 2). Billederapport giver ingen certificering og sender ikke påmindelser om næste inspektion.
+
+### Varmepumpe-servicerapport — <https://billederapport.dk/varmepumpe-servicerapport/>
+
+Til serviceteknikere og kølemontører på varmepumper (luft/vand, luft/luft, jordvarme) og ventilation. "Varmepumpe-servicerapporten er færdig, før du pakker værktøjet." Fast skabelon pr. anlægstype med status ok/bemærkning/fejl, felter til tryk, temperaturer, kølemiddeltype og fyldning, billeder af udedel og teknikrum, fund med prioritet og frist, og en PDF med firmaets logo til kunden fra stedet. Siden forklarer også F-gasforordningen (EU) 2024/573: lækagekontrol fra 5 ton CO2-ækvivalenter (artikel 5), fortegnelser i mindst 5 år (artikel 7) og autorisation (artikel 10, i Danmark via KMO for Miljøstyrelsen indtil FAUE overtager 1. januar 2027). Billederapport er dokumentationsværktøjet og erstatter ikke autorisation.
+
+### Brandeftersyn-rapport — <https://billederapport.dk/brandeftersyn-rapport/>
+
+Til brandtekniske serviceteknikere, viceværter og driftsansvarlige, der går eftersyn og egenkontrol af håndildslukkere, flugtveje, flugtvejs- og panikbelysning, røgalarmer og ABA-anlæg. "Brandeftersynet dokumenteret, mens du går runden." Skabelon bygget efter bygningens DKV-plan, status ok/bemærkning/fejl med påkrævet billede ved fejl, fund med prioritet, frist og ansvarlig, og en PDF til ejer og driftsansvarlig, der låses, så den kan findes frem uændret til loggen. Siden opsummerer BR18 §§ 139–141 og vejledningen til kapitel 5, kapitel 7: log der kan føres mindst 5 år tilbage og minimumsterminer for de enkelte installationer. Billederapport erstatter ikke certificerede eftersyn, akkrediteret funktionsafprøvning eller en serviceaftale med et godkendt firma.
+
+### Servicerapport-skabelon — <https://billederapport.dk/servicerapport-skabelon/>
+
+Gratis servicerapport skabelon, der kan printes direkte fra siden. "En servicerapport skal vise, hvad der er serviceret, hvad der er fundet, og hvad kunden skal gøre nu." Skabelonen har ni afsnit: sagsoplysninger, anlæg (fabrikat, serienummer, placering), tilstand ved ankomst, udført service med status OK/bemærkning/fejl pr. punkt, målinger, kølemiddel (til anlæg, der skal lækagekontrolleres efter F-gasforordningen (EU) 2024/573, art. 5 og 7), udskiftede dele, fund og anbefalinger med prioritet samt afslutning. De samme punkter kan lægges ind som fælles skabelon i Billederapport, hvor hvert punkt får status, fritekst, hjælpetekst og krav om foto ved fejl, og rapporten sendes som branded PDF fra stedet.
+
+### KS-skabelon — <https://billederapport.dk/ks-skabelon/>
+
+Gratis KS-skema (kvalitetssikring), der kan printes direkte fra siden. "Et KS-skema dokumenterer, at arbejdet er kontrolleret, mens det blev udført." Skemaet har sagsoplysninger, modtagekontrol ved hver leverance, udførelseskontrol (proceskontrol) med omfang og metode, slutkontrol pr. rum/facade og en afvigelsesliste, plus eksempler på kontrolpunkter for tømrer, murer, VVS og maler. Siden forklarer kort AB 18 (§ 2 stk. 6, § 12 stk. 1, § 21 stk. 1), bekendtgørelsen om kvalitet, OPP og totaløkonomi i offentligt byggeri og KLS-kravene til slutkontrol for autoriserede el-, vvs- og kloakvirksomheder. Samme punkter kan bruges som fælles KS-skabelon pr. fag i Billederapport, med foto før der lukkes og afvigelser som fund med ansvarlig og frist.
+
+### Alle løsninger — <https://billederapport.dk/loesninger/>
+
+Oversigt over alle use-case sider, grupperet i byggeri og håndværk, service og vedligehold, samt ejendom, inspektion og skader.
