@@ -151,6 +151,10 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 - No card chrome — just `filter: drop-shadow(...)` on `.shot-img` so the shadow follows the rounded device outline. The framed PNGs carry the visual weight.
 - Source PNGs live in the app repo under `tests/screenshots/output-framed/{iphone-16-pro,ipad-pro,desktop}/…`. Pre-resize new ones to **500 / 1200 / 1800 px** wide respectively (mobile is small enough that 500 px stays crisp at 2×; tablet and desktop need the larger sources so retina displays don't blur the upscaled frame). Encode AVIF (q=65) + WebP (q=85). Keep per-form-factor weight under ~400 KB per format.
 
+### Skabelon download (`.tpl-download`)
+- Sits directly above the `.tpl-sheet` on every skabelon page: one `.btn-primary` "Download som Word" (inline download icon) and a muted `.tpl-download-note` under it. Hidden in print (`.tpl-noprint`).
+- Links to `assets/skabeloner/<slug>.docx`, generated from the page's own sheet by `scripts/build-docx-templates.py` (`make templates-docx`). Re-run it whenever a sheet changes, and add new skabelon pages to its `PAGES` map.
+
 ### FAQ
 - `<details>` / `<summary>` per item, no JS toggles. Sits in a `.section-alt` background so the white `--surface` items pop.
 - Chevron rotates 180° on `[open]`, color shifts to `--accent-text`. Open state tints the border and upgrades to `--shadow`.
@@ -328,6 +332,7 @@ Conversion tracking is declarative via `data-umami-event` (+ `data-umami-event-*
 | `report-preview-click` | `placement`: `hero` | Hero ghost CTA anchoring to `#rapport` |
 | `report-pdf-download` | — | The example-report PDF button |
 | `template-view-click` | `placement`: `hero` | Ghost CTA on the skabelon pages anchoring to `#skabelon` |
+| `template-download` | `template`: the page slug (e.g. `mangelliste-skabelon`) | "Download som Word" button above each skabelon sheet |
 | `device-toggle` | `device`: `mobile` \| `tablet` \| `desktop` | Screenshot gallery toggle |
 | `faq-open` | `question`: the question text | Every `.faq-item` (scripted) |
 
