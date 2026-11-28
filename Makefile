@@ -4,7 +4,7 @@ APP_REPO ?= ../app.billederapport.dk
 APP_FRAMED_DIR ?= $(APP_REPO)/sites/app/tests/screenshots/output-framed
 APP_REPORT_PDF ?= $(APP_REPO)/sites/app/tests/screenshots/demo-report/output/Rottespaerre_servicekontrol_Sokrogvej_7.pdf
 
-.PHONY: help import-screenshots import-report-pdf serve
+.PHONY: help import-screenshots import-report-pdf templates-docx serve
 
 help:
 	@echo "Targets:"
@@ -14,6 +14,8 @@ help:
 	@echo "  make import-report-pdf   Render the demo PDF report into AVIF + WebP page previews"
 	@echo "                           and copy the source PDF into assets/report/."
 	@echo "                           Override source with APP_REPORT_PDF=… or APP_REPO=…"
+	@echo "  make templates-docx     Rebuild the editable Word downloads in assets/skabeloner/"
+	@echo "                           from each skabelon page's template sheet."
 	@echo "  make serve               Serve the site at http://localhost:4000"
 
 # Pull the latest framed screenshots from the sibling app repo and re-encode
@@ -45,3 +47,8 @@ import-report-pdf:
 serve:
 	@echo "→ http://localhost:4000"
 	@python3 -m http.server 4000
+
+# Rebuild the Word (.docx) downloads from the template sheets on the skabelon
+# pages. Run after editing any sheet.
+templates-docx:
+	uv run -q --with python-docx --with beautifulsoup4 python scripts/build-docx-templates.py

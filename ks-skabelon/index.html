@@ -1501,6 +1501,19 @@ button {
 }
 .tpl-answer a,
 .tpl-notes a,
+.tpl-download {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+.tpl-download-note {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
 .tpl-print-hint a {
   color: var(--accent-text);
   text-decoration: none;
@@ -2050,6 +2063,32 @@ button {
             </p>
           </div>
 
+          <div class="tpl-download tpl-noprint">
+
+            <a
+
+              class="btn btn-primary"
+
+              href="/assets/skabeloner/ks-skabelon.docx"
+
+              download
+
+              data-umami-event="template-download"
+
+              data-umami-event-template="ks-skabelon"
+
+            >
+
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+
+              Download som Word
+
+            </a>
+
+            <p class="tpl-download-note">Gratis · kan redigeres i Word, Google Docs og Pages</p>
+
+          </div>
+
           <article class="tpl-sheet" aria-labelledby="tpl-title">
             <header class="tpl-sheet-head">
               <p class="tpl-sheet-title" id="tpl-title">KS-skema</p>
@@ -2188,7 +2227,7 @@ button {
           </article>
 
           <p class="tpl-print-hint tpl-noprint">
-            Udskriv med Ctrl+P (Cmd+P på Mac), så kommer kun KS-skemaet med på papiret.
+            Udskriv med Ctrl+P (Cmd+P på Mac), så kommer kun KS-skemaet med på papiret. Vil du tilpasse den, så hent Word-filen øverst.
           </p>
 
           <div class="tpl-notes tpl-noprint">
