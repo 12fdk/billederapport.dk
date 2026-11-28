@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#0E1520" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Fotorapport-app til håndværkere og inspektører | Billederapport</title>
+    <title>Fotorapport-app til håndværkere | Billederapport</title>
     <meta name="description" content="Slut med at samle billeder og skrive rapporter om aftenen. Lav fotorapporten færdig på telefonen hos kunden — også uden dækning. Dansk, GDPR og data i EU." />
 
     <meta property="og:type" content="website" />
@@ -1161,6 +1161,11 @@ button {
 }
 
 /* ---------- Motion ---------- */
+
+/* Layout fixes: 3-up features/steps, hero card clear of the mock CTA */
+@media (min-width: 720px) {
+  .steps { grid-template-columns: repeat(3, 1fr); }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

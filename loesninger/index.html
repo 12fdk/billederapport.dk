@@ -17,12 +17,12 @@
       property="og:description"
       content="Se hvordan Billederapport bruges til servicerapporter, KS, fraflytningsrapporter, afleveringer, eftersyn og skader. Én app, én pris: 199 kr/md for hele firmaet."
     />
-    <meta property="og:image" content="https://billederapport.dk/assets/og/og-card.png" />
+    <meta property="og:image" content="https://billederapport.dk/assets/og/og-loesninger.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:url" content="https://billederapport.dk/loesninger/" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://billederapport.dk/assets/og/og-card.png" />
+    <meta name="twitter:image" content="https://billederapport.dk/assets/og/og-loesninger.png" />
 
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/assets/logo/logo-color.svg" media="(prefers-color-scheme: light)" />
@@ -1170,6 +1170,35 @@ button {
 }
 
 /* ---------- Motion ---------- */
+
+/* Let the hero gradient run up behind the breadcrumbs (no seam under them) */
+.crumbs { position: relative; z-index: 1; }
+.crumbs + .hero { margin-top: -40px; padding-top: calc(clamp(2rem, 4vw, 3.5rem) + 40px); }
+/* Hero mock polish: visible bezel in dark mode, annotation clear of the timestamp, inert mock, even CTAs */
+.hero-visual { pointer-events: none; }
+@media (prefers-color-scheme: dark) {
+  .phone { box-shadow: 0 0 0 1px var(--dark-border), 0 0 0 2px rgba(255, 255, 255, 0.04) inset, 0 30px 80px rgba(0, 0, 0, 0.45); }
+}
+@media (max-width: 480px) {
+  .photo-anno-circle { top: 12%; width: 44px; height: 44px; }
+  .hero .cta-row .btn { width: 100%; }
+}
+/* Layout fixes: 3-up features/steps, hero card clear of the mock CTA */
+.hero-card-sub { white-space: nowrap; }
+@media (min-width: 900px) {
+  .hero-card {
+    top: -6%;
+    right: -4%;
+    bottom: auto;
+    left: auto;
+  }
+}
+@media (min-width: 860px) {
+  .feature-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 720px) {
+  .steps { grid-template-columns: repeat(3, 1fr); }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -1502,15 +1531,11 @@ button {
       @media (min-width: 960px) { .solution-grid > .solution { flex-basis: calc((100% - 32px) / 3); } }
       a.solution { display: flex; flex-direction: column; color: inherit; text-decoration: none; }
       a.solution .solution-more { margin-top: auto; padding-top: 12px; }
-      .hub-hero h1, .section-head h2, a.solution h3 { text-wrap: balance; }
-      .hub-hero .cta-row { margin-top: 24px; }
+      .section-head h2, a.solution h3 { text-wrap: balance; }
       a.solution h3 { color: var(--text); }
       a.solution:hover h3 { color: var(--accent-text); }
       a.solution:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--ring); }
       .solution-more { display: inline-block; font-size: 0.9rem; font-weight: 600; color: var(--accent-text); }
-      .hub-hero { padding-block: 64px 48px; text-align: center; }
-      .hub-hero h1 { max-width: 20ch; margin-inline: auto; }
-      .hub-hero .lede { max-width: 52ch; margin: 16px auto 0; }
     </style>
   </head>
   <body>
@@ -1558,24 +1583,152 @@ button {
         </ol>
       </nav>
 
-      <section class="hub-hero">
-        <div class="container">
-          <p class="eyebrow">Løsninger</p>
-          <h1>Fotorapporter til alle fag og opgaver</h1>
-          <p class="lede">
-            Samme app til service, KS, eftersyn, flyttesyn og skader. Lav en
-            skabelon til jeres opgave, tag billederne på stedet, og send en
-            PDF med jeres logo, inden I kører videre.
-          </p>
-          <div class="cta-row cta-row-centered">
-            <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="hero">
-              Prøv gratis i 14 dage
-            </a>
-            <a class="btn btn-ghost btn-lg" href="/#rapport" data-umami-event="report-preview-click" data-umami-event-placement="hero">
-              Se eksempel-rapporten
-            </a>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Byggeri · Service · Ejendom · Skader</p>
+            <h1>
+              Fotorapporter til alle fag
+              <span class="accent">og opgaver.</span>
+            </h1>
+            <p class="lede">
+              Samme app til service, KS, eftersyn, flyttesyn og skader. Lav en
+              skabelon til jeres opgave, tag billederne på stedet, og send en
+              PDF med jeres logo, inden I kører videre.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="hero">
+                Prøv gratis i 14 dage
+              </a>
+              <a class="btn btn-ghost btn-lg" href="/#rapport" data-umami-event="report-preview-click" data-umami-event-placement="hero">
+                Se eksempel-rapporten
+              </a>
+            </div>
+            <p class="hero-price"><span class="hero-price-item"><strong>199 kr/md</strong> <span class="hero-price-vat">ekskl. moms</span></span> · <span class="hero-price-item">ubegrænset antal brugere</span> · <span class="hero-price-item">14 dage gratis, intet kreditkort</span></p>
+
+            <ul class="trust-points" aria-label="Fordele">
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18">
+                  <path
+                    d="M4 10.5l4 4 8-9"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Egne skabeloner til hver opgave
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18">
+                  <path
+                    d="M4 10.5l4 4 8-9"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Virker uden dækning
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18">
+                  <path
+                    d="M4 10.5l4 4 8-9"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.25"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Én pris for hele firmaet
+              </li>
+            </ul>
           </div>
-          <p class="hero-price"><span class="hero-price-item"><strong>199 kr/md</strong> <span class="hero-price-vat">ekskl. moms</span></span> · <span class="hero-price-item">ubegrænset antal brugere</span> · <span class="hero-price-item">14 dage gratis, intet kreditkort</span></p>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="mock-header">
+                  <span class="mock-dot"></span>
+                  <span class="mock-title">Ny rapport</span>
+                  <span class="mock-badge">Skabelon</span>
+                </div>
+                <div class="mock-section-title">Vælg skabelon</div>
+                <div class="mock-row">
+                  <span class="mock-label">Servicerapport</span>
+                  <span class="mock-value">Varmepumpe</span>
+                </div>
+                <div class="mock-row">
+                  <span class="mock-label">KS-skema</span>
+                  <span class="mock-value">Tømrer</span>
+                </div>
+                <div class="mock-row">
+                  <span class="mock-label">Fraflytningssyn</span>
+                  <span class="mock-value">Rum for rum</span>
+                </div>
+                <div class="mock-row">
+                  <span class="mock-label">Brandeftersyn</span>
+                  <span class="mock-value">Egenkontrol</span>
+                </div>
+
+                <div class="mock-photo">
+                  <div class="photo-anno photo-anno-circle"></div>
+                  <div class="photo-anno photo-anno-arrow">
+                    <svg viewBox="0 0 60 60" width="60" height="60" aria-hidden="true">
+                      <path
+                        d="M6 54 L48 12"
+                        stroke="#E8833A"
+                        stroke-width="4"
+                        stroke-linecap="round"
+                        fill="none"
+                      />
+                      <path
+                        d="M48 12 L36 14 M48 12 L46 24"
+                        stroke="#E8833A"
+                        stroke-width="4"
+                        stroke-linecap="round"
+                        fill="none"
+                      />
+                    </svg>
+                  </div>
+                  <span class="photo-timestamp">16-07-2026 · 10:42</span>
+                </div>
+
+                <div class="mock-cta">Start rapport</div>
+              </div>
+            </div>
+
+            <div class="hero-card">
+              <div class="hero-card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path
+                    d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M14 3v5h5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="hero-card-title">PDF sendt til kunden</div>
+                <div class="hero-card-sub">med jeres logo og billeder</div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

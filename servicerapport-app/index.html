@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#0E1520" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Servicerapport-app til service og vedligehold | Billederapport</title>
+    <title>Servicerapport til service og vedligehold | Billederapport</title>
     <meta name="description" content="Servicerapport-app til serviceteknikere. Udfyld tjeklisten, tag billeder og send en branded PDF til kunden, inden du kører videre. Virker offline." />
 
     <meta property="og:type" content="website" />
@@ -1170,6 +1170,35 @@ button {
 }
 
 /* ---------- Motion ---------- */
+
+/* Let the hero gradient run up behind the breadcrumbs (no seam under them) */
+.crumbs { position: relative; z-index: 1; }
+.crumbs + .hero { margin-top: -40px; padding-top: calc(clamp(2rem, 4vw, 3.5rem) + 40px); }
+/* Hero mock polish: visible bezel in dark mode, annotation clear of the timestamp, inert mock, even CTAs */
+.hero-visual { pointer-events: none; }
+@media (prefers-color-scheme: dark) {
+  .phone { box-shadow: 0 0 0 1px var(--dark-border), 0 0 0 2px rgba(255, 255, 255, 0.04) inset, 0 30px 80px rgba(0, 0, 0, 0.45); }
+}
+@media (max-width: 480px) {
+  .photo-anno-circle { top: 12%; width: 44px; height: 44px; }
+  .hero .cta-row .btn { width: 100%; }
+}
+/* Layout fixes: 3-up features/steps, hero card clear of the mock CTA */
+.hero-card-sub { white-space: nowrap; }
+@media (min-width: 900px) {
+  .hero-card {
+    top: -6%;
+    right: -4%;
+    bottom: auto;
+    left: auto;
+  }
+}
+@media (min-width: 860px) {
+  .feature-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 720px) {
+  .steps { grid-template-columns: repeat(3, 1fr); }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
