@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#0E1520" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Fotorapport-app til håndværkere og inspektører | Billederapport</title>
+    <title>Fotorapport-app til håndværkere | Billederapport</title>
     <meta name="description" content="Slut med at samle billeder og skrive rapporter om aftenen. Lav fotorapporten færdig på telefonen hos kunden — også uden dækning. Dansk, GDPR og data i EU." />
 
     <meta property="og:type" content="website" />
@@ -186,7 +186,7 @@ button {
 .skip-link {
   position: fixed;
   left: 0;
-  top: -40px;
+  top: -64px;
   background: var(--ink);
   color: var(--paper);
   padding: 0.5rem 0.75rem;
@@ -1161,6 +1161,11 @@ button {
 }
 
 /* ---------- Motion ---------- */
+
+/* Layout fixes: 3-up features/steps, hero card clear of the mock CTA */
+@media (min-width: 720px) {
+  .steps { grid-template-columns: repeat(3, 1fr); }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -1293,7 +1298,7 @@ button {
           "name": "Fotorapport-app til håndværkere og inspektører",
           "description": "Slut med at samle billeder og skrive rapporter om aftenen. Lav fotorapporten færdig på telefonen hos kunden — også uden dækning. Dansk, GDPR og data i EU.",
           "inLanguage": "da-DK",
-          "dateModified": "2026-11-16",
+          "dateModified": "2026-11-28",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
           "primaryImageOfPage": "https://billederapport.dk/assets/og/og-card.png"
@@ -1795,6 +1800,19 @@ button {
                 />
               </svg>
               Rådgivning &amp; tilsyn
+            </a></li>
+            <li><a href="/loesninger/" aria-label="Se alle løsninger til fag og opgaver">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <path
+                  d="M5 12h14M13 6l6 6-6 6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              Alle løsninger
             </a></li>
           </ul>
         </div>
@@ -2946,13 +2964,14 @@ button {
 
         <nav class="footer-col" aria-label="Løsninger">
           <h3>Løsninger</h3>
-          <a href="/skadesrapport-app/">Skadesrapport-app</a>
           <a href="/servicerapport-app/">Servicerapport-app</a>
           <a href="/ks-dokumentation/">KS-dokumentation</a>
-          <a href="/rottespaerre-servicerapport/">Rottespærre-service</a>
-          <a href="/inspektionsrapport-app/">Inspektionsrapport-app</a>
+          <a href="/fraflytningsrapport-app/">Fraflytningsrapport</a>
+          <a href="/afleveringsforretning-app/">Afleveringsforretning</a>
+          <a href="/skadesrapport-app/">Skadesrapport-app</a>
           <a href="/byggetilsyn-app/">Byggetilsyn-app</a>
-          <a href="/fotodokumentation-haandvaerker/">Fotodokumentation</a>
+          <a href="/inspektionsrapport-app/">Inspektionsrapport-app</a>
+          <a href="/loesninger/">Alle løsninger →</a>
         </nav>
       </div>
 

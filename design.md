@@ -110,6 +110,7 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 - The image is eager + `fetchpriority="high"` because it's the LCP element. Source PNGs (1350×2760, ~500 KB each) are pre-resized to 720px wide and encoded as AVIF (~26 KB) and WebP (~40 KB).
 - `.hero-price` sits directly under the hero `.cta-row` on `/` and every vertical page: one quiet line (`0.9rem`, `--text-muted`) with the price, users and trial — "**199 kr/md** ekskl. moms · ubegrænset antal brugere · 14 dage gratis, intet kreditkort". The price is a `strong` in `--text`; "ekskl. moms" is `.hero-price-vat` (`0.8rem`). Each fact is a `.hero-price-item` (`white-space: nowrap`) so the line only wraps between facts. Keep the facts identical to the pricing card and FAQ.
 - Trust points: bullet list with accent checkmark SVGs.
+- Vertical pages: the floating `.hero-card` sits top-right of the phone (over the status-bar area) from `900px`, so it covers neither the mock CTA nor the photo annotation; below `900px` it sits bottom-left. The mock is inert (`pointer-events: none`). The hero background runs up behind the breadcrumbs (`.crumbs + .hero` pulls up 40px), so there is no seam under them.
 
 ### Phone screenshot (`.phone`)
 - Container for a single framed iPhone screenshot in the hero. Just a `<picture>` wrapper — no chassis or notch in CSS; the frame is baked into the source PNG.
@@ -121,11 +122,12 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 - Inline list of categories (Ejendom, Skader & forsikring, Byggeri, Service, Rådgivning) with accent-stroked icons.
 
 ### Feature cards (`.feature`)
-- 3-up grid above ~860px, `auto-fit minmax(260px, 1fr)`.
+- 3-up grid above 860px (`repeat(3, 1fr)`) on pages with six cards; `auto-fit minmax(260px, 1fr)` below. The front page's eight cards stay on `auto-fit` (4 + 4).
 - Padding `1.5rem`, radius `--radius-lg`, 44×44 accent-soft icon tile with `--accent-strong` stroke.
 - Hover: `translateY(-2px)`, gain `--shadow`, border tints toward accent (`color-mix(... --accent 30%, --border)`).
 
 ### Steps (`.step`)
+- 3-up from `720px` (`repeat(3, 1fr)`), stacked below.
 - Numbered circle badge (`--ink` background, paper text; flips to accent in dark mode) anchored at top-left, overlapping the card by 16px.
 - Same card chrome as features.
 
@@ -161,6 +163,7 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 ### Footer
 - `--surface-2` background, four columns above `680px` (brand col is `1.4fr`, then three `1fr` link cols: App, Produkt, Løsninger).
 - Brand column carries the legal identity (`.footer-org`): "12F ApS · CVR 45362957", the address and `mailto:support@billederapport.dk`. Keep this on every page.
+- The "Løsninger" column lists the main use-case pages plus "Alle løsninger →" (`/loesninger/`, the hub that links every use-case page). Add new use-case pages to the hub, not to the footer.
 - Footer-bottom band separated by a border, `0.825rem` text — copyright + "Bygget af [12F.dk](https://www.12f.dk/)" credit left; Privatlivspolitik · Handelsbetingelser · "Hostet i EU · GDPR-venlig" right.
 
 ## Iconography
@@ -173,7 +176,7 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 
 - **Logos:** `assets/logo/logo-color.svg` for light, `assets/logo/logo-dark.svg` for dark. Both 36×36 in nav, 28×28 in footer.
 - **Favicon:** `/favicon.ico` (multi-size), 32px PNG and Apple touch icon (180px) for iOS install.
-- **OG cards:** `assets/og/og-card.png` (front page + legal), 1200×630, plus one `og-<slug>.png` per vertical page — captured from the page's own hero at a 1200×646 viewport, center-cropped to 1200×630 (headless browser screenshot). Recapture a page's card when its hero changes.
+- **OG cards:** `assets/og/og-card.png` (front page + legal), 1200×630, plus one `og-<slug>.png` per vertical page and `og-loesninger.png` for the hub — captured from the page's own hero in light mode. The viewport is widened until the whole hero (copy, price line, phone, hero card) fits a 1200:630 frame from the top of the page, then scaled to 1200×630, so nothing is cropped. Recapture a page's card when its hero changes.
 - **Photo mock:** drawn entirely in CSS (gradient slab + SVG annotations). Do not swap for a raster image — it would regress LCP and add weight.
 
 ## Accessibility
@@ -324,6 +327,7 @@ Conversion tracking is declarative via `data-umami-event` (+ `data-umami-event-*
 | `open-app-click` | `placement`: `cta-bottom` \| `footer` | Links to the app root |
 | `report-preview-click` | `placement`: `hero` | Hero ghost CTA anchoring to `#rapport` |
 | `report-pdf-download` | — | The example-report PDF button |
+| `template-view-click` | `placement`: `hero` | Ghost CTA on the skabelon pages anchoring to `#skabelon` |
 | `device-toggle` | `device`: `mobile` \| `tablet` \| `desktop` | Screenshot gallery toggle |
 | `faq-open` | `question`: the question text | Every `.faq-item` (scripted) |
 

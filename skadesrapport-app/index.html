@@ -7,7 +7,7 @@
     <meta name="theme-color" content="#0E1520" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Skadesrapport-app til forsikring og taksation | Billederapport</title>
+    <title>Skadesrapport til forsikring og taksation | Billederapport</title>
     <meta name="description" content="Skadesrapport-app til skadesservice og taksation. Tidsstemplede billeder, virker offline, og branded PDF til kunde og selskab — inden du forlader adressen." />
 
     <meta property="og:type" content="website" />
@@ -186,7 +186,7 @@ button {
 .skip-link {
   position: fixed;
   left: 0;
-  top: -40px;
+  top: -64px;
   background: var(--ink);
   color: var(--paper);
   padding: 0.5rem 0.75rem;
@@ -434,7 +434,7 @@ button {
 
 /* ---------- Breadcrumbs ---------- */
 .crumbs {
-  padding: 1rem 0 0;
+  padding-top: 1rem;
   font-size: 0.875rem;
   color: var(--text-muted);
 }
@@ -720,6 +720,10 @@ button {
   font-feature-settings: 'tnum' 1, 'cv11', 'ss01', 'ss03';
 }
 .mock-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
   margin-top: auto;
   height: 42px;
   border: none;
@@ -1166,6 +1170,35 @@ button {
 }
 
 /* ---------- Motion ---------- */
+
+/* Let the hero gradient run up behind the breadcrumbs (no seam under them) */
+.crumbs { position: relative; z-index: 1; }
+.crumbs + .hero { margin-top: -40px; padding-top: calc(clamp(2rem, 4vw, 3.5rem) + 40px); }
+/* Hero mock polish: visible bezel in dark mode, annotation clear of the timestamp, inert mock, even CTAs */
+.hero-visual { pointer-events: none; }
+@media (prefers-color-scheme: dark) {
+  .phone { box-shadow: 0 0 0 1px var(--dark-border), 0 0 0 2px rgba(255, 255, 255, 0.04) inset, 0 30px 80px rgba(0, 0, 0, 0.45); }
+}
+@media (max-width: 480px) {
+  .photo-anno-circle { top: 12%; width: 44px; height: 44px; }
+  .hero .cta-row .btn { width: 100%; }
+}
+/* Layout fixes: 3-up features/steps, hero card clear of the mock CTA */
+.hero-card-sub { white-space: nowrap; }
+@media (min-width: 900px) {
+  .hero-card {
+    top: -6%;
+    right: -4%;
+    bottom: auto;
+    left: auto;
+  }
+}
+@media (min-width: 860px) {
+  .feature-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 720px) {
+  .steps { grid-template-columns: repeat(3, 1fr); }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -2022,7 +2055,7 @@ button {
                 desktop-software, der også kan bruges på telefonen.
               </li>
               <li>
-                <strong>Også til service og KS.</strong> Samme app laver <a href="/servicerapport-app/">servicerapporter</a> og <a href="/ks-dokumentation/">KS-dokumentation</a> — én pris for det hele.
+                <strong>Også til tag, service og KS.</strong> Samme app laver <a href="/tagrapport-app/">tagrapporter</a>, <a href="/servicerapport-app/">servicerapporter</a> og <a href="/ks-dokumentation/">KS-dokumentation</a> — én pris for det hele.
               </li>
             </ul>
           </div>
@@ -2231,13 +2264,14 @@ button {
 
         <nav class="footer-col" aria-label="Løsninger">
           <h3>Løsninger</h3>
-          <a href="/skadesrapport-app/" aria-current="page">Skadesrapport-app</a>
           <a href="/servicerapport-app/">Servicerapport-app</a>
           <a href="/ks-dokumentation/">KS-dokumentation</a>
-          <a href="/rottespaerre-servicerapport/">Rottespærre-service</a>
-          <a href="/inspektionsrapport-app/">Inspektionsrapport-app</a>
+          <a href="/fraflytningsrapport-app/">Fraflytningsrapport</a>
+          <a href="/afleveringsforretning-app/">Afleveringsforretning</a>
+          <a href="/skadesrapport-app/" aria-current="page">Skadesrapport-app</a>
           <a href="/byggetilsyn-app/">Byggetilsyn-app</a>
-          <a href="/fotodokumentation-haandvaerker/">Fotodokumentation</a>
+          <a href="/inspektionsrapport-app/">Inspektionsrapport-app</a>
+          <a href="/loesninger/">Alle løsninger →</a>
         </nav>
       </div>
 
