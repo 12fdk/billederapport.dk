@@ -282,6 +282,10 @@ Gratis mangelliste skabelon til afleveringsforretning og byggetilsyn, der kan pr
 
 Gratis legepladsinspektion skema, der kan printes direkte fra siden. Skemaet følger de tre inspektionstyper i DS/EN 1176-7: rutinemæssig visuel inspektion, driftsinspektion pr. redskab og årlig hovedinspektion, plus fejl og handlinger med status, foto-reference, ansvarlig og frist. Siden opsummerer BR18 § 367 og vejledningen (ejerens ansvar, visuel inspektion dagligt/ugentligt eller efter behov, driftsinspektion hver 1–3 måned, årlig hovedinspektion ved en certificeret legepladsinspektør eller anden kompetent person). Samme punkter kan sættes op som fælles skabelon pr. inspektionstype i Billederapport. Billederapport certificerer ikke legepladser.
 
+### Skadesrapport-skabelon — <https://billederapport.dk/skadesrapport-skabelon/>
+
+Gratis skadesrapport skabelon til skadeservice, VVS, tømrere og taksatorer, der kan printes direkte fra siden. Skabelonen har ti afsnit: sagsoplysninger, skadetype (vand, brand, storm, indbrud), årsag (konstateret/formodet/ukendt), omfang pr. rum med oversigts- og nærbilleder, fugtmålinger med referencepunkt og instrument, akutte foranstaltninger, anbefalet udbedring, fotoliste, opfølgning og udtørringslog samt afslutning. Siden henviser til Forsikringsoplysningen (dokumentér med billeder, smid intet ud før det er aftalt) og BYG-ERFAs erfaringsblad om udtørring efter vandskade (referencemålinger). Samme punkter kan sættes op som skabelon pr. skadetype i Billederapport, og rapporten sendes som én PDF til kunde, selskab og taksator.
+
 ### Alle løsninger — <https://billederapport.dk/loesninger/>
 
 Oversigt over alle use-case sider, grupperet i byggeri og håndværk, service og vedligehold, samt ejendom, inspektion og skader.
