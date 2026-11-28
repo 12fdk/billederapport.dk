@@ -274,6 +274,14 @@ Gratis servicerapport skabelon, der kan printes direkte fra siden. "En servicera
 
 Gratis KS-skema (kvalitetssikring), der kan printes direkte fra siden. "Et KS-skema dokumenterer, at arbejdet er kontrolleret, mens det blev udført." Skemaet har sagsoplysninger, modtagekontrol ved hver leverance, udførelseskontrol (proceskontrol) med omfang og metode, slutkontrol pr. rum/facade og en afvigelsesliste, plus eksempler på kontrolpunkter for tømrer, murer, VVS og maler. Siden forklarer kort AB 18 (§ 2 stk. 6, § 12 stk. 1, § 21 stk. 1), bekendtgørelsen om kvalitet, OPP og totaløkonomi i offentligt byggeri og KLS-kravene til slutkontrol for autoriserede el-, vvs- og kloakvirksomheder. Samme punkter kan bruges som fælles KS-skabelon pr. fag i Billederapport, med foto før der lukkes og afvigelser som fund med ansvarlig og frist.
 
+### Mangelliste-skabelon — <https://billederapport.dk/mangelliste-skabelon/>
+
+Gratis mangelliste skabelon til afleveringsforretning og byggetilsyn, der kan printes direkte fra siden. Skabelonen har sagsoplysninger, deltagere, en mangeltabel (nr., placering/rum, fag/entreprise, beskrivelse, foto, kategori, ansvarlig, frist, udbedret), aftaler om afhjælpning, opfølgning ved 1-års og 5-års eftersyn samt underskrifter. Siden opsummerer AB 18: førgennemgang (§ 44), færdigmelding og afleveringsforretning senest 10 arbejdsdage efter færdiggørelse (§ 45), afleveringsprotokollen (§ 46), afhjælpning (§ 48) og 1- og 5-års eftersyn (§§ 56–58). Samme felter kan sættes op som fælles skabelon i Billederapport, hvor hver mangel får foto, placering, frist, ansvarlig og status.
+
+### Legepladsinspektion-skema — <https://billederapport.dk/legepladsinspektion-skema/>
+
+Gratis legepladsinspektion skema, der kan printes direkte fra siden. Skemaet følger de tre inspektionstyper i DS/EN 1176-7: rutinemæssig visuel inspektion, driftsinspektion pr. redskab og årlig hovedinspektion, plus fejl og handlinger med status, foto-reference, ansvarlig og frist. Siden opsummerer BR18 § 367 og vejledningen (ejerens ansvar, visuel inspektion dagligt/ugentligt eller efter behov, driftsinspektion hver 1–3 måned, årlig hovedinspektion ved en certificeret legepladsinspektør eller anden kompetent person). Samme punkter kan sættes op som fælles skabelon pr. inspektionstype i Billederapport. Billederapport certificerer ikke legepladser.
+
 ### Alle løsninger — <https://billederapport.dk/loesninger/>
 
 Oversigt over alle use-case sider, grupperet i byggeri og håndværk, service og vedligehold, samt ejendom, inspektion og skader.
