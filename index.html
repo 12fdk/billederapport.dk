@@ -370,6 +370,16 @@ button {
     display: flex;
   }
 }
+/* All seven links fit from 900px; at 760–899px the two least-used ones
+   (Hvorfor, Rapport) drop out so the nav never overflows. */
+.nav-links .nav-extra {
+  display: none;
+}
+@media (min-width: 900px) {
+  .nav-links .nav-extra {
+    display: inline-flex;
+  }
+}
 @media (max-width: 399px) {
   .brand-name {
     display: none;
@@ -559,10 +569,21 @@ button {
 }
 
 /* ---------- Features ---------- */
+/* Eight cards: 1 / 2 / 4 columns, so rows are always full (no orphan). */
 .feature-grid {
   display: grid;
   gap: 1.25rem;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
+}
+@media (min-width: 600px) {
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1140px) {
+  .feature-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
 .feature {
   padding: 1.5rem;
@@ -879,11 +900,13 @@ button {
   right: -8px;
 }
 @media (min-width: 760px) {
+  /* Hang the arrows into the gutter, but never further than the
+     container padding, so they can't push the page sideways. */
   .carousel-prev {
-    left: -22px;
+    left: calc(-1 * clamp(1rem, 2vw, 22px));
   }
   .carousel-next {
-    right: -22px;
+    right: calc(-1 * clamp(1rem, 2vw, 22px));
   }
 }
 
@@ -1246,6 +1269,48 @@ button {
     font-size: 0.98rem;
   }
 }
+/* ---------- Tap targets: 44px hit areas (#107) ----------
+   Links in lists get a 44px-tall box. Where the visual rhythm must stay,
+   negative block margins cancel the extra height, and the row gap is
+   widened so wrapped rows don't overlap. */
+.nav .brand,
+.nav-links a,
+.device-toggle button {
+  min-height: 44px;
+}
+.nav-links {
+  align-items: center;
+}
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+}
+.site-footer .brand {
+  padding-block: 8px;
+  margin-block: -8px;
+}
+.footer-col {
+  gap: 0;
+}
+.footer-col a {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+}
+.strip-icons,
+.crumbs ol,
+.footer-bottom {
+  row-gap: 24px;
+}
+.strip-icons a,
+.crumbs a,
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-block: -11px;
+}
     </style>
 
     <script type="application/ld+json">
@@ -1570,9 +1635,9 @@ button {
         <nav aria-label="Hovedmenu" class="nav-links">
           <a href="#features">Funktioner</a>
           <a href="#how">Sådan virker det</a>
-          <a href="#hvorfor">Hvorfor</a>
+          <a class="nav-extra" href="#hvorfor">Hvorfor</a>
           <a href="#skaermbilleder">Skærmbilleder</a>
-          <a href="#rapport">Rapport</a>
+          <a class="nav-extra" href="#rapport">Rapport</a>
           <a href="#pricing">Pris</a>
           <a href="#faq">FAQ</a>
         </nav>
