@@ -2,351 +2,309 @@
 
 The single source of truth for the visual language of `billederapport.dk`. Match this when adding or editing UI. All tokens live inline in `index.html` under `:root` — keep them in sync with this document.
 
+The system is adapted from **Cadrify** (designmd.ai, `eugene-mccarthy/cadrify`): quiet operational software that looks like a well-run public service, not a start-up landing page. It replaced the earlier cream-paper-and-orange system in December 2026 because that look had become the default output of AI site generators and no longer set Billederapport apart.
+
+> **Migration status (2026-12-06).** Every page, the 404 page, the logo and the icons follow this system. Still in the old orange look: the framed app screenshots, the example PDF report and the OG cards, because they are captured from the app, which has not been restyled yet. See the "Migration checklist" at the end of this file.
+
 ## Design principles
 
-- **Warm, paper-like surfaces, not stark white.** The light theme uses a cream/paper palette (`#F5F1EA`) instead of `#FFFFFF` to read as Danish, calm, and craft-oriented.
-- **One accent, used sparingly.** Orange (`#E8833A`) signals action and highlights only — CTAs, eyebrows, focus rings, step numbers, photo annotations. Never decorative.
-- **Soft depth, no flat cards.** Use the layered shadow tokens; avoid 1px borders alone for elevation.
-- **Mobile-first phrasing.** Hero copy, CTAs, and visuals assume a phone in the field. The product *is* a phone app, so the marketing should look like one too.
-- **Quiet motion.** Subtle hover lifts (translateY −2px), 0.15s eases. Respect `prefers-reduced-motion`.
-- **Bilingual-ready but Danish-first.** All copy in Danish (`lang="da"`). Currency in DKK. No translations infrastructure.
+- **White canvas, ink text.** The page is `#FFFFFF`. Text is a deep navy ink (`#0E1A2B`), never pure black. No cream, paper, beige, stone or ivory backgrounds anywhere.
+- **Structure is drawn with hairlines, not tints or shadows.** A 1px translucent-ink line separates rows, frames cards and tables, and underlines table headings. Sections on the marketing site are separated by space and by pale grey wells; full-width hairlines belong in the app, not on the landing page.
+- **Colour is spent on two things only: actions and state.** Civic blue is the one action colour. Forest green means confirmed. Amber means draft or needs review. Crimson means destructive or failed. If something is coloured, it means something. Nothing is coloured for decoration.
+- **Dense and calm.** Facts are shown as facts: a figure, a label, a table cell. Nothing on the page explains how it works; if a section needs a paragraph to be understood, the section is wrong.
+- **Sentence case everywhere.** Headings, buttons, table headings, navigation. No tracked uppercase labels, no eyebrow or kicker lines above headings, no coloured or italic phrase inside a headline.
+- **Mobile-first phrasing.** Hero copy, CTAs and visuals assume a phone in the field. The product is a phone app, so the marketing should look like one too.
+- **Motion is rare and functional.** Nothing moves unless the user did something. Respect `prefers-reduced-motion`.
+- **Danish-first.** All copy in Danish (`lang="da"`). Currency in DKK. No translation infrastructure.
 
 ## Color tokens
 
 Defined in `index.html` `:root`. Reference via `var(--token)` — never hardcode hex in new rules.
 
-### Ink (text / dark UI)
+### Ink (text and structure)
 | Token | Light | Role |
 | --- | --- | --- |
-| `--ink` | `#1a2332` | Primary text, dark surfaces |
-| `--ink-soft` | `#3a4657` | Secondary text |
-| `--ink-muted` | `#586274` | Tertiary / labels (5.46:1 on paper, 4.95:1 on paper-strong) |
+| `--ink` | `#0E1A2B` | Headings, body text, structural lines |
+| `--ink-700` | `#25334A` | Secondary headings |
+| `--ink-600` | `#3D485C` | Ghost-button text |
+| `--slate` | `#5C6678` | Secondary text, captions, table headings |
+| `--subtle` | `#616B80` | The lightest text colour allowed on white (4.5:1). Lighter steps are for fills and graphics only, never text |
+| `--ink-400` | `#8C94A3` | Fills, disabled graphics |
+| `--ink-300` | `#BDC2CC` | Fills |
+| `--ink-200` | `#DCDFE5` | Fills, tracks |
+| `--ink-100` | `#EBEDF1` | Fills |
 
-### Paper (backgrounds)
+### Canvas
 | Token | Light | Role |
 | --- | --- | --- |
-| `--paper` | `#f5f1ea` | Page background |
-| `--paper-soft` | `#faf6ef` | Alt section background |
-| `--paper-strong` | `#ece6db` | Stronger paper surface |
+| `--bg` | `#FFFFFF` | Page background |
+| `--surface` | `#FFFFFF` | Cards, panels, phone frame |
+| `--well` | `#F4F5F8` | Recessed wells: alternating marketing sections, the quote block, hover rows, disabled fields |
 
-### Accent (orange)
+### Hairlines
 | Token | Value | Role |
 | --- | --- | --- |
-| `--accent` | `#e8833a` | Primary CTA fill, photo annotation strokes |
-| `--accent-strong` | `#d37128` | Hover state, icon foregrounds on light |
-| `--accent-text` | `#9e4715` | Accent text on paper (5.54:1 on paper, 5.02:1 on paper-strong) |
-| `--accent-soft` | `#fff2e6` | Tinted icon backgrounds |
-| `--ring` | `rgba(232, 131, 58, 0.35)` | Focus outline |
+| `--hair` | `rgba(14, 26, 43, 0.12)` | Default: card and table borders, row dividers, inputs |
+| `--hair-soft` | `rgba(14, 26, 43, 0.08)` | Soft dividers inside a panel |
+| `--hair-strong` | `rgba(14, 26, 43, 0.20)` | Under table headings, top of fact rows |
+
+### Action (civic blue)
+| Token | Value | Role |
+| --- | --- | --- |
+| `--primary` | `#2C5A8C` | Primary button fill, links, focus ring, selected nav, info pills |
+| `--primary-hover` | `#1F3F66` | Hover on filled buttons |
+| `--primary-pressed` | `#163059` | Active/pressed |
+| `--primary-soft` | `#EEF3F9` | Secondary button fill |
+| `--on-primary-soft` | `#1F3F66` | Secondary button text |
+| `--focus-halo` | `#DCE7F2` | 3px halo around the 1px blue focus edge |
+
+### Brand (forest)
+| Token | Value | Role |
+| --- | --- | --- |
+| `--brand` | `#2F5D4F` | The brand colour and the confirmed state: the dot in the logo, "sendt", "inkluderet" |
+| `--brand-dark` | `#21443A` | Text on `--brand-soft` |
+| `--brand-soft` | `#DBE7E2` | Confirm-button fill, confirmed pills |
+
+### State
+Each state is a pale fill, a mid border and dark text from the same hue. Always pair the colour with text (and an icon where the pill is small).
+
+| State | Fill | Border | Text | Meaning |
+| --- | --- | --- | --- | --- |
+| success | `#E2F3E9` | `#A5D6B9` | `#1D6B41` | OK, sendt, inkluderet, ja |
+| warning | `#F8F2DA` | `#E5D696` | `#7A5E10` | Kladde, afventer sync, nej (where "nej" is a limitation, not an error) |
+| danger | `#F7EAEA` | `#E4B9B9` | `#7A1F1F` | Fejl, destructive confirmation |
+| info | `#E3EDFA` | `#A9C5EA` | `#24558F` | Neutral status, "under behandling" |
+
+Signal amber (`#A38219`) and crimson (`#9B2C2C`) exist as solid values for icons and destructive buttons only. Never decorative.
 
 ### Dark mode
 | Token | Value | Role |
 | --- | --- | --- |
-| `--dark-bg` | `#0e1520` | Page background |
-| `--dark-surface` | `#141c2a` | Card surface |
-| `--dark-surface-2` | `#1c2637` | Alt section / stronger paper |
-| `--dark-border` | `#27344a` | Border |
+| `--bg` | `#0A111C` | Canvas |
+| `--surface` | `#131F2E` | Cards, phone frame |
+| `--well` | `#182536` | Recessed wells |
+| `--ink` | `#E6EBF2` | Text (never pure white) |
+| `--slate`, `--subtle` | `#9BA5B5` | Secondary text |
+| links and accents | `#6096D0` | Link colour and selected states |
+| hairlines | `rgba(230, 235, 242, 0.14 / 0.09 / 0.24)` | Same three roles as in light |
 
-Dark mode overrides text to `#eef1f6`, muted to `#8b97ad`, and shifts `--accent-text` back to `--accent` (orange reads fine on the navy ground).
+Filled primary buttons keep the deep `#2C5A8C` with white text in dark mode. State pills invert to a dark fill with the pale colour as text (e.g. success `#163426` / `#A5D6B9`). Shadows stay ink-tinted and never coloured.
 
 ### Semantic aliases
-- `--bg`, `--surface`, `--surface-2`, `--text`, `--text-muted`, `--border` swap by color scheme. Always prefer these over the raw paper/dark tokens in component rules.
+- `--bg`, `--surface`, `--well`, `--text` (= `--ink`), `--text-muted` (= `--slate`), `--border` (= `--hair`) swap by colour scheme. Prefer these in component rules.
+- `--link`: text links (`--primary` in light, `#6096D0` in dark, where `--primary` is too dark to read as text).
+- `--focus`: the focus ring as one `box-shadow` value (`0 0 0 1px var(--primary), 0 0 0 4px var(--focus-halo)`). Every `:focus-visible` uses it.
+- State colours are tokens too: `--success-fill`, `--success-border`, `--success-text`, and the same for `warning`, `danger` and `info`.
 
 ## Typography
 
-- **Font:** `InterVariable` (self-hosted, `font-display: swap`), preloaded. System-font stack as fallback. Variable axis covers `100–900`.
-- **Stylistic sets enabled on `body`:** `cv11`, `ss01`, `ss03` via `font-feature-settings`. Keeps `1`/`l`/`I` distinguishable and the alt single-storey `a`.
-- **Base size:** `17px` body, `1.55` line-height. Smoothing enabled (`-webkit-font-smoothing: antialiased`).
-- **Headings:** `letter-spacing: -0.02em`, `font-weight: 700`, `line-height: 1.15`.
-  - `h1`: `clamp(2.1rem, 2.2vw + 1.6rem, 3.6rem)`, tighter `-0.028em`.
-  - `h2`: `clamp(1.6rem, 1.2vw + 1.2rem, 2.4rem)`.
-  - `h3`: `1.125rem`.
-- **Eyebrow:** `0.825rem`, uppercase, `letter-spacing: 0.1em`, `--accent-text`, sits above each section heading.
-- **Lede:** `1.0625rem`–`1.125rem`, `--text-muted`, capped at ~36–52ch.
+- **Marketing font:** `Source Sans 3`, self-hosted variable woff2 (Latin subset, versioned filename, `font-display: swap`, preloaded). Weights used: 400 (body), 600 (headings, labels, buttons), 700 (h1, h2). Fallback stack: `"Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif`.
+- **App font** (for reference; lives in the app repo): `Inter` 400/500/600. The framed screenshots on the site therefore show Inter, the page around them Source Sans 3. That is intended: the app is a tool, the page is a document.
+- **Monospace:** only for real identifiers: CVR number, report ids, timestamps. Use the system mono stack (`ui-monospace, "SF Mono", Menlo, Consolas, monospace`) so the page ships one font file. Never for labels, prices, bylines or decoration.
+- **Base size:** `17px` body, `1.6` line height. Smoothing on.
+- **Headings:** one colour (`--ink`), one weight per level, `text-wrap: balance`.
+  - `h1`: `clamp(2.125rem, 4.6vw, 3.5rem)`, 700, line height 1.1, `-0.02em`.
+  - `h2`: `clamp(1.75rem, 3.2vw, 2.25rem)`, 700, line height 1.2, `-0.02em`.
+  - `h3`: `1.1875rem` (19px), 600, line height 1.3.
+- **Lede:** `1.1875rem`, `--slate`, max `34em`.
+- **Small / meta:** `0.9375rem` (15px), `--slate`.
+- **Fact labels:** `0.875rem` `--slate` above a `1.0625rem` 600 `--ink` value. Sentence case, no tracking.
+- **Numbers:** `font-variant-numeric: tabular-nums` on prices, dates and any aligned figure.
+
+There is no display face, no serif, no uppercase tracked style and no italic accent phrase.
 
 ## Spacing & layout
 
-- **Container:** `max-width: 1160px`, horizontal padding `clamp(1rem, 2vw, 2rem)`.
-- **Section vertical rhythm:** `clamp(4rem, 8vw, 7rem)` top/bottom. Alternating sections use `.section-alt` (background `--surface-2`).
-- **Section-head:** centered, max 720px, ~3rem bottom gap.
-- **Sticky header:** 68px nav, translucent `color-mix(... --bg 85%, transparent)` + `backdrop-filter: blur(14px)`.
-- **Smooth scroll:** `scroll-padding-top: 84px` so anchors clear the sticky header.
+- **8px base.** Steps: `4, 8, 12, 16, 24, 32, 48, 64, 96`. Nothing in between.
+- **Container:** `max-width: 1200px`, horizontal padding `clamp(1rem, 4vw, 4rem)`.
+- **Section rhythm:** `64px` top and bottom (`96px` for the hero on desktop). Adjacent sections alternate between the white canvas and a `--well` block with `6px` radius inside the container. Two white sections in a row collapse the rhythm; a full-width tinted band is not used.
+- **Well markup:** a well section is `<section class="section section-alt"><div class="container"><div class="well">…`. The section gets `32px` block padding, the well `clamp(24px, 4vw, 48px)`. Count the alternation backwards from the FAQ, which is always white; the CTA is always a well.
+- **Grid:** 12 columns, `24px` gutters. The hero is `1.1fr / 0.9fr` above `900px`, single column below.
+- **Sticky header:** `64px`, white, `1px --hair` bottom border, `top: env(safe-area-inset-top, 0px)`. No translucency, no blur.
+- **Smooth scroll:** `scroll-padding-top: 80px`.
+- **Rows are dense:** one line high where the content allows, no zebra striping, `--well` only on hover.
 
 ## Radii & shadows
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `--radius-sm` | `8px` | Pills, small chips |
-| `--radius` | `14px` | Buttons, inputs |
-| `--radius-lg` | `18px` | Feature cards, step cards |
-| `--radius-xl` | `26px` | Plan card, quote card |
+| `--radius-sm` | `2px` | Inputs, chips, photo thumbnails |
+| `--radius` | `4px` | Buttons, cards, panels, status fills |
+| `--radius-lg` | `6px` | Large surfaces: the phone frame, well blocks, the plan card |
+| `--radius-full` | `999px` | Status pills and avatars only |
 
-Phone mock uses a custom `44px` outer / `32px` inner radius.
+Depth is mostly flat; hairlines do the work shadows do elsewhere.
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `--shadow-sm` | 1+2px stack at low alpha | FAQ items at rest |
-| `--shadow` | 4+20px stack | Card hover, quote, hero card |
-| `--shadow-lg` | `0 20px 60px rgba(26,35,50,0.18)` | Reserved for larger floating elements |
+| `--lift` | `0 1px 2px rgba(14,26,43,.08)` | Every button at rest; filled primary adds `inset 0 1px 0 rgba(255,255,255,.14)` |
+| `--shadow-1` | `0 1px 0 rgba(14,26,43,.04), 0 1px 2px rgba(14,26,43,.06)` | Cards that need it: the plan card |
+| `--shadow-2` | `0 2px 4px rgba(14,26,43,.06), 0 8px 16px rgba(14,26,43,.06)` | Dropdowns, the device toggle menu if one appears |
+| `--shadow-3` | `0 12px 32px rgba(14,26,43,.12)` | Dialogs, over a 28% ink scrim |
+
+Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphism.
 
 ## Components
 
 ### Buttons (`.btn`)
-- Base height `44px`, padding `0 1.1rem`, radius `--radius`, weight 600.
-- `.btn-primary` — accent fill, ink text. Hover → `--accent-strong`.
-- `.btn-ghost` — transparent, bordered with `--border`, hover fills `--surface-2`.
-- `.btn-lg` — height `52px`, radius `--radius-lg`. Use for hero/CTA blocks.
-- `.btn-block` — `width: 100%`. Used inside the plan card.
-- Active state: `transform: scale(0.985)`. Focus-visible: 3px ring (`--ring`).
+- Height `44px` (`48px` for `.btn-lg` in the hero and pricing), padding `0 18px`, radius `--radius`, weight 600, `15px`, sentence case, `--lift` at rest.
+- `.btn-primary`: `--primary` fill, white text. Hover `--primary-hover`, active `--primary-pressed`.
+- `.btn-secondary`: `--primary-soft` fill, `--on-primary-soft` text. Replaces the old ghost button.
+- `.btn-confirm`: `--brand-soft` fill, `--brand-dark` text. Only for a confirming action.
+- `.btn-ghost`: no fill, `--ink-600` text, `--well` on hover. Nav actions only.
+- Disabled: 45% opacity. Focus-visible: `1px` `--primary` edge plus a `3px` `--focus-halo` ring (`box-shadow: 0 0 0 1px var(--primary), 0 0 0 4px var(--focus-halo)`).
+- No arrows (`→`) appended to button or link text. The label is the verb.
 
 ### Header / nav
-- Sticky, translucent, blurred. Brand mark swaps between `logo-color.svg` (light) and `logo-dark.svg` (dark) via `prefers-color-scheme`.
-- Nav links hidden below `760px` viewport; nav actions become pill-bordered chips on mobile.
-- The front page has seven nav links. The two least-used (Hvorfor, Rapport) carry `.nav-extra`: hidden at 760–899px, shown (`inline-flex`) from `900px`, so the nav never overflows. Subpages have four links and no `.nav-extra`.
-- Nav links and the brand link are at least 44px tall (`inline-flex`, `min-height: 44px`).
-- Below `400px` the brand name text hides — only the logo mark remains.
+- White, `64px`, hairline underneath. Brand mark plus "Billederapport" in 600 `19px`.
+- Links in 600 `15px` `--ink`; the current page gets a `2px` `--primary` underline, not a colour change.
+- Nav links hidden below `820px`. Below `560px` the "Log ind" text link hides and only the primary button remains. Below `400px` the brand name hides and only the mark remains. All nav links and the brand link are at least `44px` tall.
+- Front page: Funktioner, Sådan virker det, Pris, Spørgsmål. Subpages: the same four. No hamburger.
 
 ### Hero
-- Two-column grid above `900px` (`1.05fr 1fr`), single-column below.
-- Background uses two layered radial accent gradients (top-left bigger, top-right faint).
-- Right column is a **real framed iPhone screenshot** (`.phone` wraps a `<picture>` with AVIF + WebP). The phone is rotated `-2°`; the tilt flattens at `≤480px` and under `prefers-reduced-motion`. Drop-shadow comes from `filter: drop-shadow(...)` so the rounded phone frame casts a soft, frame-shaped shadow (not a rectangle).
-- The image is eager + `fetchpriority="high"` because it's the LCP element. Source PNGs (1350×2760, ~500 KB each) are pre-resized to 720px wide and encoded as AVIF (~26 KB) and WebP (~40 KB).
-- `.hero-price` sits directly under the hero `.cta-row` on `/` and every vertical page: one quiet line (`0.9rem`, `--text-muted`) with the price, users and trial — "**199 kr/md** ekskl. moms · ubegrænset antal brugere · 14 dage gratis, intet kreditkort". The price is a `strong` in `--text`; "ekskl. moms" is `.hero-price-vat` (`0.8rem`). Each fact is a `.hero-price-item` (`white-space: nowrap`) so the line only wraps between facts. Keep the facts identical to the pricing card and FAQ.
-- Trust points: bullet list with accent checkmark SVGs.
-- Vertical pages: the floating `.hero-card` sits top-right of the phone (over the status-bar area) from `900px`, so it covers neither the mock CTA nor the photo annotation; below `900px` it sits bottom-left. The mock is inert (`pointer-events: none`). The hero background runs up behind the breadcrumbs (`.crumbs + .hero` pulls up 40px), so there is no seam under them.
+- Two columns above `900px`, single column below. White background, no gradients, no blobs.
+- Left: `h1` (max `18ch`), lede, a CTA row (`.btn-primary` + `.btn-secondary`), then `.facts`.
+- `.facts`: a row of three fact items under a `1px --hair-strong` top rule. Each item is a `--slate` label over a 600 `--ink` value: "Pris / 199 kr pr. måned ekskl. moms", "Brugere / Ubegrænset", "Prøveperiode / 14 dage, intet kort". Keep these facts identical to the pricing card and FAQ. Below `900px` the items stack with `--hair-soft` dividers. This replaces the old one-line `.hero-price` with middle dots.
+- Right: the **framed iPhone screenshot** (`.phone` wrapping a `<picture>`, AVIF + WebP, eager, `fetchpriority="high"`). Upright, no rotation. The frame is baked into the source PNG; the CSS adds only an ink-tinted `filter: drop-shadow(0 12px 32px rgba(14,26,43,.12))`.
+- Vertical pages: the phone is a CSS-drawn mock (`.phone` > `.phone-screen` with `.mock-*` rows), drawn in the app's own look: white screen, hairline rows, state pills in the state colours, a civic-blue action button, a yellow annotation on the photo. It stays light in dark mode, like a real screenshot would. The floating `.hero-card` is a white panel with a `--hair` border and `--shadow-1`, above the phone's top-right corner from `900px` (clear of the screen content), and under the phone below. No rotation.
+- Trust points: a plain list with `--brand` check icons (Lucide `check`, 1.5px stroke, 20px).
 
 ### Phone screenshot (`.phone`)
-- Container for a single framed iPhone screenshot in the hero. Just a `<picture>` wrapper — no chassis or notch in CSS; the frame is baked into the source PNG.
-- `filter: drop-shadow(...)` (not `box-shadow`) so the soft shadow follows the rounded phone outline.
-- Source images live in `assets/screenshots/` and come from the app repo's framed Playwright shots (`output-framed/iphone-16-pro/…`). Don't bake a phone frame in CSS again; the framed PNGs are the canonical source.
+- A `<picture>` wrapper only. Source PNGs come from the app repo's framed Playwright shots and must be recaptured after the app adopts this system; the current shots show the old orange UI.
+- Pre-resize to 720px wide, AVIF (q=65) + WebP (q=85).
 
 ### Strip / social proof
-- Thin band, `--surface-2` background, top/bottom borders.
-- Inline list of categories (Ejendom, Skader & forsikring, Byggeri, Service, Rådgivning) with accent-stroked icons.
+- Sits directly under the hero inside the container: a `1px --hair` line above and below, `16px` padding.
+- Left: "Dansk firma. Data i EU. Ikke ejet af nogen i din branche." in 600 `--ink`. Right: the five categories (Ejendom, Skader og forsikring, Byggeri, Service og vedligehold, Rådgivning og tilsyn) in `--slate`, wrapping as needed, each a `44px`-tall inline-flex link. No icons, no middle dots.
 
-### Feature cards (`.feature`)
-- Subpages (six cards): `auto-fit minmax(260px, 1fr)`, then `repeat(3, 1fr)` from `860px`.
-- Front page (eight cards): 1 column, `repeat(2, 1fr)` from `600px`, `repeat(4, 1fr)` from `1140px` (4 + 4), so rows are always full.
-- Padding `1.5rem`, radius `--radius-lg`, 44×44 accent-soft icon tile with `--accent-strong` stroke.
-- Hover: `translateY(-2px)`, gain `--shadow`, border tints toward accent (`color-mix(... --accent 30%, --border)`).
+### Features (`.features`)
+- A definition list, not a card grid. Two columns above `860px`, one below, with a `1px --hair-strong` top rule and a `--hair` line under every item.
+- Each item: `dt` 600 `--ink` (max `13em` column), `dd` `--slate` `16px`. Below `480px` the term sits above the description.
+- Eight items on the front page, six on subpages. No icons, no tiles, no hover lift. Feature body copy stays under 30 words.
 
-### Steps (`.step`)
-- 3-up from `720px` (`repeat(3, 1fr)`), stacked below.
-- Numbered circle badge (`--ink` background, paper text; in dark mode `--accent` background with `--ink` text, 5.82:1) anchored at top-left, overlapping the card by 16px.
-- Same card chrome as features.
+### Steps (`.steps`)
+- No screenshots in the steps; the gallery shows the app.
+- A three-row table, because the content is a real sequence: a `3ch` number column (tabular, `--slate`), "Trin" (600), "Hvad der sker" (`--slate`), and "Hvor" (`--slate`, 24% width). Table heading row in 600 `13px` `--slate` over a `--hair-strong` rule; body rows divided by `--hair`. The table has `min-width: 600px` inside an `overflow-x: auto` wrapper so it scrolls on a phone instead of jamming.
 
 ### Why / quote
-- Two-column grid above `900px` (`1.1fr 0.9fr`).
-- `.why-list` uses small accent-dot bullets, `strong` highlights the lead phrase.
-- `.quote-card` — radius `--radius-xl`, large accent quote glyph, italic-feeling weight-500 body, attribution muted.
+- A `--well` block with `--radius-lg`, `40px` padding. The quote is set in `clamp(1.25rem, 2.3vw, 1.625rem)` 400 `--ink`, max `34em`, no quotation glyph, no border rail. A `--slate` `15px` paragraph follows. The four "why" points move into the FAQ or stay as a plain list to the right above `760px`.
 
 ### Pricing
-- Single plan (`.plans-single`, max 440px). The card is always "featured": tinted accent border + outer accent ring via dual shadow.
-- `.plan-badge` — `--accent` pill with `--ink` text (5.82:1), 0.75rem / 700. `.plan-tagline` uses `--accent-text`.
-- `.plan-amount` 2.5rem 800-weight, `.plan-unit` muted.
-- Checklist items prefixed by a CSS-drawn accent checkmark (rotated borders, no icon font).
-- `.plan-promise` sits between the CTA button and `.plan-foot`: a `--surface-2` block (16px padding, `--radius-sm`, `0.85rem`/1.65) holding the agreement plan — the commitments that remove purchase risk (no card up front, no lock-in, data export). `strong` inside it flips to `--text`. One per page; don't repeat it in the hero or the closing CTA.
+- One plan card: white, `1px --hair` border, `--radius`, `--shadow-1`, `32px` padding, two columns above `760px`.
+- Left: `h3` "Billederapport for hele firmaet", the amount in 700 `clamp(2.5rem, 5vw, 3.5rem)` with "pr. måned" in `17px` `--slate`, a `15px` `--slate` VAT line, the `.btn-primary`, then `.plan-promise`.
+- Right: an inclusion table as a list with `--hair` dividers. Each row is the thing on the left and "Ubegrænset" or "Inkluderet" on the right in 600 success text (`#1D6B41`). No check-mark pictograms.
+- `.plan-promise`: a `--well` block, `--radius`, `16px` padding, `15px` `--slate`, lead phrase in 600 `--ink`. One per page, on every page with a pricing card.
+- Inclusion rows: an item that starts with "Ubegrænset" reads "Rapporter / Ubegrænset"; anything else reads "<item> / Inkluderet".
+- No badge, no accent ring, no "featured" treatment. One plan does not need to win against anything.
+
+### Report preview (`#rapport`)
+- Three PDF pages in a row (one column below `760px`), each with a `1px --hair` border and `--radius-sm`, no shadow. The section is always a well so the white pages stand out. On the front page it comes before the screenshot gallery.
 
 ### Screenshots gallery / carousel (`.carousel` + `.shots-grid`)
-- Sits between the **Why** section and **Pricing**, with `.section-alt` background.
-- A pill-style `.device-toggle` (buttons `min-height: 44px`) above the carousel switches between **Mobil / Tablet / Desktop** by rewriting each `<picture>`'s `srcset`. Each `.shot` carries `data-mobile-*`, `data-tablet-*`, `data-desktop-*` attributes the script reads from.
-- The `.shots-grid` itself is a horizontal flex carousel (not a grid) with `scroll-snap-type: x mandatory`. Visible-item counts per device: **3 mobile / 2 tablet / 1 desktop**, computed as `flex: 0 0 max(<floor>, calc((100% - <gap-sum>) / N))` so very narrow viewports fall back to a minimum item width and the rest scrolls.
-- Round `.carousel-arrow` buttons sit on the left/right edges of `.carousel` (44×44, paper-on-paper at rest, ink-on-paper on hover). Disabled when at the start/end. From `760px` they hang into the gutter by `calc(-1 * clamp(1rem, 2vw, 22px))` (never further than the container padding, so they can't push the page sideways); below that they sit at `-8px`. They scroll the track by one item via `scrollBy`. Respects `prefers-reduced-motion` by switching to instant scroll.
-- Each `.shot` is a framed device `<picture>` (AVIF + WebP, lazy-loaded) plus a centred `.shot-caption` with `<h3>` title + 1-line `<p>` description (≤ 15 words, ≤ 32ch).
-- No card chrome — just `filter: drop-shadow(...)` on `.shot-img` so the shadow follows the rounded device outline. The framed PNGs carry the visual weight.
-- Source PNGs live in the app repo under `tests/screenshots/output-framed/{iphone-16-pro,ipad-pro,desktop}/…`. Pre-resize new ones to **500 / 1200 / 1800 px** wide respectively (mobile is small enough that 500 px stays crisp at 2×; tablet and desktop need the larger sources so retina displays don't blur the upscaled frame). Encode AVIF (q=65) + WebP (q=85). Keep per-form-factor weight under ~400 KB per format.
+- Unchanged mechanics (device toggle rewriting `srcset`, scroll-snap track, arrows, visible-item counts 3 / 2 / 1, source sizes 500 / 1200 / 1800 px).
+- `.device-toggle` buttons are `.btn-secondary` at `40px` with the active one as `.btn-primary`. Arrows are white `44px` circles with a `--hair` border and `--shadow-2`; disabled at 45% opacity.
+- Captions: `h3` 600 `17px`, one line of `--slate` `15px`.
+- Recapture every shot after the app adopts this system.
 
 ### Skabelon download (`.tpl-download`)
-- Sits directly above the `.tpl-sheet` on every skabelon page: one `.btn-primary` "Download som Word" (inline download icon) and a muted `.tpl-download-note` under it. Hidden in print (`.tpl-noprint`).
-- Links to `assets/skabeloner/<slug>.docx` (e.g. `assets/skabeloner/mangelliste-skabelon.docx`; one file per skabelon page: ks-skabelon, legepladsinspektion-skema, mangelliste-skabelon, servicerapport-skabelon, skadesrapport-skabelon), generated from the page's own sheet by `scripts/build-docx-templates.py` (`make templates-docx`). Re-run it whenever a sheet changes, and add new skabelon pages to its `PAGES` map.
-- Inside the sheet, wide `.tpl-table`s sit in a `.tpl-table-wrap` (`overflow-x: auto`) so they scroll on their own, and grids use `minmax(min(<n>px, 100%), 1fr)` (e.g. `.tpl-trades`), so the page never scrolls sideways at 320px.
+- Unchanged: one `.btn-primary` "Download som Word" above the sheet, a `--slate` note under it, hidden in print, `data-umami-event="template-download"`. Wide tables in the sheet stay in `.tpl-table-wrap` with `overflow-x: auto`.
 
 ### FAQ
-- `<details>` / `<summary>` per item, no JS toggles. Sits in a `.section-alt` background so the white `--surface` items pop.
-- Chevron rotates 180° on `[open]`, color shifts to `--accent-text`. Open state tints the border and upgrades to `--shadow`.
-- Focus outline on summary uses the accent ring at 2px offset.
+- `<details>` / `<summary>` per item, no JS toggles. Items sit on the white canvas divided by `--hair` lines; no card, no shadow, no tinted band.
+- Summary: 600 `17px`, `44px` minimum height, Lucide `chevron-down` 20px in `--slate` that rotates 180° on `[open]`. Open state does not change colour.
+- Answers: `17px/1.65`, max `70ch`.
+- Focus: the standard blue edge plus halo.
 
 ### CTA section
-- Centered, paper background with a top-fading accent radial gradient (`90% 70% at 50% 0%`).
-- Same button pair as the hero (primary + ghost).
+- A `--well` block, left-aligned text, `h2` plus one sentence in `--slate`, then `.btn-primary` and `.btn-secondary`. No gradient.
 
 ### Footer
-- `--surface-2` background, four columns above `680px` (brand col is `1.4fr`, then three `1fr` link cols: App, Produkt, Løsninger).
-- Brand column carries the legal identity (`.footer-org`): "12F ApS · CVR 45362957", the address and `mailto:support@billederapport.dk`. Keep this on every page.
-- The "Løsninger" column lists the main use-case pages plus "Alle løsninger →" (`/loesninger/`, the hub that links every use-case page). Add new use-case pages to the hub, not to the footer.
-- Footer-bottom band separated by a border, `0.825rem` text — copyright + "Bygget af [12F.dk](https://www.12f.dk/)" credit left; Privatlivspolitik · Handelsbetingelser · "Hostet i EU · GDPR-venlig" right.
+- White, `1px --hair` top border, four columns above `680px` (brand `1.4fr`, then App, Produkt, Løsninger).
+- Brand column carries the legal identity (`.footer-org`): "12F ApS, CVR 45362957", the address and `support@billederapport.dk`. The CVR number may be set in the mono stack.
+- Footer-bottom band: `15px` `--slate`, copyright and "Bygget af 12F.dk" left; Privatlivspolitik, Handelsbetingelser, "Hostet i EU. GDPR." right. Links are `44px`-tall inline-flex boxes.
 
 ## Iconography
 
-- All icons are inline `<svg>` with `stroke="currentColor"`, `stroke-width: 1.6` (1.4–2.25 for specific contexts), `stroke-linecap="round"`, `stroke-linejoin="round"`, `fill="none"` unless intentionally filled.
-- Sized contextually: 18–22px for inline list, 24px for feature tiles, 40–60px for the quote glyph and photo arrow.
-- Color inherits from the surrounding text or `--accent` for emphasis. No icon libraries — keep them inline so there's no extra request.
+- Lucide line icons, `1.5px` stroke, `16px` or `20px`, inline `<svg>` with `stroke="currentColor"`, `fill="none"`, round caps and joins. No icon fonts, no emoji, no filled or two-tone icons, no decorative tiles behind icons.
+- Icons appear only where they carry meaning: the check in the trust list, the chevron in the FAQ, the download icon on the Word button, the arrows on the carousel.
 
 ## Imagery
 
-- **Logos:** `assets/logo/logo-color.svg` for light, `assets/logo/logo-dark.svg` for dark. Both 36×36 in nav, 28×28 in footer.
-- **Favicon:** `/favicon.ico` (multi-size), 32px PNG and Apple touch icon (180px) for iOS install.
-- **OG cards:** `assets/og/og-card.png` (front page + legal), 1200×630, plus one `og-<slug>.png` per vertical page and `og-loesninger.png` for the hub — captured from the page's own hero in light mode. The viewport is widened until the whole hero (copy, price line, phone, hero card) fits a 1200:630 frame from the top of the page, then scaled to 1200×630, so nothing is cropped. Recapture a page's card when its hero changes.
-- **Photo mock:** drawn entirely in CSS (gradient slab + SVG annotations). Do not swap for a raster image — it would regress LCP and add weight.
+- **Logo mark:** the document-and-photo mark is kept but recoloured: document `--ink`, photo white with a `--ink` stroke, landscape `--ink`, the sun `--brand`. Light and dark variants in `assets/logo/` (`logo-color.svg`, `logo-dark.svg`), 26×26 in the nav, 24×24 in the footer. The orange sun is retired.
+- **Favicon and app icons:** regenerate from the recoloured mark at the existing sizes.
+- **OG cards:** `assets/og/og-card.png` plus one per vertical page, 1200×630, captured from the page's own hero in light mode exactly as before. Recapture every card after the migration.
+- **No raster decoration.** The phone screenshots and the report images are the only raster content. No stock photography, no illustration.
 
 ## Accessibility
 
-- `lang="da"` on `<html>`; OG locale `da_DK`.
-- Skip link (`.skip-link`) positioned off-screen until focused, jumps to `#main`.
-- All decorative SVGs carry `aria-hidden="true"`. The phone mock container also.
-- Buttons and links have visible focus rings via `box-shadow: 0 0 0 3px var(--ring)`.
-- Color contrast: `--accent-text` (`#9E4715`) on `--paper` for any orange copy — 5.54:1 (5.02:1 on `--paper-strong`), WCAG AA. `--ink-muted` (`#586274`) is 5.46:1 on paper, 4.95:1 on paper-strong. Text on an `--accent` fill (primary button, plan badge, dark-mode step number) is `--ink`, 5.82:1 — never white (2.7:1). Body text is `--ink` on `--paper`, well above AAA.
-- `prefers-reduced-motion: reduce` flattens transforms (phone tilt, hero card rotation) and zeros transitions.
+- `lang="da"`; OG locale `da_DK`.
+- Skip link to `#main`.
+- Decorative SVGs carry `aria-hidden="true"`.
+- Every interactive element shows the blue edge plus `--focus-halo` on `:focus-visible` (never `:focus`).
+- Contrast (WCAG, computed): `--ink` on white 17.5:1; `--slate` 5.8:1 (5.3:1 on `--well`); `--subtle` 5.4:1 on white and 4.9:1 on `--well`, which is the floor for text; white on `--primary` 7.1:1; `--on-primary-soft` on `--primary-soft` 9.6:1; state text on its own pale fill: success 5.6:1, warning 5.4:1, danger 8.8:1, info 6.4:1. Dark mode: text 15.8:1, muted 6.7:1, links 6.1:1. Text is never set in `--ink-400` or lighter.
+- Never rely on colour alone. Every state pill carries text; the inclusion table says "Ubegrænset" rather than showing a tick.
+- Touch targets at least `44×44px`: buttons, nav links, footer links, strip links, FAQ summaries, device toggle, carousel arrows. Inline link rows use `inline-flex` with `min-height: 44px` and negative `margin-block` to keep the visual rhythm.
+- `prefers-reduced-motion: reduce` zeros every transition and makes the carousel scroll instantly.
 
 ## Performance
 
-- Single-file HTML (`index.html` ≈ 111 KB / 114,000 bytes raw, ≈ 22 KB gzipped), inline CSS, inline structured data, one tiny script for the footer year + the Umami analytics tag.
-- Font preloaded; Latin-subset `InterVariable-v2.woff2`. Filename is intentionally versioned to bust Cloudflare edge cache when the file changes.
+- Single-file HTML with inline CSS, inline structured data, one tiny script for the footer year, the carousel and Umami.
+- One self-hosted font file (Source Sans 3 variable, Latin subset), preloaded, versioned filename. No Google Fonts request, no second family.
 - `dns-prefetch` for `app.billederapport.dk` and the Umami host.
-- No client-side JS framework. Do not introduce one for marketing-page features — write CSS or static HTML instead.
+- No client-side framework and no CSS framework.
 
 ## Voice & content
 
-- **Danish, conversational, tradesperson-respectful.** Short sentences, plain words. Avoid SaaS jargon ("seamless", "synergy", "platform").
-- **Speak to the field user, not the buyer-persona.** Examples: "Også når der ikke er dækning.", "Designet til store handsker, kolde fingre og skarpt sollys."
-- Section eyebrows in uppercase Danish ("Funktioner", "Sådan virker det", "Pris", "Spørgsmål & svar").
-- CTAs use verbs and value, not generic "Learn more": "Prøv gratis i 14 dage", "Åbn appen", "Opret konto gratis".
-- Prices always show "kr / md" with "ekskl. moms" footnote.
+- **Danish, plain, direct.** Short sentences. Say what a thing does. No SaaS jargon, no exclamation marks, no marketing superlatives.
+- **Speak to the person on site.** "Også når der ikke er dækning." "Designet til store handsker, kolde fingre og skarpt sollys."
+- **Sentence case everywhere**, including headings, buttons and table headings.
+- **Facts as facts.** Price, trial length and user count appear as label/value pairs or table cells, never as a sentence that restates them, and never joined with middle dots.
+- **CTAs are verbs:** "Prøv gratis i 14 dage", "Se eksempel-rapport", "Download som Word", "Åbn appen".
+- Prices always "kr pr. måned" with "ekskl. moms" on its own line.
 
-## When making changes
+## Analytics events (Umami)
 
-- Keep the design language consistent — new sections should reuse existing component patterns (feature card, step, plan, quote) rather than invent new chrome.
-- If a new token is genuinely needed, add it to `:root` in `index.html` *and* document it here.
-- Test in both light and dark mode (macOS toggle is fastest).
-- Test at 360px, 760px, 1200px widths at minimum. The 480px and 900px breakpoints are the load-bearing ones.
-- After any visual change: serve the folder (`python3 -m http.server 4000`) and eyeball it in a real browser, not just in code.
-
----
-
-## Optimizations & explicit rules
-
-The rules below were gathered from auditing the site against well-formed public design systems (Genesis, ShopVibe, DocuForge, Verdana Health, CreateSpace, NomadKit). They tighten things that were previously implicit. When in doubt, follow these.
-
-### Spacing — declare an 8px grid
-
-All padding, margin, and gap values should land on a single 8px-based scale. Existing `clamp()` rules can stay (they collapse to scale stops at the inner breakpoint), but new rules must pick from the scale:
-
-```
-4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96, 128 px
-```
-
-Don't invent intermediate values like `13px` or `1.7rem`. The 4px stops (`4`, `12`, `20`) exist for fine-grained pill / chip work — prefer 8px multiples for layout.
-
-### Type — cap weights and weights-per-screen
-
-- Inter Variable has every weight from 100 to 900 — that's a trap. Use **only**: 400 (body), 500 (links/labels), 600 (eyebrow / nav / button), 700 (headings). Anything heavier than 700 is reserved for the plan price (currently 800).
-- **No more than three distinct weights in a single section.** If a section already uses 400/600/700, don't add 500 just to nudge a label.
-- **Tabular numerals** for any aligned numerics (price `199`, dates like `24-04-2026`). Add `font-feature-settings: 'tnum' 1, 'cv11', 'ss01', 'ss03';` to `.plan-amount` and any future stats. Without `tnum`, Inter's proportional digits make prices look wobbly.
-
-### Prose width
-
-Body paragraphs should never exceed **~68 characters per line** (`max-width: 68ch` or ~640px). Current ledes already cap at 36–52ch — that stays. The rule applies to long-form copy if any is added later (changelog, blog, terms). FAQ answers currently span the full 820px container; consider `max-width: 70ch` inside `.faq-item p` if answers grow.
-
-### Line-height
-
-- Headings: `1.15` (already set).
-- Body / ledes: `1.55` (already set).
-- Long paragraphs (FAQ answers, future blog content): `1.65–1.7`. FAQ already uses `1.65`. Keep that as the floor for paragraph blocks longer than ~3 lines.
-
-### Accent discipline — one rule, no exceptions
-
-`--accent` (`#E8833A`) is reserved for:
-
-1. Interactive surfaces (primary button fill, focus ring, hover tints).
-2. Wayfinding emphasis (eyebrows via `--accent-text`, step number in dark mode, FAQ open state, plan badge).
-3. The single decorative gradient blob behind the hero and CTA sections.
-
-It must **not** appear as: decorative dividers, body-copy emphasis, generic illustration fills, or random "splash" backgrounds in new sections. If a new section needs visual lift, prefer `--surface-2` alternation or a soft shadow — not more orange.
-
-### One primary action per viewport
-
-In any single viewport (hero, pricing, final CTA) there is **exactly one** `.btn-primary`. A `.btn-ghost` next to it is fine and expected. Two filled accent buttons compete and cheapen the click. The current layout already follows this — codifying it so it stays that way.
-
-### Motion budget
-
-- **One animated thing per viewport.** The hero's tilted phone is the only motion in the fold. Don't add hover-bouncing icons, marquee strips, or scroll-triggered fades on top of it.
-- **Duration:** transitions stay between **80ms and 200ms** (`0.08s–0.2s`). The existing `0.08s` button press and `0.15s` card hover are the canonical values. No 400ms+ "theatrical" eases.
-- **Easing:** plain `ease` is fine for this scale. Don't introduce cubic-bezier curves without a reason.
-- `prefers-reduced-motion: reduce` already zeros transitions and flattens transforms. Any new animation must respect that branch.
-
-### Semantic status tokens (add when needed)
-
-We currently bake the pill colors into `.pill-ok` (green) and `.pill-no` (orange). If any new component needs success/warning/error/info, **add tokens** rather than re-inventing colors:
-
-```css
---success: #1f6f3a;       /* darker green, AA on paper */
---success-soft: #d6f0dc;
---warning: #9a4414;       /* the existing pill-no foreground */
---warning-soft: #fde3d1;
---danger: #b91c1c;
---danger-soft: #fde2e2;
---info: var(--accent-text);
-```
-
-Add these only when the first new component actually needs them — don't speculate. Keep dark-mode pairs in the dark-mode override block.
-
-### Focus indicators
-
-Every interactive element must show a visible focus ring. The existing `box-shadow: 0 0 0 3px var(--ring)` on `.btn:focus-visible` is the canonical style. Apply the same treatment to:
-
-- Footer links and nav links (currently rely on browser default outline — fine, but inconsistent).
-- `.link` in the nav-actions row.
-- Any future `<input>` or `<textarea>`.
-
-Use `:focus-visible`, not `:focus`, so mouse clicks don't strobe the ring.
-
-### Image / asset hygiene
-
-- **No raster decoration.** The phone mock and all icons are SVG/CSS so the page stays under one HTTP roundtrip + the font. If a hero photo is ever added, it must use `loading="eager"` + `fetchpriority="high"` + AVIF/WebP, sized to the actual layout (no 4000px sources).
-- **No popups, ever.** No newsletter modal, cookie banner overlay, intent-exit prompt. The site is single-purpose; interruption kills trust. (The analytics tag is Umami, which doesn't need a cookie banner under GDPR — keep it that way.)
-- **OG cards and favicons** are the only raster assets the marketing surface ships (plus the screenshot/report images that ARE the content). Don't add raster decoration.
-
-### Contrast & accessibility floor
-
-- All body and label copy must meet **WCAG AA at minimum** against its background. The existing pairs (`--ink` on `--paper`, `--ink-muted` on `--paper`, `--accent-text` on `--paper`) all pass. New colors must be checked — don't eyeball it.
-- **Never rely on color alone** to convey state. The `Ja` / `Nej` pills work because they carry text *and* color. Keep that pattern for any new status indicators.
-- **Touch targets ≥ 44×44px.** `.btn` is 44px, `.btn-lg` is 52px. Footer column links are 44px-tall `flex` rows with no gap between them (`.footer-col { gap: 0 }`). Inline link rows (`.strip-icons a`, `.crumbs a`, `.footer-bottom a`) are `inline-flex` boxes with `min-height: 44px` and `margin-block: -11px`, so the hit area grows without changing the visual rhythm; their rows use `row-gap: 24px` so wrapped rows don't overlap. Nav links, the brand link and `.device-toggle` buttons have `min-height: 44px`. Any new interactive list keeps a 44px hit area the same way.
-
-### No-shadow-on-static rule (with one exception)
-
-Static cards rest on a 1px border + the `--surface` swap. They gain `--shadow` on hover. The exception is the **quote card** and the **plan card**, which both ship with shadow at rest because they are intentional focal points. Don't extend that exception to feature cards or steps — keep them visually quieter than the focal cards.
-
-### Section rhythm
-
-Adjacent full-width sections must alternate background between `--bg` and `--surface-2` (via `.section-alt`). Two `--bg` sections in a row collapse the visual rhythm. Current order — hero → strip(alt) → features → how(alt) → why → skaermbilleder(alt) → pricing → faq(alt) → cta — already does this; preserve it when reordering.
-
-### Copy length budgets
-
-- **H1:** ≤ 9 words. The current hero is 6 — good.
-- **Lede:** ≤ 35 words. Current is 30.
-- **Feature card body:** ≤ 30 words. Watch this when adding cards — the longest current card ("Før og efter-billeder") is at the ceiling.
-- **CTA button label:** ≤ 4 words. Use a verb. No "Click here" / "Learn more".
-
-### Analytics events (Umami)
-
-Conversion tracking is declarative via `data-umami-event` (+ `data-umami-event-*` props) — no extra script for links/buttons. The one scripted exception is FAQ opens (a tiny `toggle`-listener, guarded on `window.umami`). Current events; follow the same names/props when adding sections or pages:
+Unchanged. Conversion tracking is declarative via `data-umami-event` (+ `data-umami-event-*` props); the one scripted exception is FAQ opens.
 
 | Event | Props | Where |
 | --- | --- | --- |
 | `signup-click` | `placement`: `nav` \| `hero` \| `pricing` \| `cta-bottom` \| `footer` | Every link to `app.billederapport.dk/signup` |
 | `open-app-click` | `placement`: `cta-bottom` \| `footer` | Links to the app root |
-| `report-preview-click` | `placement`: `hero` | Hero ghost CTA anchoring to `#rapport` |
+| `report-preview-click` | `placement`: `hero` | Hero secondary CTA anchoring to `#rapport` |
 | `report-pdf-download` | — | The example-report PDF button |
-| `template-view-click` | `placement`: `hero` | Ghost CTA on the skabelon pages anchoring to `#skabelon` |
-| `template-download` | `template`: the page slug (e.g. `mangelliste-skabelon`) | "Download som Word" button above each skabelon sheet |
+| `template-view-click` | `placement`: `hero` | Secondary CTA on the skabelon pages anchoring to `#skabelon` |
+| `template-download` | `template`: the page slug | "Download som Word" above each skabelon sheet |
 | `device-toggle` | `device`: `mobile` \| `tablet` \| `desktop` | Screenshot gallery toggle |
 | `faq-open` | `question`: the question text | Every `.faq-item` (scripted) |
 
-Rules: every new signup/open-app link must carry the event + a `placement` prop; reuse existing event names across pages (funnels are cross-page); never add a new analytics vendor or move tracking into inline `onclick`.
+Every new signup or open-app link carries the event and a `placement` prop; reuse existing names across pages; never add a vendor or move tracking into inline `onclick`.
 
-### Things to never do on this site
+## When making changes
 
-- Add a hamburger menu. Subpages have four nav links and the front page seven, with the two `.nav-extra` links dropping out at 760–899px — they fit, and a hamburger on a nav this short is admitting defeat.
-- Introduce a CSS framework (Tailwind, Bootstrap, etc.) or a JS framework. The site is a single static file; that's the feature.
-- Add a chat-widget, intercom bubble, or "AI assistant" floater. The product is the link; the page sells it.
-- Use stock photography of generic "professionals shaking hands". The CSS phone mock is the brand visual.
-- Use lorem ipsum, even temporarily. Write real Danish copy or leave the section out.
+- Reuse the existing patterns (fact row, definition list, hairline table, well block, plan card) rather than inventing chrome. If a new token is needed, add it to `:root` in `index.html` *and* here in the same change.
+- Test light and dark, and 360px, 760px and 1200px. The 560px, 820px and 900px breakpoints are load-bearing.
+- After any visual change, serve the folder (`python3 -m http.server 4000`) and look at it in a browser.
+- Any content change bumps the page's `<lastmod>` in `sitemap.xml` and the `dateModified` in its JSON-LD, and updates `llms.txt` / `llms-full.txt` where sections, pricing or FAQ changed.
+
+## Things to never do on this site
+
+- Use a cream, paper, beige, stone or ivory background, or a terracotta, coral or orange accent on it.
+- Put a coloured or italic phrase inside a headline, or an eyebrow or kicker label above one.
+- Use tracked uppercase small text as a labelling style, or monospace for anything but a real identifier.
+- Add gradients, glassmorphism, coloured shadows, hover lifts, scroll-triggered fades or rotated elements.
+- Give static cards a shadow. Hairlines separate; `--shadow-1` is for the plan card only.
+- Use amber or crimson decoratively, or ink lighter than `--subtle` for text.
+- Add a hamburger menu, a CSS or JS framework, a chat widget, a cookie banner or any popup.
+- Use stock photography, illustration or emoji. The framed screenshots are the brand visual.
+- Use lorem ipsum, even temporarily.
+
+## Migration checklist
+
+Work in this order so the live site never mixes the two systems for long:
+
+1. ~~**Tokens and type.**~~ Done 2026-12-06. Replace the `:root` block in `index.html` and the subpages with the tokens above; swap the font preload and `@font-face` to a self-hosted Source Sans 3 variable woff2; remove the Inter stylistic sets.
+2. ~~**Components.**~~ Done 2026-12-06, including the 404 page. Rebuild header, hero (fact row, upright phone), strip, features (definition list), steps (table), quote well, pricing card, carousel chrome, FAQ, CTA well and footer per this document. Delete the gradient blobs, the plan badge and the accent ring.
+3. ~~**Logo and icons.**~~ Done 2026-12-06 (dark variant: light ink, sun `#6FAF95` so it reads on the dark canvas). The app repo's own `logo/` assets are part of step 4. Recolour `assets/logo/*.svg`, regenerate favicon and app icons.
+4. **App.** Port the same tokens to `app.billederapport.dk/sites/app/src/app.css` (Inter stays as the app font). Issue #380 there currently aligns the app to the *old* palette; redirect it to this one before merging.
+5. **Screenshots, report and OG cards.** Recapture the framed Playwright shots and the example PDF (`make import-screenshots`, `make import-report-pdf`) from the restyled app, then recapture every OG card. The OG cards show the hero, so recapture them after the screenshots.
+6. **Check.** Light and dark, 360 / 760 / 1200 px, contrast of every state pill, `lastmod` bumps.
