@@ -68,13 +68,13 @@
 :root {
   --ink: #1a2332;
   --ink-soft: #3a4657;
-  --ink-muted: #677184;
+  --ink-muted: #586274;
   --paper: #f5f1ea;
   --paper-soft: #faf6ef;
   --paper-strong: #ece6db;
   --accent: #e8833a;
   --accent-strong: #d37128;
-  --accent-text: #b5541e;
+  --accent-text: #9e4715;
   --accent-soft: #fff2e6;
   --dark-bg: #0e1520;
   --dark-surface: #141c2a;
@@ -912,7 +912,7 @@ button {
 @media (prefers-color-scheme: dark) {
   .step-num {
     background: var(--accent);
-    color: #fff;
+    color: var(--ink);
   }
 }
 .step h3 {
@@ -982,7 +982,7 @@ button {
 }
 .plan-tagline {
   margin: -0.5rem 0 1.25rem;
-  color: var(--accent-strong);
+  color: var(--accent-text);
   font-weight: 600;
   font-size: 0.95rem;
 }
@@ -1006,7 +1006,7 @@ button {
   top: -12px;
   right: 20px;
   background: var(--accent);
-  color: #fff;
+  color: var(--ink);
   font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -1421,7 +1421,7 @@ button {
   margin-top: 16px;
   display: grid;
   gap: 16px;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
 }
 .tpl-trade {
   padding: 20px;
@@ -1500,8 +1500,6 @@ button {
 .tpl-notes .why-list {
   margin-top: 8px;
 }
-.tpl-answer a,
-.tpl-notes a,
 .tpl-download {
   display: flex;
   flex-direction: column;
@@ -1515,6 +1513,8 @@ button {
   color: var(--text-muted);
   font-size: 0.85rem;
 }
+.tpl-answer a,
+.tpl-notes a,
 .tpl-print-hint a {
   color: var(--accent-text);
   text-decoration: none;
@@ -1559,7 +1559,7 @@ button {
     font-size: 0.85rem;
   }
   .tpl-table th {
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     letter-spacing: 0.02em;
   }
   .tpl-item {
@@ -1711,6 +1711,48 @@ button {
     break-inside: avoid;
   }
 }
+/* ---------- Tap targets: 44px hit areas (#107) ----------
+   Links in lists get a 44px-tall box. Where the visual rhythm must stay,
+   negative block margins cancel the extra height, and the row gap is
+   widened so wrapped rows don't overlap. */
+.nav .brand,
+.nav-links a,
+.device-toggle button {
+  min-height: 44px;
+}
+.nav-links {
+  align-items: center;
+}
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+}
+.site-footer .brand {
+  padding-block: 8px;
+  margin-block: -8px;
+}
+.footer-col {
+  gap: 0;
+}
+.footer-col a {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+}
+.strip-icons,
+.crumbs ol,
+.footer-bottom {
+  row-gap: 24px;
+}
+.strip-icons a,
+.crumbs a,
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-block: -11px;
+}
     </style>
 
     <script type="application/ld+json">
@@ -1796,7 +1838,7 @@ button {
           "description": "Gratis mangelliste skabelon til afleveringsforretning, afhjælpningsgennemgang og byggetilsyn med sagsoplysninger, mangeltabel (nr., placering, fag, beskrivelse, foto, kategori, ansvarlig, frist, udbedret), opfølgning ved 1-års og 5-års eftersyn og underskrifter. Kan printes eller sættes op som skabelon i Billederapport.",
           "inLanguage": "da-DK",
           "datePublished": "2026-11-28",
-          "dateModified": "2026-11-28",
+          "dateModified": "2026-12-06",
           "isPartOf": {
             "@id": "https://billederapport.dk/#website"
           },

@@ -20,7 +20,7 @@ Defined in `index.html` `:root`. Reference via `var(--token)` — never hardcode
 | --- | --- | --- |
 | `--ink` | `#1a2332` | Primary text, dark surfaces |
 | `--ink-soft` | `#3a4657` | Secondary text |
-| `--ink-muted` | `#677184` | Tertiary / labels |
+| `--ink-muted` | `#586274` | Tertiary / labels (5.46:1 on paper, 4.95:1 on paper-strong) |
 
 ### Paper (backgrounds)
 | Token | Light | Role |
@@ -34,7 +34,7 @@ Defined in `index.html` `:root`. Reference via `var(--token)` — never hardcode
 | --- | --- | --- |
 | `--accent` | `#e8833a` | Primary CTA fill, photo annotation strokes |
 | `--accent-strong` | `#d37128` | Hover state, icon foregrounds on light |
-| `--accent-text` | `#b5541e` | Accent text on paper (AA contrast) |
+| `--accent-text` | `#9e4715` | Accent text on paper (5.54:1 on paper, 5.02:1 on paper-strong) |
 | `--accent-soft` | `#fff2e6` | Tinted icon backgrounds |
 | `--ring` | `rgba(232, 131, 58, 0.35)` | Focus outline |
 
@@ -101,6 +101,8 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 ### Header / nav
 - Sticky, translucent, blurred. Brand mark swaps between `logo-color.svg` (light) and `logo-dark.svg` (dark) via `prefers-color-scheme`.
 - Nav links hidden below `760px` viewport; nav actions become pill-bordered chips on mobile.
+- The front page has seven nav links. The two least-used (Hvorfor, Rapport) carry `.nav-extra`: hidden at 760–899px, shown (`inline-flex`) from `900px`, so the nav never overflows. Subpages have four links and no `.nav-extra`.
+- Nav links and the brand link are at least 44px tall (`inline-flex`, `min-height: 44px`).
 - Below `400px` the brand name text hides — only the logo mark remains.
 
 ### Hero
@@ -122,13 +124,14 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 - Inline list of categories (Ejendom, Skader & forsikring, Byggeri, Service, Rådgivning) with accent-stroked icons.
 
 ### Feature cards (`.feature`)
-- 3-up grid above 860px (`repeat(3, 1fr)`) on pages with six cards; `auto-fit minmax(260px, 1fr)` below. The front page's eight cards stay on `auto-fit` (4 + 4).
+- Subpages (six cards): `auto-fit minmax(260px, 1fr)`, then `repeat(3, 1fr)` from `860px`.
+- Front page (eight cards): 1 column, `repeat(2, 1fr)` from `600px`, `repeat(4, 1fr)` from `1140px` (4 + 4), so rows are always full.
 - Padding `1.5rem`, radius `--radius-lg`, 44×44 accent-soft icon tile with `--accent-strong` stroke.
 - Hover: `translateY(-2px)`, gain `--shadow`, border tints toward accent (`color-mix(... --accent 30%, --border)`).
 
 ### Steps (`.step`)
 - 3-up from `720px` (`repeat(3, 1fr)`), stacked below.
-- Numbered circle badge (`--ink` background, paper text; flips to accent in dark mode) anchored at top-left, overlapping the card by 16px.
+- Numbered circle badge (`--ink` background, paper text; in dark mode `--accent` background with `--ink` text, 5.82:1) anchored at top-left, overlapping the card by 16px.
 - Same card chrome as features.
 
 ### Why / quote
@@ -138,22 +141,24 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 
 ### Pricing
 - Single plan (`.plans-single`, max 440px). The card is always "featured": tinted accent border + outer accent ring via dual shadow.
+- `.plan-badge` — `--accent` pill with `--ink` text (5.82:1), 0.75rem / 700. `.plan-tagline` uses `--accent-text`.
 - `.plan-amount` 2.5rem 800-weight, `.plan-unit` muted.
 - Checklist items prefixed by a CSS-drawn accent checkmark (rotated borders, no icon font).
 - `.plan-promise` sits between the CTA button and `.plan-foot`: a `--surface-2` block (16px padding, `--radius-sm`, `0.85rem`/1.65) holding the agreement plan — the commitments that remove purchase risk (no card up front, no lock-in, data export). `strong` inside it flips to `--text`. One per page; don't repeat it in the hero or the closing CTA.
 
 ### Screenshots gallery / carousel (`.carousel` + `.shots-grid`)
 - Sits between the **Why** section and **Pricing**, with `.section-alt` background.
-- A pill-style `.device-toggle` above the carousel switches between **Mobil / Tablet / Desktop** by rewriting each `<picture>`'s `srcset`. Each `.shot` carries `data-mobile-*`, `data-tablet-*`, `data-desktop-*` attributes the script reads from.
+- A pill-style `.device-toggle` (buttons `min-height: 44px`) above the carousel switches between **Mobil / Tablet / Desktop** by rewriting each `<picture>`'s `srcset`. Each `.shot` carries `data-mobile-*`, `data-tablet-*`, `data-desktop-*` attributes the script reads from.
 - The `.shots-grid` itself is a horizontal flex carousel (not a grid) with `scroll-snap-type: x mandatory`. Visible-item counts per device: **3 mobile / 2 tablet / 1 desktop**, computed as `flex: 0 0 max(<floor>, calc((100% - <gap-sum>) / N))` so very narrow viewports fall back to a minimum item width and the rest scrolls.
-- Round `.carousel-arrow` buttons sit on the left/right edges of `.carousel` (44×44, paper-on-paper at rest, ink-on-paper on hover). Disabled when at the start/end. They scroll the track by one item via `scrollBy`. Respects `prefers-reduced-motion` by switching to instant scroll.
+- Round `.carousel-arrow` buttons sit on the left/right edges of `.carousel` (44×44, paper-on-paper at rest, ink-on-paper on hover). Disabled when at the start/end. From `760px` they hang into the gutter by `calc(-1 * clamp(1rem, 2vw, 22px))` (never further than the container padding, so they can't push the page sideways); below that they sit at `-8px`. They scroll the track by one item via `scrollBy`. Respects `prefers-reduced-motion` by switching to instant scroll.
 - Each `.shot` is a framed device `<picture>` (AVIF + WebP, lazy-loaded) plus a centred `.shot-caption` with `<h3>` title + 1-line `<p>` description (≤ 15 words, ≤ 32ch).
 - No card chrome — just `filter: drop-shadow(...)` on `.shot-img` so the shadow follows the rounded device outline. The framed PNGs carry the visual weight.
 - Source PNGs live in the app repo under `tests/screenshots/output-framed/{iphone-16-pro,ipad-pro,desktop}/…`. Pre-resize new ones to **500 / 1200 / 1800 px** wide respectively (mobile is small enough that 500 px stays crisp at 2×; tablet and desktop need the larger sources so retina displays don't blur the upscaled frame). Encode AVIF (q=65) + WebP (q=85). Keep per-form-factor weight under ~400 KB per format.
 
 ### Skabelon download (`.tpl-download`)
 - Sits directly above the `.tpl-sheet` on every skabelon page: one `.btn-primary` "Download som Word" (inline download icon) and a muted `.tpl-download-note` under it. Hidden in print (`.tpl-noprint`).
-- Links to `assets/skabeloner/<slug>.docx`, generated from the page's own sheet by `scripts/build-docx-templates.py` (`make templates-docx`). Re-run it whenever a sheet changes, and add new skabelon pages to its `PAGES` map.
+- Links to `assets/skabeloner/<slug>.docx` (e.g. `assets/skabeloner/mangelliste-skabelon.docx`; one file per skabelon page: ks-skabelon, legepladsinspektion-skema, mangelliste-skabelon, servicerapport-skabelon, skadesrapport-skabelon), generated from the page's own sheet by `scripts/build-docx-templates.py` (`make templates-docx`). Re-run it whenever a sheet changes, and add new skabelon pages to its `PAGES` map.
+- Inside the sheet, wide `.tpl-table`s sit in a `.tpl-table-wrap` (`overflow-x: auto`) so they scroll on their own, and grids use `minmax(min(<n>px, 100%), 1fr)` (e.g. `.tpl-trades`), so the page never scrolls sideways at 320px.
 
 ### FAQ
 - `<details>` / `<summary>` per item, no JS toggles. Sits in a `.section-alt` background so the white `--surface` items pop.
@@ -189,12 +194,12 @@ Phone mock uses a custom `44px` outer / `32px` inner radius.
 - Skip link (`.skip-link`) positioned off-screen until focused, jumps to `#main`.
 - All decorative SVGs carry `aria-hidden="true"`. The phone mock container also.
 - Buttons and links have visible focus rings via `box-shadow: 0 0 0 3px var(--ring)`.
-- Color contrast: `--accent-text` (`#B5541E`) on `--paper` for any orange copy — meets WCAG AA. Body text is `--ink` on `--paper`, well above AAA.
+- Color contrast: `--accent-text` (`#9E4715`) on `--paper` for any orange copy — 5.54:1 (5.02:1 on `--paper-strong`), WCAG AA. `--ink-muted` (`#586274`) is 5.46:1 on paper, 4.95:1 on paper-strong. Text on an `--accent` fill (primary button, plan badge, dark-mode step number) is `--ink`, 5.82:1 — never white (2.7:1). Body text is `--ink` on `--paper`, well above AAA.
 - `prefers-reduced-motion: reduce` flattens transforms (phone tilt, hero card rotation) and zeros transitions.
 
 ## Performance
 
-- Single-file HTML (~64KB), inline CSS, inline structured data, one tiny script for the footer year + the Umami analytics tag.
+- Single-file HTML (`index.html` ≈ 111 KB / 114,000 bytes raw, ≈ 22 KB gzipped), inline CSS, inline structured data, one tiny script for the footer year + the Umami analytics tag.
 - Font preloaded; Latin-subset `InterVariable-v2.woff2`. Filename is intentionally versioned to bust Cloudflare edge cache when the file changes.
 - `dns-prefetch` for `app.billederapport.dk` and the Umami host.
 - No client-side JS framework. Do not introduce one for marketing-page features — write CSS or static HTML instead.
@@ -304,7 +309,7 @@ Use `:focus-visible`, not `:focus`, so mouse clicks don't strobe the ring.
 
 - All body and label copy must meet **WCAG AA at minimum** against its background. The existing pairs (`--ink` on `--paper`, `--ink-muted` on `--paper`, `--accent-text` on `--paper`) all pass. New colors must be checked — don't eyeball it.
 - **Never rely on color alone** to convey state. The `Ja` / `Nej` pills work because they carry text *and* color. Keep that pattern for any new status indicators.
-- **Touch targets ≥ 44×44px.** Current `.btn` is 44px, `.btn-lg` is 52px — good. Footer link rows are tight; ensure any new interactive list keeps a 44px hit area even when the visible text is small.
+- **Touch targets ≥ 44×44px.** `.btn` is 44px, `.btn-lg` is 52px. Footer column links are 44px-tall `flex` rows with no gap between them (`.footer-col { gap: 0 }`). Inline link rows (`.strip-icons a`, `.crumbs a`, `.footer-bottom a`) are `inline-flex` boxes with `min-height: 44px` and `margin-block: -11px`, so the hit area grows without changing the visual rhythm; their rows use `row-gap: 24px` so wrapped rows don't overlap. Nav links, the brand link and `.device-toggle` buttons have `min-height: 44px`. Any new interactive list keeps a 44px hit area the same way.
 
 ### No-shadow-on-static rule (with one exception)
 
@@ -340,7 +345,7 @@ Rules: every new signup/open-app link must carry the event + a `placement` prop;
 
 ### Things to never do on this site
 
-- Add a hamburger menu. Nav has four items — they fit, and a hamburger on a 5-link nav is admitting defeat.
+- Add a hamburger menu. Subpages have four nav links and the front page seven, with the two `.nav-extra` links dropping out at 760–899px — they fit, and a hamburger on a nav this short is admitting defeat.
 - Introduce a CSS framework (Tailwind, Bootstrap, etc.) or a JS framework. The site is a single static file; that's the feature.
 - Add a chat-widget, intercom bubble, or "AI assistant" floater. The product is the link; the page sells it.
 - Use stock photography of generic "professionals shaking hands". The CSS phone mock is the brand visual.

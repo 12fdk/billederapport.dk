@@ -52,13 +52,13 @@
 :root {
   --ink: #1a2332;
   --ink-soft: #3a4657;
-  --ink-muted: #677184;
+  --ink-muted: #586274;
   --paper: #f5f1ea;
   --paper-soft: #faf6ef;
   --paper-strong: #ece6db;
   --accent: #e8833a;
   --accent-strong: #d37128;
-  --accent-text: #b5541e;
+  --accent-text: #9e4715;
   --accent-soft: #fff2e6;
   --dark-bg: #0e1520;
   --dark-surface: #141c2a;
@@ -451,6 +451,48 @@ ol {
     animation-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
+}
+/* ---------- Tap targets: 44px hit areas (#107) ----------
+   Links in lists get a 44px-tall box. Where the visual rhythm must stay,
+   negative block margins cancel the extra height, and the row gap is
+   widened so wrapped rows don't overlap. */
+.nav .brand,
+.nav-links a,
+.device-toggle button {
+  min-height: 44px;
+}
+.nav-links {
+  align-items: center;
+}
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+}
+.site-footer .brand {
+  padding-block: 8px;
+  margin-block: -8px;
+}
+.footer-col {
+  gap: 0;
+}
+.footer-col a {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+}
+.strip-icons,
+.crumbs ol,
+.footer-bottom {
+  row-gap: 24px;
+}
+.strip-icons a,
+.crumbs a,
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-block: -11px;
 }
     </style>
 
