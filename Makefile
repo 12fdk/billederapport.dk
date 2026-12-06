@@ -20,7 +20,7 @@ help:
 
 # Pull the latest framed screenshots from the sibling app repo and re-encode
 # them as AVIF + WebP at the sizes the marketing site uses. Thin wrapper
-# around scripts/import-screenshots.sh — see that script for the slug →
+# around scripts/import-screenshots.py — see that script for the slug →
 # source mapping and quality settings.
 #
 # Usage:
@@ -28,7 +28,7 @@ help:
 #   make import-screenshots APP_REPO=/path/to/app.billederapport.dk
 #   make import-screenshots APP_FRAMED_DIR=/custom/output-framed
 import-screenshots:
-	@APP_FRAMED_DIR="$(APP_FRAMED_DIR)" scripts/import-screenshots.sh
+	@APP_FRAMED_DIR="$(APP_FRAMED_DIR)" uv run --script scripts/import-screenshots.py
 
 # Render the demo PDF report from the app repo into AVIF + WebP page previews
 # and copy the source PDF into assets/report/ for download. Thin wrapper

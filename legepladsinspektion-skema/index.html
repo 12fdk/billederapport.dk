@@ -628,170 +628,7 @@ button {
   }
 }
 
-/* ---------- Mock phone (vertical pages) ---------- */
-.hero-visual:has(.phone-screen) {
-  aspect-ratio: 9 / 17;
-  pointer-events: none;
-}
-.hero-visual .phone:has(.phone-screen) {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  padding: 10px;
-  background: #0e1a2b;
-  border-radius: 40px;
-  filter: drop-shadow(0 12px 32px rgba(14, 26, 43, 0.12));
-}
-.phone-notch {
-  position: absolute;
-  top: 20px;
-  left: 50%;
-  z-index: 2;
-  width: 84px;
-  height: 22px;
-  transform: translateX(-50%);
-  background: #000;
-  border-radius: var(--radius-full);
-}
-.phone-screen {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  padding: 52px 16px 16px;
-  background: #ffffff;
-  color: #0e1a2b;
-  border-radius: 31px;
-  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-}
-.mock-header {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid rgba(14, 26, 43, 0.12);
-}
-.mock-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: var(--radius-full);
-  background: #2f5d4f;
-}
-.mock-title {
-  flex: 1;
-  font-size: 0.95rem;
-  font-weight: 600;
-}
-.mock-badge,
-.mock-pill {
-  flex: 0 0 auto;
-  padding: 1px 8px;
-  border: 1px solid #e5d696;
-  border-radius: var(--radius-full);
-  background: #f8f2da;
-  color: #7a5e10;
-  font-size: 0.7rem;
-  font-weight: 600;
-}
-.mock-section-title {
-  margin-top: 6px;
-  color: #5c6678;
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-.mock-row,
-.mock-q {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  padding: 6px 0;
-  border-bottom: 1px solid rgba(14, 26, 43, 0.08);
-  font-size: 0.8rem;
-}
-.mock-label {
-  color: #5c6678;
-}
-.mock-value {
-  font-weight: 600;
-  text-align: right;
-}
-.mock-q-text {
-  font-weight: 500;
-}
-.mock-pill.pill-ok {
-  border-color: #a5d6b9;
-  background: #e2f3e9;
-  color: #1d6b41;
-}
-.mock-pill.pill-no {
-  border-color: #e4b9b9;
-  background: #f7eaea;
-  color: #7a1f1f;
-}
-.mock-pill.pill-note {
-  border-color: #a9c5ea;
-  background: #e3edfa;
-  color: #24558f;
-}
-.mock-hint {
-  margin-top: -4px;
-  color: #5c6678;
-  font-size: 0.68rem;
-}
-.mock-photo {
-  position: relative;
-  flex: 1;
-  min-height: 90px;
-  margin-top: 4px;
-  overflow: hidden;
-  border-radius: var(--radius-sm);
-  background: #8c94a3;
-}
-.photo-anno-circle {
-  position: absolute;
-  left: 22%;
-  top: 30%;
-  width: 60px;
-  height: 60px;
-  border: 3px solid #f2c94c;
-  border-radius: var(--radius-full);
-}
-.photo-anno-arrow {
-  position: absolute;
-  right: 14%;
-  bottom: 18%;
-}
-.photo-anno-arrow path {
-  stroke: #f2c94c;
-}
-.photo-timestamp {
-  position: absolute;
-  left: 8px;
-  bottom: 8px;
-  padding: 2px 6px;
-  border-radius: var(--radius-sm);
-  background: rgba(14, 26, 43, 0.75);
-  color: #fff;
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-}
-.mock-cta {
-  display: flex;
-  flex: 0 0 auto;
-  align-items: center;
-  justify-content: center;
-  height: 44px;
-  margin-top: auto;
-  border-radius: var(--radius);
-  background: #2c5a8c;
-  color: #fff;
-  font-size: 0.875rem;
-  font-weight: 600;
-}
+/* ---------- Hero card ---------- */
 .hero-card {
   position: absolute;
   left: -8%;
@@ -833,23 +670,6 @@ button {
     position: static;
     margin: 16px auto 0;
     max-width: 340px;
-  }
-  .hero-visual:has(.hero-card) {
-    aspect-ratio: auto;
-  }
-  .hero-visual:has(.hero-card) .phone {
-    aspect-ratio: 9 / 17;
-    height: auto;
-  }
-}
-@media (max-width: 480px) {
-  .phone-screen .mock-photo {
-    min-height: 56px;
-  }
-  .photo-anno-circle {
-    top: 12%;
-    width: 44px;
-    height: 44px;
   }
 }
 
@@ -2182,52 +2002,22 @@ button {
             </ul>
           </div>
 
-          <div class="hero-visual" aria-hidden="true">
-            <div class="phone">
-              <div class="phone-notch"></div>
-              <div class="phone-screen">
-                <div class="mock-header">
-                  <span class="mock-dot"></span>
-                  <span class="mock-title">Legepladsskema</span>
-                  <span class="mock-badge">Skabelon</span>
-                </div>
-                <div class="mock-section-title">Redskab</div>
-                <div class="mock-row">
-                  <span class="mock-label">Nr. 3</span>
-                  <span class="mock-value">Gyngestativ · 2 sæder</span>
-                </div>
+          <div class="hero-visual">
+            <picture class="phone">
+              <source type="image/avif" srcset="/assets/screenshots/trade-legeplads-360.avif 360w, /assets/screenshots/trade-legeplads-720.avif 720w" sizes="(max-width: 480px) 300px, 360px" />
+              <source type="image/webp" srcset="/assets/screenshots/trade-legeplads-360.webp 360w, /assets/screenshots/trade-legeplads-720.webp 720w" sizes="(max-width: 480px) 300px, 360px" />
+              <img
+                src="/assets/screenshots/trade-legeplads-720.webp"
+                alt="Billederapport på en iPhone: en legepladsinspektion. Punktet “Klatrestativ” er markeret som kritisk, med beskrivelse og foto af råd i stolpefoden."
+                width="720"
+                height="1472"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
 
-                <div class="mock-section-title">Driftsinspektion</div>
-                <div class="mock-q">
-                  <span class="mock-q-text">Stabilitet og fundament</span>
-                  <span class="mock-pill pill-ok">OK</span>
-                </div>
-                <div class="mock-q">
-                  <span class="mock-q-text">Kæder og sjækler</span>
-                  <span class="mock-pill pill-note">Bemærkning</span>
-                </div>
-                <div class="mock-q">
-                  <span class="mock-q-text">Faldunderlag</span>
-                  <span class="mock-pill pill-no">Fejl</span>
-                </div>
-                <div class="mock-hint">Foto påkrævet ved fejl</div>
-
-                <div class="mock-photo">
-                  <div class="photo-anno photo-anno-circle"></div>
-                  <div class="photo-anno photo-anno-arrow">
-                    <svg viewBox="0 0 60 60" width="60" height="60" aria-hidden="true">
-                      <path d="M6 54 L48 12" stroke="#F2C94C" stroke-width="4" stroke-linecap="round" fill="none" />
-                      <path d="M48 12 L36 14 M48 12 L46 24" stroke="#F2C94C" stroke-width="4" stroke-linecap="round" fill="none" />
-                    </svg>
-                  </div>
-                  <span class="photo-timestamp">28-11-2026 · 08:12</span>
-                </div>
-
-                <div class="mock-cta">Tilføj til rapporten</div>
-              </div>
-            </div>
-
-            <div class="hero-card">
+            <div class="hero-card" aria-hidden="true">
               <div class="hero-card-icon">
                 <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
                   <path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />

@@ -4,7 +4,7 @@ The single source of truth for the visual language of `billederapport.dk`. Match
 
 The system is adapted from **Cadrify** (designmd.ai, `eugene-mccarthy/cadrify`): quiet operational software that looks like a well-run public service, not a start-up landing page. It replaced the earlier cream-paper-and-orange system in December 2026 because that look had become the default output of AI site generators and no longer set Billederapport apart.
 
-> **Migration status (2026-12-06).** Every page, the 404 page, the logo and the icons follow this system. Still in the old orange look: the framed app screenshots, the example PDF report and the OG cards, because they are captured from the app, which has not been restyled yet. See the "Migration checklist" at the end of this file.
+> **Migration status (2026-12-06).** Every page, the 404 page, the logo, the icons, the app (app repo PR #383) and the framed app screenshots follow this system. Still in the old orange look: the example PDF report and the OG cards. See the "Migration checklist" at the end of this file.
 
 ## Design principles
 
@@ -166,12 +166,12 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 - Left: `h1` (max `18ch`), lede, a CTA row (`.btn-primary` + `.btn-secondary`), then `.facts`.
 - `.facts`: a row of three fact items under a `1px --hair-strong` top rule. Each item is a `--slate` label over a 600 `--ink` value: "Pris / 199 kr pr. måned ekskl. moms", "Brugere / Ubegrænset", "Prøveperiode / 14 dage, intet kort". Keep these facts identical to the pricing card and FAQ. Below `900px` the items stack with `--hair-soft` dividers. This replaces the old one-line `.hero-price` with middle dots.
 - Right: the **framed iPhone screenshot** (`.phone` wrapping a `<picture>`, AVIF + WebP, eager, `fetchpriority="high"`). Upright, no rotation. The frame is baked into the source PNG; the CSS adds only an ink-tinted `filter: drop-shadow(0 12px 32px rgba(14,26,43,.12))`.
-- Vertical pages: the phone is a CSS-drawn mock (`.phone` > `.phone-screen` with `.mock-*` rows), drawn in the app's own look: white screen, hairline rows, state pills in the state colours, a civic-blue action button, a yellow annotation on the photo. It stays light in dark mode, like a real screenshot would. The floating `.hero-card` is a white panel with a `--hair` border and `--shadow-1`, above the phone's top-right corner from `900px` (clear of the screen content), and under the phone below. No rotation.
+- Vertical pages: the same framed iPhone screenshot, showing a report from that trade (`trade-<key>-{360,720}`): the trade's own template, a finding with status, description and a photo from the trade, the other findings folded. The shots come from the app repo's trade showcase (`make screenshots-trades`, data in `sites/app/tests/screenshots/trades/trades.ts`). Pages for the same trade share a shot; `/loesninger` shows the report list with every trade. The floating `.hero-card` is a white panel with a `--hair` border and `--shadow-1`, above the phone's top-right corner from `900px`, and under the phone below. It is decorative (`aria-hidden`); the screenshot carries the alt text. No rotation.
 - Trust points: a plain list with `--brand` check icons (Lucide `check`, 1.5px stroke, 20px).
 
 ### Phone screenshot (`.phone`)
-- A `<picture>` wrapper only. Source PNGs come from the app repo's framed Playwright shots and must be recaptured after the app adopts this system; the current shots show the old orange UI.
-- Pre-resize to 720px wide, AVIF (q=65) + WebP (q=85).
+- A `<picture>` wrapper only. Source PNGs come from the app repo's framed Playwright shots (`make screenshots`, `make screenshots-trades`); `make import-screenshots` re-encodes them with `scripts/import-screenshots.py` (Pillow, runs under `uv`).
+- Pre-resize to 720px wide (plus 360px for the trade heroes), AVIF + WebP.
 
 ### Strip / social proof
 - Sits directly under the hero inside the container: a `1px --hair` line above and below, `16px` padding.
@@ -204,7 +204,6 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 - Unchanged mechanics (device toggle rewriting `srcset`, scroll-snap track, arrows, visible-item counts 3 / 2 / 1, source sizes 500 / 1200 / 1800 px).
 - `.device-toggle` buttons are `.btn-secondary` at `40px` with the active one as `.btn-primary`. Arrows are white `44px` circles with a `--hair` border and `--shadow-2`; disabled at 45% opacity.
 - Captions: `h3` 600 `17px`, one line of `--slate` `15px`.
-- Recapture every shot after the app adopts this system.
 
 ### Skabelon download (`.tpl-download`)
 - Unchanged: one `.btn-primary` "Download som Word" above the sheet, a `--slate` note under it, hidden in print, `data-umami-event="template-download"`. Wide tables in the sheet stay in `.tpl-table-wrap` with `overflow-x: auto`.
@@ -305,6 +304,6 @@ Work in this order so the live site never mixes the two systems for long:
 1. ~~**Tokens and type.**~~ Done 2026-12-06. Replace the `:root` block in `index.html` and the subpages with the tokens above; swap the font preload and `@font-face` to a self-hosted Source Sans 3 variable woff2; remove the Inter stylistic sets.
 2. ~~**Components.**~~ Done 2026-12-06, including the 404 page. Rebuild header, hero (fact row, upright phone), strip, features (definition list), steps (table), quote well, pricing card, carousel chrome, FAQ, CTA well and footer per this document. Delete the gradient blobs, the plan badge and the accent ring.
 3. ~~**Logo and icons.**~~ Done 2026-12-06 (dark variant: light ink, sun `#6FAF95` so it reads on the dark canvas). The app repo's own `logo/` assets are part of step 4. Recolour `assets/logo/*.svg`, regenerate favicon and app icons.
-4. **App.** Port the same tokens to `app.billederapport.dk/sites/app/src/app.css` (Inter stays as the app font). Issue #380 there currently aligns the app to the *old* palette; redirect it to this one before merging.
-5. **Screenshots, report and OG cards.** Recapture the framed Playwright shots and the example PDF (`make import-screenshots`, `make import-report-pdf`) from the restyled app, then recapture every OG card. The OG cards show the hero, so recapture them after the screenshots.
+4. ~~**App.**~~ Done 2026-12-06 in app repo PR #383. Port the same tokens to `app.billederapport.dk/sites/app/src/app.css` (Inter stays as the app font). Issue #380 there currently aligns the app to the *old* palette; redirect it to this one before merging.
+5. **Screenshots, report and OG cards.** Screenshots done 2026-12-06 (`make import-screenshots`), including a real trade screenshot in every vertical page's hero. Still to do: the example PDF (`make import-report-pdf`) from the restyled app, then every OG card. The OG cards show the hero, so recapture them after the screenshots.
 6. **Check.** Light and dark, 360 / 760 / 1200 px, contrast of every state pill, `lastmod` bumps.
