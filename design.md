@@ -4,7 +4,7 @@ The single source of truth for the visual language of `billederapport.dk`. Match
 
 The system is adapted from **Cadrify** (designmd.ai, `eugene-mccarthy/cadrify`): quiet operational software that looks like a well-run public service, not a start-up landing page. It replaced the earlier cream-paper-and-orange system in December 2026 because that look had become the default output of AI site generators and no longer set Billederapport apart.
 
-> **Migration status.** This document describes the target. Until `index.html`, the logo files and the framed screenshots have been reworked to match, the live site still shows the old palette. Work through the "Migration checklist" at the end of this file.
+> **Migration status (2026-12-06).** Every page, the 404 page, the logo and the icons follow this system. Still in the old orange look: the framed app screenshots, the example PDF report and the OG cards, because they are captured from the app, which has not been restyled yet. See the "Migration checklist" at the end of this file.
 
 ## Design principles
 
@@ -92,6 +92,9 @@ Filled primary buttons keep the deep `#2C5A8C` with white text in dark mode. Sta
 
 ### Semantic aliases
 - `--bg`, `--surface`, `--well`, `--text` (= `--ink`), `--text-muted` (= `--slate`), `--border` (= `--hair`) swap by colour scheme. Prefer these in component rules.
+- `--link`: text links (`--primary` in light, `#6096D0` in dark, where `--primary` is too dark to read as text).
+- `--focus`: the focus ring as one `box-shadow` value (`0 0 0 1px var(--primary), 0 0 0 4px var(--focus-halo)`). Every `:focus-visible` uses it.
+- State colours are tokens too: `--success-fill`, `--success-border`, `--success-text`, and the same for `warning`, `danger` and `info`.
 
 ## Typography
 
@@ -115,6 +118,7 @@ There is no display face, no serif, no uppercase tracked style and no italic acc
 - **8px base.** Steps: `4, 8, 12, 16, 24, 32, 48, 64, 96`. Nothing in between.
 - **Container:** `max-width: 1200px`, horizontal padding `clamp(1rem, 4vw, 4rem)`.
 - **Section rhythm:** `64px` top and bottom (`96px` for the hero on desktop). Adjacent sections alternate between the white canvas and a `--well` block with `6px` radius inside the container. Two white sections in a row collapse the rhythm; a full-width tinted band is not used.
+- **Well markup:** a well section is `<section class="section section-alt"><div class="container"><div class="well">…`. The section gets `32px` block padding, the well `clamp(24px, 4vw, 48px)`. Count the alternation backwards from the FAQ, which is always white; the CTA is always a well.
 - **Grid:** 12 columns, `24px` gutters. The hero is `1.1fr / 0.9fr` above `900px`, single column below.
 - **Sticky header:** `64px`, white, `1px --hair` bottom border, `top: env(safe-area-inset-top, 0px)`. No translucency, no blur.
 - **Smooth scroll:** `scroll-padding-top: 80px`.
@@ -162,7 +166,7 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 - Left: `h1` (max `18ch`), lede, a CTA row (`.btn-primary` + `.btn-secondary`), then `.facts`.
 - `.facts`: a row of three fact items under a `1px --hair-strong` top rule. Each item is a `--slate` label over a 600 `--ink` value: "Pris / 199 kr pr. måned ekskl. moms", "Brugere / Ubegrænset", "Prøveperiode / 14 dage, intet kort". Keep these facts identical to the pricing card and FAQ. Below `900px` the items stack with `--hair-soft` dividers. This replaces the old one-line `.hero-price` with middle dots.
 - Right: the **framed iPhone screenshot** (`.phone` wrapping a `<picture>`, AVIF + WebP, eager, `fetchpriority="high"`). Upright, no rotation. The frame is baked into the source PNG; the CSS adds only an ink-tinted `filter: drop-shadow(0 12px 32px rgba(14,26,43,.12))`.
-- Vertical pages: the floating `.hero-card` becomes a white panel with a `--hair` border and `--shadow-1`, positioned top-right of the phone from `900px`, bottom-left below. No rotation.
+- Vertical pages: the phone is a CSS-drawn mock (`.phone` > `.phone-screen` with `.mock-*` rows), drawn in the app's own look: white screen, hairline rows, state pills in the state colours, a civic-blue action button, a yellow annotation on the photo. It stays light in dark mode, like a real screenshot would. The floating `.hero-card` is a white panel with a `--hair` border and `--shadow-1`, above the phone's top-right corner from `900px` (clear of the screen content), and under the phone below. No rotation.
 - Trust points: a plain list with `--brand` check icons (Lucide `check`, 1.5px stroke, 20px).
 
 ### Phone screenshot (`.phone`)
@@ -179,6 +183,7 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 - Eight items on the front page, six on subpages. No icons, no tiles, no hover lift. Feature body copy stays under 30 words.
 
 ### Steps (`.steps`)
+- No screenshots in the steps; the gallery shows the app.
 - A three-row table, because the content is a real sequence: a `3ch` number column (tabular, `--slate`), "Trin" (600), "Hvad der sker" (`--slate`), and "Hvor" (`--slate`, 24% width). Table heading row in 600 `13px` `--slate` over a `--hair-strong` rule; body rows divided by `--hair`. The table has `min-width: 600px` inside an `overflow-x: auto` wrapper so it scrolls on a phone instead of jamming.
 
 ### Why / quote
@@ -188,8 +193,12 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 - One plan card: white, `1px --hair` border, `--radius`, `--shadow-1`, `32px` padding, two columns above `760px`.
 - Left: `h3` "Billederapport for hele firmaet", the amount in 700 `clamp(2.5rem, 5vw, 3.5rem)` with "pr. måned" in `17px` `--slate`, a `15px` `--slate` VAT line, the `.btn-primary`, then `.plan-promise`.
 - Right: an inclusion table as a list with `--hair` dividers. Each row is the thing on the left and "Ubegrænset" or "Inkluderet" on the right in 600 success text (`#1D6B41`). No check-mark pictograms.
-- `.plan-promise`: a `--well` block, `--radius`, `16px` padding, `15px` `--slate`, lead phrase in 600 `--ink`. One per page.
+- `.plan-promise`: a `--well` block, `--radius`, `16px` padding, `15px` `--slate`, lead phrase in 600 `--ink`. One per page, on every page with a pricing card.
+- Inclusion rows: an item that starts with "Ubegrænset" reads "Rapporter / Ubegrænset"; anything else reads "<item> / Inkluderet".
 - No badge, no accent ring, no "featured" treatment. One plan does not need to win against anything.
+
+### Report preview (`#rapport`)
+- Three PDF pages in a row (one column below `760px`), each with a `1px --hair` border and `--radius-sm`, no shadow. The section is always a well so the white pages stand out. On the front page it comes before the screenshot gallery.
 
 ### Screenshots gallery / carousel (`.carousel` + `.shots-grid`)
 - Unchanged mechanics (device toggle rewriting `srcset`, scroll-snap track, arrows, visible-item counts 3 / 2 / 1, source sizes 500 / 1200 / 1800 px).
@@ -293,9 +302,9 @@ Every new signup or open-app link carries the event and a `placement` prop; reus
 
 Work in this order so the live site never mixes the two systems for long:
 
-1. **Tokens and type.** Replace the `:root` block in `index.html` and the subpages with the tokens above; swap the font preload and `@font-face` to a self-hosted Source Sans 3 variable woff2; remove the Inter stylistic sets.
-2. **Components.** Rebuild header, hero (fact row, upright phone), strip, features (definition list), steps (table), quote well, pricing card, carousel chrome, FAQ, CTA well and footer per this document. Delete the gradient blobs, the plan badge and the accent ring.
-3. **Logo and icons.** Recolour `assets/logo/*.svg`, regenerate favicon and app icons.
+1. ~~**Tokens and type.**~~ Done 2026-12-06. Replace the `:root` block in `index.html` and the subpages with the tokens above; swap the font preload and `@font-face` to a self-hosted Source Sans 3 variable woff2; remove the Inter stylistic sets.
+2. ~~**Components.**~~ Done 2026-12-06, including the 404 page. Rebuild header, hero (fact row, upright phone), strip, features (definition list), steps (table), quote well, pricing card, carousel chrome, FAQ, CTA well and footer per this document. Delete the gradient blobs, the plan badge and the accent ring.
+3. ~~**Logo and icons.**~~ Done 2026-12-06 (dark variant: light ink, sun `#6FAF95` so it reads on the dark canvas). The app repo's own `logo/` assets are part of step 4. Recolour `assets/logo/*.svg`, regenerate favicon and app icons.
 4. **App.** Port the same tokens to `app.billederapport.dk/sites/app/src/app.css` (Inter stays as the app font). Issue #380 there currently aligns the app to the *old* palette; redirect it to this one before merging.
-5. **Screenshots and OG cards.** Recapture the framed Playwright shots from the restyled app, re-encode, and recapture every OG card.
+5. **Screenshots, report and OG cards.** Recapture the framed Playwright shots and the example PDF (`make import-screenshots`, `make import-report-pdf`) from the restyled app, then recapture every OG card. The OG cards show the hero, so recapture them after the screenshots.
 6. **Check.** Light and dark, 360 / 760 / 1200 px, contrast of every state pill, `lastmod` bumps.

@@ -33,9 +33,8 @@ PAGES = {
     "skadesrapport-skabelon": False,
 }
 
-INK = RGBColor(0x1A, 0x23, 0x32)
-MUTED = RGBColor(0x67, 0x71, 0x84)
-ACCENT = RGBColor(0xB5, 0x54, 0x1E)  # --accent-text
+INK = RGBColor(0x0E, 0x1A, 0x2B)  # --ink
+MUTED = RGBColor(0x5C, 0x66, 0x78)  # --slate
 BOX = "☐"
 
 
@@ -176,7 +175,7 @@ def block(doc, el: Tag) -> None:
         if num:
             label = f"{text(num)}. " + label[len(text(num)):].strip()
         h = doc.add_heading(level=2)
-        run(h, label, color=ACCENT)
+        run(h, label, color=MUTED)
     elif el.name == "h4":
         run(doc.add_heading(level=3), text(el), color=INK)
     elif el.name == "h5":

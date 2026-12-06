@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#F5F1EA" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0E1520" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
     <title>Fotorapport-app til håndværkere | Billederapport</title>
@@ -51,76 +51,124 @@
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
     <meta name="application-name" content="Billederapport" />
 
-    <link rel="preload" href="/assets/fonts/InterVariable-v2.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/SourceSans3Variable-v1.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="dns-prefetch" href="https://app.billederapport.dk" />
     <link rel="dns-prefetch" href="https://umami.robert-jensen.dk" />
     <style>
 @font-face {
-  font-family: 'InterVariable';
+  font-family: 'Source Sans 3';
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 200 900;
   font-display: swap;
-  src: url('/assets/fonts/InterVariable-v2.woff2') format('woff2-variations');
+  src: url('/assets/fonts/SourceSans3Variable-v1.woff2') format('woff2-variations');
 }
 
-/* ---------- Tokens ---------- */
+/* ---------- Tokens (see design.md) ---------- */
 :root {
-  --ink: #1a2332;
-  --ink-soft: #3a4657;
-  --ink-muted: #586274;
-  --paper: #f5f1ea;
-  --paper-soft: #faf6ef;
-  --paper-strong: #ece6db;
-  --accent: #e8833a;
-  --accent-strong: #d37128;
-  --accent-text: #9e4715;
-  --accent-soft: #fff2e6;
-  --dark-bg: #0e1520;
-  --dark-surface: #141c2a;
-  --dark-surface-2: #1c2637;
-  --dark-border: #27344a;
-  --ring: rgba(232, 131, 58, 0.35);
-  --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 18px;
-  --radius-xl: 26px;
-  --shadow-sm: 0 1px 2px rgba(26, 35, 50, 0.06), 0 2px 6px rgba(26, 35, 50, 0.05);
-  --shadow: 0 4px 14px rgba(26, 35, 50, 0.08), 0 20px 40px rgba(26, 35, 50, 0.08);
-  --shadow-lg: 0 20px 60px rgba(26, 35, 50, 0.18);
-  --bg: var(--paper);
-  --surface: #ffffff;
-  --surface-2: var(--paper-soft);
-  --text: var(--ink);
-  --text-muted: var(--ink-muted);
-  --border: rgba(26, 35, 50, 0.1);
-  --font-sans:
-    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
-    Arial, sans-serif;
-}
+  --ink: #0e1a2b;
+  --ink-700: #25334a;
+  --ink-600: #3d485c;
+  --slate: #5c6678;
+  --subtle: #616b80;
+  --ink-400: #8c94a3;
+  --ink-300: #bdc2cc;
+  --ink-200: #dcdfe5;
+  --ink-100: #ebedf1;
 
-@supports (font-variation-settings: normal) {
-  :root {
-    --font-sans:
-      'InterVariable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-      Helvetica, Arial, sans-serif;
-  }
+  --hair: rgba(14, 26, 43, 0.12);
+  --hair-soft: rgba(14, 26, 43, 0.08);
+  --hair-strong: rgba(14, 26, 43, 0.2);
+
+  --primary: #2c5a8c;
+  --primary-hover: #1f3f66;
+  --primary-pressed: #163059;
+  --primary-soft: #eef3f9;
+  --on-primary-soft: #1f3f66;
+  --focus-halo: #dce7f2;
+  --link: var(--primary);
+
+  --brand: #2f5d4f;
+  --brand-dark: #21443a;
+  --brand-soft: #dbe7e2;
+
+  --success-fill: #e2f3e9;
+  --success-border: #a5d6b9;
+  --success-text: #1d6b41;
+  --warning-fill: #f8f2da;
+  --warning-border: #e5d696;
+  --warning-text: #7a5e10;
+  --danger-fill: #f7eaea;
+  --danger-border: #e4b9b9;
+  --danger-text: #7a1f1f;
+  --info-fill: #e3edfa;
+  --info-border: #a9c5ea;
+  --info-text: #24558f;
+  --amber: #a38219;
+  --crimson: #9b2c2c;
+
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-lg: 6px;
+  --radius-full: 999px;
+
+  --lift: 0 1px 2px rgba(14, 26, 43, 0.08);
+  --shadow-1: 0 1px 0 rgba(14, 26, 43, 0.04), 0 1px 2px rgba(14, 26, 43, 0.06);
+  --shadow-2: 0 2px 4px rgba(14, 26, 43, 0.06), 0 8px 16px rgba(14, 26, 43, 0.06);
+  --shadow-3: 0 12px 32px rgba(14, 26, 43, 0.12);
+  --focus: 0 0 0 1px var(--primary), 0 0 0 4px var(--focus-halo);
+
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --well: #f4f5f8;
+  --text: var(--ink);
+  --text-muted: var(--slate);
+  --border: var(--hair);
+
+  --font-sans: 'Source Sans 3', 'Source Sans Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: var(--dark-bg);
-    --surface: var(--dark-surface);
-    --surface-2: var(--dark-surface-2);
-    --text: #eef1f6;
-    --text-muted: #8b97ad;
-    --border: var(--dark-border);
-    --paper-strong: #1c2637;
-    --accent-soft: rgba(232, 131, 58, 0.14);
-    --accent-text: #e8833a;
+    color-scheme: dark;
+    --bg: #0a111c;
+    --surface: #131f2e;
+    --well: #182536;
+    --ink: #e6ebf2;
+    --ink-700: #cfd6e0;
+    --ink-600: #b8c1ce;
+    --slate: #9ba5b5;
+    --subtle: #9ba5b5;
+    --hair: rgba(230, 235, 242, 0.14);
+    --hair-soft: rgba(230, 235, 242, 0.09);
+    --hair-strong: rgba(230, 235, 242, 0.24);
+    --link: #6096d0;
+    --primary-soft: #1a2a40;
+    --on-primary-soft: #b9d0ea;
+    --focus-halo: rgba(96, 150, 208, 0.35);
+    --brand-soft: #1c3a30;
+    --brand-dark: #a5d6b9;
+    --success-fill: #163426;
+    --success-border: #2b5a40;
+    --success-text: #a5d6b9;
+    --warning-fill: #352c0f;
+    --warning-border: #5e4e1c;
+    --warning-text: #e5d696;
+    --danger-fill: #3a1a1a;
+    --danger-border: #6a2e2e;
+    --danger-text: #e4b9b9;
+    --info-fill: #172b45;
+    --info-border: #2f4f78;
+    --info-text: #a9c5ea;
+    --lift: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-1: 0 1px 0 rgba(0, 0, 0, 0.2), 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.3), 0 8px 16px rgba(0, 0, 0, 0.3);
+    --shadow-3: 0 12px 32px rgba(0, 0, 0, 0.45);
+    --focus: 0 0 0 1px #6096d0, 0 0 0 4px var(--focus-halo);
   }
 }
 
-/* ---------- Reset ---------- */
+/* ---------- Base ---------- */
 *,
 *::before,
 *::after {
@@ -129,18 +177,18 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
-  scroll-padding-top: 84px;
+  scroll-padding-top: 80px;
 }
 body {
   margin: 0;
+  background: var(--bg);
+  color: var(--text);
   font-family: var(--font-sans);
   font-size: 17px;
-  line-height: 1.55;
-  color: var(--text);
-  background: var(--bg);
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-feature-settings: 'cv11', 'ss01', 'ss03';
+  text-rendering: optimizeLegibility;
 }
 img,
 svg {
@@ -148,7 +196,7 @@ svg {
   max-width: 100%;
 }
 a {
-  color: inherit;
+  color: var(--link);
 }
 h1,
 h2,
@@ -156,86 +204,114 @@ h3,
 h4 {
   margin: 0;
   color: var(--text);
-  letter-spacing: -0.02em;
-  font-weight: 700;
-  line-height: 1.15;
+  text-wrap: balance;
 }
 h1 {
-  font-size: clamp(2.1rem, 2.2vw + 1.6rem, 3.6rem);
-  letter-spacing: -0.028em;
+  font-size: clamp(2.125rem, 4.6vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 h2 {
-  font-size: clamp(1.6rem, 1.2vw + 1.2rem, 2.4rem);
+  font-size: clamp(1.75rem, 3.2vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 h3 {
-  font-size: 1.125rem;
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+h4 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 p {
   margin: 0;
 }
 ul,
-ol {
+ol,
+dl,
+dd {
   margin: 0;
   padding: 0;
+}
+ul,
+ol {
   list-style: none;
 }
 button {
   font: inherit;
+  color: inherit;
 }
-
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: var(--radius);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
 .skip-link {
-  position: fixed;
-  left: 0;
-  top: -64px;
-  background: var(--ink);
-  color: var(--paper);
-  padding: 0.5rem 0.75rem;
-  border-radius: 0 0 8px 0;
+  position: absolute;
+  left: 16px;
+  top: -100px;
   z-index: 100;
+  padding: 12px 16px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: var(--radius);
+  font-weight: 600;
   text-decoration: none;
 }
 .skip-link:focus {
-  top: 0;
+  top: calc(env(safe-area-inset-top, 0px) + 8px);
 }
 
 /* ---------- Layout ---------- */
 .container {
   width: 100%;
-  max-width: 1160px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 0 clamp(1rem, 2vw, 2rem);
+  padding-inline: clamp(1rem, 4vw, 4rem);
 }
-
 .section {
-  padding: clamp(4rem, 8vw, 7rem) 0;
+  padding-block: 64px;
 }
 .section-alt {
-  background: var(--surface-2);
+  padding-block: 32px;
 }
-
+.well {
+  background: var(--well);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 4vw, 48px);
+}
 .section-head {
-  max-width: 720px;
-  margin: 0 auto 3rem;
-  text-align: center;
+  max-width: 46rem;
+  margin-bottom: 32px;
 }
-.section-head .section-lede {
-  margin-top: 0.9rem;
+.section-lede {
+  margin-top: 16px;
   color: var(--text-muted);
   font-size: 1.0625rem;
+  max-width: 40em;
 }
-
-.eyebrow {
-  display: inline-block;
-  margin-bottom: 0.75rem;
-  color: var(--accent-text);
-  font-size: 0.825rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+.section-head .section-lede + .section-lede {
+  margin-top: 12px;
 }
-
-.accent {
-  color: var(--accent-text);
+.num,
+.tnum {
+  font-variant-numeric: tabular-nums;
 }
 
 /* ---------- Buttons ---------- */
@@ -243,97 +319,105 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
+  gap: 8px;
   height: 44px;
-  padding: 0 1.1rem;
+  padding: 0 18px;
+  border: 0;
   border-radius: var(--radius);
-  font-size: 0.975rem;
+  font-family: inherit;
+  font-size: 15px;
   font-weight: 600;
+  line-height: 1;
   text-decoration: none;
-  border: 1px solid transparent;
-  transition:
-    transform 0.08s ease,
-    background-color 0.15s ease,
-    border-color 0.15s ease,
-    box-shadow 0.15s ease,
-    opacity 0.15s ease;
   white-space: nowrap;
-}
-.btn:active {
-  transform: scale(0.985);
+  cursor: pointer;
+  box-shadow: var(--lift);
+  transition: background-color 0.12s ease, color 0.12s ease;
 }
 .btn:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px var(--ring);
+  box-shadow: var(--focus);
+}
+.btn-lg {
+  height: 48px;
+  padding: 0 20px;
+  font-size: 16px;
+}
+.btn-block {
+  display: flex;
+  width: 100%;
 }
 .btn-primary {
-  background: var(--accent);
-  color: var(--ink);
+  background: var(--primary);
+  color: #fff;
+  box-shadow: var(--lift), inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 .btn-primary:hover {
-  background: var(--accent-strong);
-  color: var(--ink);
+  background: var(--primary-hover);
+}
+.btn-primary:active {
+  background: var(--primary-pressed);
+}
+.btn-secondary {
+  background: var(--primary-soft);
+  color: var(--on-primary-soft);
+}
+.btn-secondary:hover {
+  background: var(--focus-halo);
+}
+.btn-confirm {
+  background: var(--brand-soft);
+  color: var(--brand-dark);
 }
 .btn-ghost {
   background: transparent;
-  color: var(--text);
-  border-color: var(--border);
+  color: var(--ink-600);
+  box-shadow: none;
 }
 .btn-ghost:hover {
-  background: var(--surface-2);
+  background: var(--well);
 }
-.btn-lg {
-  height: 52px;
-  padding: 0 1.4rem;
-  font-size: 1rem;
-  border-radius: var(--radius-lg);
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: default;
 }
-.btn-block {
-  width: 100%;
-}
-
-/* Shared focus ring for non-button interactive elements */
-.brand:focus-visible,
-.nav-links a:focus-visible,
-.footer-col a:focus-visible,
-.cta-row a:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px var(--ring);
-  border-radius: 6px;
-  opacity: 1;
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
 }
 
 /* ---------- Header ---------- */
 .site-header {
   position: sticky;
-  top: 0;
-  z-index: 20;
-  background: color-mix(in srgb, var(--bg) 85%, transparent);
-  backdrop-filter: saturate(1.2) blur(14px);
-  -webkit-backdrop-filter: saturate(1.2) blur(14px);
-  border-bottom: 1px solid var(--border);
+  top: env(safe-area-inset-top, 0px);
+  z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--hair);
 }
 .nav {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  height: 68px;
-  gap: 1rem;
+  gap: 24px;
+  height: 64px;
 }
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  text-decoration: none;
+  gap: 10px;
+  min-height: 44px;
   color: var(--text);
-  font-weight: 700;
-  letter-spacing: -0.015em;
+  text-decoration: none;
 }
 .brand-name {
-  font-size: 1.0625rem;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 .brand-mark {
-  border-radius: 8px;
+  width: 26px;
+  height: 26px;
 }
 .brand-mark-dark {
   display: none;
@@ -346,215 +430,463 @@ button {
     display: block;
   }
 }
-
 .nav-links {
   display: none;
-  gap: clamp(0.3rem, 0.8vw, 1.5rem);
-  font-size: clamp(0.8125rem, 0.3vw + 0.7rem, 0.95rem);
+  align-items: center;
+  gap: 24px;
+  margin-left: 16px;
 }
 .nav-links a {
-  text-decoration: none;
-  color: var(--text-muted);
-  font-weight: 500;
-  white-space: nowrap;
-}
-.nav-links a:hover {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: inset 0 -2px 0 transparent;
+}
+.nav-links a:hover,
+.nav-links a[aria-current='page'] {
+  box-shadow: inset 0 -2px 0 var(--primary);
+}
+.nav-links a:focus-visible {
+  box-shadow: var(--focus);
 }
 .nav-actions {
   display: flex;
   align-items: center;
+  gap: 8px;
+  margin-left: auto;
 }
-@media (min-width: 760px) {
+.nav-login {
+  display: none;
+}
+@media (min-width: 560px) {
+  .nav-login {
+    display: inline-flex;
+  }
+}
+@media (min-width: 820px) {
   .nav-links {
     display: flex;
   }
 }
-/* All seven links fit from 900px; at 760–899px the two least-used ones
-   (Hvorfor, Rapport) drop out so the nav never overflows. */
-.nav-links .nav-extra {
-  display: none;
-}
-@media (min-width: 900px) {
-  .nav-links .nav-extra {
-    display: inline-flex;
-  }
-}
 @media (max-width: 399px) {
-  .brand-name {
+  .site-header .brand-name {
     display: none;
   }
-  .btn {
-    padding: 0 0.85rem;
-    font-size: 0.9rem;
-  }
+}
+
+/* ---------- Breadcrumbs ---------- */
+.crumbs {
+  padding-top: 16px;
+  font-size: 15px;
+  color: var(--text-muted);
+}
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 8px;
+}
+.crumbs li {
+  display: inline-flex;
+  align-items: center;
+}
+.crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-block: -12px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.crumbs a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+.crumbs li[aria-current='page'] {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.crumbs-sep {
+  color: var(--text-muted);
 }
 
 /* ---------- Hero ---------- */
 .hero {
-  position: relative;
-  padding: clamp(3rem, 5vw, 5rem) 0 clamp(4rem, 7vw, 6rem);
-  overflow: hidden;
+  padding-block: 48px 64px;
 }
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: -20% -10% auto -10%;
-  height: 70%;
-  background: radial-gradient(
-      60% 80% at 20% 20%,
-      rgba(232, 131, 58, 0.18) 0%,
-      transparent 70%
-    ),
-    radial-gradient(
-      60% 80% at 80% 10%,
-      rgba(232, 131, 58, 0.08) 0%,
-      transparent 60%
-    );
-  z-index: 0;
-  pointer-events: none;
+@media (min-width: 900px) {
+  .hero {
+    padding-block: 96px;
+  }
+  .crumbs + .hero {
+    padding-top: 48px;
+  }
 }
 .hero-grid {
-  position: relative;
   display: grid;
-  grid-template-columns: 1fr;
-  gap: clamp(2.5rem, 5vw, 4.5rem);
+  gap: 48px;
   align-items: center;
 }
 @media (min-width: 900px) {
   .hero-grid {
-    grid-template-columns: 1.05fr 1fr;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
   }
 }
-.hero-copy .lede {
-  margin-top: 1.15rem;
+.hero h1 {
+  max-width: 18ch;
+}
+.lede {
+  margin-top: 24px;
   color: var(--text-muted);
-  font-size: 1.125rem;
-  max-width: 36ch;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  max-width: 34em;
 }
-.cta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-top: 1.5rem;
-}
-.cta-row-centered {
-  justify-content: center;
-}
-.hero-price {
-  margin-top: 0.85rem;
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-.hero-price strong {
-  color: var(--text);
-  font-weight: 600;
-}
-.hero-price-vat {
-  font-size: 0.8rem;
-}
-.hero-price-item {
-  white-space: nowrap;
-}
-
-.trust-points {
-  margin-top: 1.75rem;
+.facts {
   display: grid;
-  gap: 0.55rem;
+  margin-top: 32px;
+  border-top: 1px solid var(--hair-strong);
+}
+.facts > div {
+  padding-block: 12px;
+}
+.facts > div + div {
+  border-top: 1px solid var(--hair-soft);
+}
+.facts dt {
+  font-size: 0.875rem;
   color: var(--text-muted);
-  font-size: 0.95rem;
+}
+.facts dd {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+.facts .fact-note {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+@media (min-width: 900px) {
+  .facts {
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+    column-gap: 40px;
+  }
+  .facts > div {
+    padding-block: 16px 0;
+  }
+  .facts > div + div {
+    border-top: 0;
+  }
+}
+.trust-points {
+  display: grid;
+  gap: 8px;
+  margin-top: 24px;
+  color: var(--text);
 }
 .trust-points li {
   display: flex;
-  align-items: center;
-  gap: 0.55rem;
+  align-items: flex-start;
+  gap: 10px;
 }
 .trust-points svg {
-  color: var(--accent);
   flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--brand);
 }
-
-/* ---------- Hero visual: real app screenshot ---------- */
 .hero-visual {
   position: relative;
   justify-self: center;
   width: 100%;
-  max-width: 340px;
-  margin-top: 1rem;
+  max-width: 360px;
 }
 .phone {
-  position: relative;
   display: block;
-  width: 100%;
-  filter:
-    drop-shadow(0 30px 60px rgba(26, 35, 50, 0.28))
-    drop-shadow(0 8px 18px rgba(26, 35, 50, 0.18));
-  transform: rotate(-2deg);
-  transform-origin: center;
+  filter: drop-shadow(0 12px 32px rgba(14, 26, 43, 0.12));
 }
 .phone img {
-  display: block;
   width: 100%;
   height: auto;
 }
-
 @media (max-width: 480px) {
+  .hero .cta-row .btn {
+    width: 100%;
+  }
   .hero-visual {
     max-width: 300px;
   }
-  .phone {
-    transform: none;
-  }
 }
 
-@media (max-width: 420px) {
-  .eyebrow {
-    letter-spacing: 0.05em;
-    font-size: 0.78rem;
+/* ---------- Mock phone (vertical pages) ---------- */
+.hero-visual:has(.phone-screen) {
+  aspect-ratio: 9 / 17;
+  pointer-events: none;
+}
+.hero-visual .phone:has(.phone-screen) {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  background: #0e1a2b;
+  border-radius: 40px;
+  filter: drop-shadow(0 12px 32px rgba(14, 26, 43, 0.12));
+}
+.phone-notch {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  z-index: 2;
+  width: 84px;
+  height: 22px;
+  transform: translateX(-50%);
+  background: #000;
+  border-radius: var(--radius-full);
+}
+.phone-screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 52px 16px 16px;
+  background: #ffffff;
+  color: #0e1a2b;
+  border-radius: 31px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.mock-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(14, 26, 43, 0.12);
+}
+.mock-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: #2f5d4f;
+}
+.mock-title {
+  flex: 1;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.mock-badge,
+.mock-pill {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border: 1px solid #e5d696;
+  border-radius: var(--radius-full);
+  background: #f8f2da;
+  color: #7a5e10;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.mock-section-title {
+  margin-top: 6px;
+  color: #5c6678;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.mock-row,
+.mock-q {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(14, 26, 43, 0.08);
+  font-size: 0.8rem;
+}
+.mock-label {
+  color: #5c6678;
+}
+.mock-value {
+  font-weight: 600;
+  text-align: right;
+}
+.mock-q-text {
+  font-weight: 500;
+}
+.mock-pill.pill-ok {
+  border-color: #a5d6b9;
+  background: #e2f3e9;
+  color: #1d6b41;
+}
+.mock-pill.pill-no {
+  border-color: #e4b9b9;
+  background: #f7eaea;
+  color: #7a1f1f;
+}
+.mock-pill.pill-note {
+  border-color: #a9c5ea;
+  background: #e3edfa;
+  color: #24558f;
+}
+.mock-hint {
+  margin-top: -4px;
+  color: #5c6678;
+  font-size: 0.68rem;
+}
+.mock-photo {
+  position: relative;
+  flex: 1;
+  min-height: 90px;
+  margin-top: 4px;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: #8c94a3;
+}
+.photo-anno-circle {
+  position: absolute;
+  left: 22%;
+  top: 30%;
+  width: 60px;
+  height: 60px;
+  border: 3px solid #f2c94c;
+  border-radius: var(--radius-full);
+}
+.photo-anno-arrow {
+  position: absolute;
+  right: 14%;
+  bottom: 18%;
+}
+.photo-anno-arrow path {
+  stroke: #f2c94c;
+}
+.photo-timestamp {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  background: rgba(14, 26, 43, 0.75);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+}
+.mock-cta {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  margin-top: auto;
+  border-radius: var(--radius);
+  background: #2c5a8c;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.hero-card {
+  position: absolute;
+  left: -8%;
+  bottom: 8%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 260px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+@media (min-width: 900px) {
+  .hero-card {
+    top: 6%;
+    right: -12%;
+    bottom: auto;
+    left: auto;
+  }
+}
+.hero-card-icon {
+  flex: 0 0 auto;
+  color: var(--brand);
+}
+.hero-card-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+.hero-card-sub {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 899px) {
+  .hero-card {
+    position: static;
+    margin: 16px auto 0;
+    max-width: 340px;
+  }
+  .hero-visual:has(.hero-card) {
+    aspect-ratio: auto;
+  }
+  .hero-visual:has(.hero-card) .phone {
+    aspect-ratio: 9 / 17;
+    height: auto;
+  }
+}
+@media (max-width: 480px) {
+  .phone-screen .mock-photo {
+    min-height: 56px;
+  }
+  .photo-anno-circle {
+    top: 12%;
+    width: 44px;
+    height: 44px;
   }
 }
 
 /* ---------- Strip ---------- */
-.strip {
-  padding: 1.5rem 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  background: var(--surface-2);
-}
 .strip-inner {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1.2rem;
   justify-content: space-between;
+  gap: 8px 32px;
+  padding-block: 16px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
 }
 .strip-text {
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  font-weight: 500;
+  font-weight: 600;
+  color: var(--text);
 }
 .strip-icons {
   display: flex;
   flex-wrap: wrap;
-  gap: 1.25rem;
+  column-gap: 24px;
   color: var(--text-muted);
-  font-size: 0.9rem;
-  font-weight: 500;
+  font-size: 15px;
 }
 .strip-icons li {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  min-height: 44px;
 }
 .strip-icons svg {
-  color: var(--accent-text);
-  flex: 0 0 auto;
+  display: none;
 }
 .strip-icons a {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  min-height: 44px;
   color: inherit;
   text-decoration: none;
 }
@@ -562,363 +894,282 @@ button {
   color: var(--text);
   text-decoration: underline;
 }
-.strip-icons a:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px var(--ring);
-  border-radius: 6px;
-}
 
-/* ---------- Features ---------- */
-/* Eight cards: 1 / 2 / 4 columns, so rows are always full (no orphan). */
-.feature-grid {
+/* ---------- Features (definition list) ---------- */
+.features {
   display: grid;
-  gap: 1.25rem;
-  grid-template-columns: 1fr;
+  column-gap: 48px;
+  border-top: 1px solid var(--hair-strong);
 }
-@media (min-width: 600px) {
-  .feature-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-@media (min-width: 1140px) {
-  .feature-grid {
-    grid-template-columns: repeat(4, 1fr);
+@media (min-width: 860px) {
+  .features {
+    grid-template-columns: 1fr 1fr;
   }
 }
 .feature {
-  padding: 1.5rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  transition:
-    transform 0.15s ease,
-    box-shadow 0.15s ease,
-    border-color 0.15s ease;
-}
-.feature:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow);
-  border-color: color-mix(in srgb, var(--accent) 30%, var(--border));
-}
-.feature-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: var(--accent-soft);
-  color: var(--accent-strong);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 1rem;
-}
-.feature h3 {
-  margin-bottom: 0.4rem;
-}
-.feature p {
-  color: var(--text-muted);
-  font-size: 0.975rem;
-}
-
-/* ---------- Steps ---------- */
-.steps {
   display: grid;
-  gap: 1.25rem;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  counter-reset: step;
+  grid-template-columns: minmax(0, 13em) 1fr;
+  gap: 4px 24px;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--hair);
 }
-.step {
-  position: relative;
-  padding: 1.75rem 1.5rem 1.5rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  display: flex;
-  flex-direction: column;
+.feature dt {
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
 }
-.step-num {
-  position: absolute;
-  top: -16px;
-  left: 20px;
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 999px;
-  background: var(--ink);
-  color: var(--paper);
-  font-weight: 700;
-  font-size: 0.95rem;
-  box-shadow: 0 4px 10px rgba(26, 35, 50, 0.25);
-  z-index: 1;
+.feature dd {
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.55;
 }
-@media (prefers-color-scheme: dark) {
-  .step-num {
-    background: var(--accent);
-    color: var(--ink);
+@media (min-width: 860px) and (max-width: 1100px) {
+  .feature {
+    grid-template-columns: 1fr;
   }
 }
-.step-img {
-  display: block;
-  width: 100%;
-  max-width: 200px;
-  margin: 0.5rem auto 1.5rem;
-  filter:
-    drop-shadow(0 10px 20px rgba(26, 35, 50, 0.18))
-    drop-shadow(0 3px 6px rgba(26, 35, 50, 0.08));
-}
-.step-img img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.step h3 {
-  margin-bottom: 0.45rem;
-}
-.step p {
-  color: var(--text-muted);
-  font-size: 0.975rem;
+@media (max-width: 480px) {
+  .feature {
+    grid-template-columns: 1fr;
+  }
 }
 
-/* ---------- Why + quote ---------- */
+/* ---------- Steps (table) ---------- */
+.table-wrap {
+  overflow-x: auto;
+}
+.steps {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  text-align: left;
+}
+.steps th,
+.steps td {
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+}
+.steps thead th {
+  padding-block: 8px;
+  border-bottom-color: var(--hair-strong);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+.steps .step-n {
+  width: 3ch;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.steps tbody th {
+  width: 26%;
+  font-weight: 600;
+  color: var(--text);
+}
+.steps tbody td {
+  color: var(--text-muted);
+}
+.steps .step-where {
+  width: 24%;
+  padding-right: 0;
+}
+
+/* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
-  gap: 3rem;
-  grid-template-columns: 1fr;
-  align-items: center;
+  gap: 40px;
 }
-@media (min-width: 900px) {
-  .why-grid {
-    grid-template-columns: 1.1fr 0.9fr;
+@media (min-width: 760px) {
+  .why-grid:has(.quote) {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: start;
   }
 }
+.why-copy {
+  max-width: 46rem;
+}
 .why-copy .section-lede {
-  margin-top: 1rem;
-  color: var(--text-muted);
-  font-size: 1.0625rem;
-  max-width: 52ch;
+  margin-top: 16px;
 }
 .why-list {
-  margin-top: 1.5rem;
   display: grid;
-  gap: 0.75rem;
+  margin-top: 24px;
+  border-top: 1px solid var(--hair-strong);
   color: var(--text-muted);
-  font-size: 1rem;
+  max-width: 68ch;
 }
 .why-list li {
-  padding-left: 1.25rem;
-  position: relative;
-}
-.why-list li::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0.55em;
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  background: var(--accent);
+  padding-block: 12px;
+  border-bottom: 1px solid var(--hair);
 }
 .why-list strong {
   color: var(--text);
+  font-weight: 600;
 }
-
-.quote-card {
-  position: relative;
-  padding: 2rem 1.75rem 1.5rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
-  box-shadow: var(--shadow);
+.why-list a,
+.prose a {
+  color: var(--link);
+  text-underline-offset: 2px;
 }
-.quote-card blockquote {
-  margin: 0 0 1rem;
-  font-size: 1.125rem;
-  line-height: 1.5;
+.quote {
+  margin: 0;
+  padding: 40px;
+  background: var(--well);
+  border-radius: var(--radius-lg);
+}
+.quote blockquote {
+  margin: 0;
+  max-width: 34em;
   color: var(--text);
-  font-weight: 500;
+  font-size: clamp(1.25rem, 2.3vw, 1.625rem);
+  line-height: 1.4;
 }
-.quote-card figcaption {
+.quote figcaption {
+  margin-top: 16px;
   color: var(--text-muted);
-  font-size: 0.925rem;
+  font-size: 15px;
 }
-.quote-mark {
-  color: var(--accent);
-  opacity: 0.85;
-  margin-bottom: 0.5rem;
+.quote figcaption strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
-/* ---------- Screenshots gallery ---------- */
+/* ---------- Screenshot carousel ---------- */
 .device-toggle {
   display: flex;
-  gap: 4px;
-  padding: 4px;
-  width: fit-content;
-  margin: 0 auto 3rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  box-shadow: var(--shadow-sm);
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
 }
 .device-toggle button {
-  border: none;
-  background: transparent;
-  color: var(--text-muted);
-  font-size: 0.875rem;
-  font-weight: 600;
-  padding: 0.5rem 0.95rem;
-  border-radius: 999px;
-  cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-.device-toggle button:hover {
-  color: var(--text);
+  gap: 8px;
+  height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--primary-soft);
+  color: var(--on-primary-soft);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--lift);
 }
 .device-toggle button.is-active {
-  background: var(--ink);
-  color: #f5f1ea;
+  background: var(--primary);
+  color: #fff;
 }
 .device-toggle button:focus-visible {
-  outline: 3px solid var(--ring);
-  outline-offset: 2px;
+  box-shadow: var(--focus);
 }
-@media (prefers-color-scheme: dark) {
-  .device-toggle button.is-active {
-    background: var(--accent);
-    color: var(--ink);
-  }
-}
-
 .carousel {
   position: relative;
-  max-width: 1160px;
-  margin: 0 auto;
 }
 .shots-grid {
-  display: flex;
-  gap: 1.5rem;
+  display: grid;
+  grid-auto-flow: column;
+  gap: 24px;
   overflow-x: auto;
-  overflow-y: hidden;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  padding: 1rem 1rem 1.5rem;
   scrollbar-width: none;
-  -ms-overflow-style: none;
+  padding-bottom: 8px;
 }
 .shots-grid::-webkit-scrollbar {
   display: none;
 }
-.shots-grid[data-device='mobile'] .shot {
-  flex: 0 0 max(240px, calc((100% - 3rem) / 3));
+.shots-grid[data-device='mobile'] {
+  grid-auto-columns: calc((100% - 48px) / 3);
 }
-.shots-grid[data-device='tablet'] .shot {
-  flex: 0 0 max(300px, calc((100% - 1.5rem) / 2));
+.shots-grid[data-device='tablet'] {
+  grid-auto-columns: calc((100% - 24px) / 2);
 }
-.shots-grid[data-device='desktop'] .shot {
-  flex: 0 0 max(360px, 100%);
+.shots-grid[data-device='desktop'] {
+  grid-auto-columns: 100%;
+}
+@media (max-width: 860px) {
+  .shots-grid[data-device='mobile'] {
+    grid-auto-columns: calc((100% - 24px) / 2);
+  }
+  .shots-grid[data-device='tablet'] {
+    grid-auto-columns: 100%;
+  }
+}
+@media (max-width: 560px) {
+  .shots-grid[data-device='mobile'] {
+    grid-auto-columns: 80%;
+  }
 }
 .shot {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
   scroll-snap-align: start;
+  min-width: 0;
 }
 .shot-img {
   display: block;
-  width: 100%;
-  filter:
-    drop-shadow(0 12px 24px rgba(26, 35, 50, 0.16))
-    drop-shadow(0 4px 8px rgba(26, 35, 50, 0.08));
 }
 .shots-grid[data-device='mobile'] .shot-img {
-  max-width: 260px;
-}
-.shots-grid[data-device='tablet'] .shot-img {
-  max-width: 360px;
-}
-.shots-grid[data-device='desktop'] .shot-img {
-  max-width: 720px;
+  max-width: 300px;
+  margin-inline: auto;
 }
 .shot-img img {
-  display: block;
   width: 100%;
   height: auto;
 }
 .shot-caption {
-  margin-top: 1.25rem;
-  max-width: 36ch;
+  margin-top: 16px;
 }
 .shot-caption h3 {
-  font-size: 1rem;
-  font-weight: 700;
+  font-size: 17px;
 }
 .shot-caption p {
-  margin-top: 0.4rem;
+  margin-top: 2px;
   color: var(--text-muted);
-  font-size: 0.925rem;
-  line-height: 1.5;
+  font-size: 15px;
 }
-
 .carousel-arrow {
   position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 44px;
-  height: 44px;
+  top: 40%;
+  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-full);
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 999px;
   color: var(--text);
   cursor: pointer;
-  box-shadow: var(--shadow);
-  z-index: 2;
-  transition: background-color 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+  box-shadow: var(--shadow-2);
+}
+.carousel-arrow svg {
+  width: 20px;
+  height: 20px;
 }
 .carousel-arrow:hover:not(:disabled) {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--well);
 }
 .carousel-arrow:focus-visible {
-  outline: 3px solid var(--ring);
-  outline-offset: 2px;
+  box-shadow: var(--focus);
+  border-radius: var(--radius-full);
 }
 .carousel-arrow:disabled {
-  opacity: 0.35;
-  cursor: not-allowed;
+  opacity: 0.45;
+  cursor: default;
 }
 .carousel-prev {
-  left: -8px;
+  left: -12px;
 }
 .carousel-next {
-  right: -8px;
-}
-@media (min-width: 760px) {
-  /* Hang the arrows into the gutter, but never further than the
-     container padding, so they can't push the page sideways. */
-  .carousel-prev {
-    left: calc(-1 * clamp(1rem, 2vw, 22px));
-  }
-  .carousel-next {
-    right: calc(-1 * clamp(1rem, 2vw, 22px));
-  }
+  right: -12px;
 }
 
-/* ---------- Report PDF showcase ---------- */
+/* ---------- Report pages ---------- */
 .report-pages {
   display: grid;
-  gap: clamp(1.5rem, 3vw, 2rem);
-  grid-template-columns: 1fr;
-  max-width: 1160px;
-  margin: 0 auto;
-  list-style: none;
-  padding: 0;
+  gap: 24px;
   justify-items: center;
 }
 @media (min-width: 760px) {
@@ -928,388 +1179,274 @@ button {
   }
 }
 .report-page {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
   width: 100%;
   max-width: 420px;
 }
 .report-page picture {
   display: block;
-  width: 100%;
-  filter:
-    drop-shadow(0 12px 24px rgba(26, 35, 50, 0.16))
-    drop-shadow(0 4px 8px rgba(26, 35, 50, 0.08));
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #fff;
 }
 .report-page img {
-  display: block;
   width: 100%;
   height: auto;
-  border-radius: 2px;
 }
 .report-page-caption {
-  margin-top: 1rem;
+  margin-top: 12px;
   color: var(--text-muted);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: 0;
+  font-size: 15px;
 }
 .report-page-caption strong {
   display: block;
   color: var(--text);
   font-weight: 600;
-  margin-bottom: 0.15rem;
 }
 .report-cta {
-  margin-top: clamp(2rem, 4vw, 2.5rem);
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem;
-  text-align: center;
+  gap: 12px 16px;
+  margin-top: 32px;
 }
 .report-cta-note {
   color: var(--text-muted);
-  font-size: 0.85rem;
+  font-size: 15px;
 }
 
-/* ---------- Plans ---------- */
-.plans {
-  display: grid;
-  gap: 1.25rem;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  max-width: 820px;
-  margin: 0 auto;
-}
-.plans-single {
-  max-width: 440px;
-  grid-template-columns: 1fr;
-}
-.plan-tagline {
-  margin: -0.5rem 0 1.25rem;
-  color: var(--accent-text);
-  font-weight: 600;
-  font-size: 0.95rem;
-}
+/* ---------- Pricing ---------- */
 .plan {
-  position: relative;
-  padding: 1.75rem;
+  display: grid;
+  gap: 32px;
+  padding: 32px;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-xl);
-  display: flex;
-  flex-direction: column;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
 }
-.plan-featured {
-  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
-  box-shadow:
-    0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent),
-    var(--shadow);
+@media (min-width: 760px) {
+  .plan {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
 }
-.plan-badge {
-  position: absolute;
-  top: -12px;
-  right: 20px;
-  background: var(--accent);
-  color: var(--ink);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  padding: 5px 10px;
-  border-radius: 999px;
+@media (max-width: 480px) {
+  .plan {
+    padding: 24px;
+  }
 }
 .plan-name {
-  font-size: 1.125rem;
-  color: var(--text);
+  font-size: 1.1875rem;
 }
 .plan-price {
-  margin: 0.5rem 0 1.25rem;
   display: flex;
   align-items: baseline;
-  color: var(--text);
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 16px;
 }
 .plan-amount {
-  font-size: 2.5rem;
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  color: var(--text);
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
-  font-feature-settings: 'tnum' 1, 'cv11', 'ss01', 'ss03';
 }
 .plan-unit {
-  margin-left: 0.35rem;
   color: var(--text-muted);
-  font-size: 0.95rem;
+  font-size: 17px;
 }
-.plan-list {
-  flex: 1;
-  display: grid;
-  gap: 0.55rem;
-  margin-bottom: 1.25rem;
+.plan-vat {
+  margin-top: 4px;
   color: var(--text-muted);
+  font-size: 15px;
 }
-.plan-list li {
-  padding-left: 1.6rem;
-  position: relative;
-  font-size: 0.975rem;
-}
-.plan-list li::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0.5em;
-  width: 14px;
-  height: 10px;
-  border-left: 2px solid var(--accent);
-  border-bottom: 2px solid var(--accent);
-  transform: rotate(-45deg);
+.plan .btn {
+  margin-top: 24px;
 }
 .plan-promise {
-  margin-top: 1rem;
-  padding: 1rem;
-  border-radius: var(--radius-sm);
-  background: var(--surface-2);
-  font-size: 0.85rem;
-  line-height: 1.65;
+  margin-top: 24px;
+  padding: 16px;
+  background: var(--well);
+  border-radius: var(--radius);
   color: var(--text-muted);
+  font-size: 15px;
 }
 .plan-promise strong {
   color: var(--text);
+  font-weight: 600;
 }
-.plan-foot {
-  margin-top: 0.85rem;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  text-align: center;
+.plan-list {
+  border-top: 1px solid var(--hair-strong);
 }
-
-/* ---------- CTA ---------- */
-.cta {
-  padding: clamp(3.5rem, 7vw, 6rem) 0;
-  background:
-    radial-gradient(
-      90% 70% at 50% 0%,
-      rgba(232, 131, 58, 0.18) 0%,
-      transparent 70%
-    ),
-    var(--bg);
-  border-top: 1px solid var(--border);
-}
-.cta-inner {
-  text-align: center;
-  max-width: 720px;
-}
-.cta p {
-  margin-top: 1rem;
-  color: var(--text-muted);
-  font-size: 1.0625rem;
-}
-.cta-inner .cta-row {
-  margin-top: 1.75rem;
-}
-
-/* ---------- Footer ---------- */
-.site-footer {
-  background: var(--surface-2);
-  border-top: 1px solid var(--border);
-  padding: 3rem 0 1.25rem;
-  color: var(--text-muted);
-  font-size: 0.925rem;
-}
-.footer-grid {
-  display: grid;
-  gap: 2rem;
-  grid-template-columns: 1fr;
-}
-@media (min-width: 680px) {
-  .footer-grid {
-    grid-template-columns: 1.4fr repeat(3, 1fr);
-  }
-}
-.footer-tag {
-  margin-top: 0.75rem;
-  max-width: 36ch;
-  color: var(--text-muted);
-}
-.footer-col {
-  display: grid;
-  gap: 0.5rem;
-  align-content: start;
-}
-.footer-col h3 {
-  font-size: 0.8rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--text);
-  margin: 0 0 0.3rem;
-  font-weight: 700;
-}
-.footer-col a {
-  color: var(--text-muted);
-  text-decoration: none;
-}
-.footer-col a:hover {
-  color: var(--text);
-}
-.footer-bottom {
-  margin-top: 2.5rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--border);
+.plan-list li {
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 0.5rem;
-  font-size: 0.825rem;
+  gap: 16px;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--hair);
 }
-.footer-org {
-  margin-top: 0.75rem;
-  color: var(--text-muted);
-}
-.footer-org a {
-  color: var(--text-muted);
-}
-.footer-org a:hover,
-.footer-bottom a:hover {
-  color: var(--text);
-}
-.footer-bottom a {
-  color: var(--text-muted);
-}
-.footer-org a:focus-visible,
-.footer-bottom a:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px var(--ring);
-  border-radius: 6px;
-}
-
-/* ---------- Motion ---------- */
-
-/* Layout fixes: 3-up features/steps, hero card clear of the mock CTA */
-@media (min-width: 720px) {
-  .steps { grid-template-columns: repeat(3, 1fr); }
-}
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.001ms !important;
-    animation-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
-  }
-  .phone {
-    transform: none;
-  }
+.plan-list .incl {
+  flex: 0 0 auto;
+  color: var(--success-text);
+  font-weight: 600;
 }
 
 /* ---------- FAQ ---------- */
 .faq-list {
-  display: grid;
-  gap: 12px;
-  max-width: 820px;
-  margin: 0 auto;
+  max-width: 52rem;
+  border-top: 1px solid var(--hair-strong);
 }
 .faq-item {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-.faq-item[open] {
-  border-color: rgba(232, 131, 58, 0.45);
-  box-shadow: var(--shadow);
+  border-bottom: 1px solid var(--hair);
 }
 .faq-item summary {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 18px 22px;
+  min-height: 44px;
+  padding-block: 14px;
+  font-size: 17px;
+  font-weight: 600;
   cursor: pointer;
   list-style: none;
-  font-weight: 600;
-  color: var(--text);
 }
 .faq-item summary::-webkit-details-marker {
   display: none;
 }
-.faq-item summary:focus-visible {
-  outline: 3px solid var(--ring);
-  outline-offset: 2px;
-}
-.faq-q {
-  font-size: 1.02rem;
-  line-height: 1.45;
-}
 .faq-chev {
-  flex-shrink: 0;
-  color: var(--ink-muted);
-  transition: transform 0.18s ease;
+  flex: 0 0 auto;
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
 }
 .faq-item[open] .faq-chev {
   transform: rotate(180deg);
-  color: var(--accent-text);
 }
 .faq-item p {
-  margin: 0;
-  padding: 0 22px 22px;
-  color: var(--text-muted);
-  line-height: 1.65;
   max-width: 70ch;
+  padding-bottom: 16px;
+  font-size: 17px;
+  line-height: 1.65;
 }
-@media (max-width: 600px) {
-  .faq-item summary {
-    padding: 16px 18px;
+.faq-item p a {
+  color: var(--link);
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  padding-block: 32px 64px;
+}
+.cta-inner > * {
+  max-width: 40rem;
+}
+.cta-inner p {
+  margin-top: 12px;
+  color: var(--text-muted);
+}
+.cta-inner .cta-row {
+  margin-top: 24px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--hair);
+  background: var(--bg);
+}
+.footer-grid {
+  display: grid;
+  gap: 32px;
+  padding-block: 48px 32px;
+}
+@media (min-width: 680px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
   }
-  .faq-item p {
-    padding: 0 18px 18px;
-  }
-  .faq-q {
-    font-size: 0.98rem;
-  }
 }
-/* ---------- Tap targets: 44px hit areas (#107) ----------
-   Links in lists get a 44px-tall box. Where the visual rhythm must stay,
-   negative block margins cancel the extra height, and the row gap is
-   widened so wrapped rows don't overlap. */
-.nav .brand,
-.nav-links a,
-.device-toggle button {
-  min-height: 44px;
+.site-footer .brand-mark {
+  width: 24px;
+  height: 24px;
 }
-.nav-links {
-  align-items: center;
+.footer-tag {
+  margin-top: 12px;
+  max-width: 30ch;
+  color: var(--text-muted);
+  font-size: 15px;
 }
-.nav-links a {
-  display: inline-flex;
-  align-items: center;
+.footer-org {
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.6;
 }
-.site-footer .brand {
-  padding-block: 8px;
-  margin-block: -8px;
+.footer-org .cvr {
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+.footer-org a {
+  color: var(--text-muted);
 }
 .footer-col {
-  gap: 0;
+  display: grid;
+  align-content: start;
+}
+.footer-col h3 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  font-weight: 600;
 }
 .footer-col a {
   display: flex;
   align-items: center;
   justify-self: start;
   min-height: 44px;
+  color: var(--text-muted);
+  font-size: 15px;
+  text-decoration: none;
 }
-.strip-icons,
-.crumbs ol,
+.footer-col a:hover,
+.footer-bottom a:hover,
+.footer-org a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
 .footer-bottom {
-  row-gap: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 24px;
+  padding-block: 16px 32px;
+  border-top: 1px solid var(--hair-soft);
+  color: var(--text-muted);
+  font-size: 15px;
 }
-.strip-icons a,
-.crumbs a,
+.footer-bottom > span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 16px;
+}
 .footer-bottom a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  margin-block: -11px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+/* ---------- Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
 }
     </style>
 
@@ -1363,7 +1500,7 @@ button {
           "name": "Fotorapport-app til håndværkere og inspektører",
           "description": "Slut med at samle billeder og skrive rapporter om aftenen. Lav fotorapporten færdig på telefonen hos kunden — også uden dækning. Dansk, GDPR og data i EU.",
           "inLanguage": "da-DK",
-          "dateModified": "2026-11-28",
+          "dateModified": "2026-12-06",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
           "primaryImageOfPage": "https://billederapport.dk/assets/og/og-card.png"
@@ -1618,15 +1755,15 @@ button {
           <img
             src="/assets/logo/logo-color.svg"
             alt=""
-            width="36"
-            height="36"
+            width="26"
+            height="26"
             class="brand-mark brand-mark-light"
           />
           <img
             src="/assets/logo/logo-dark.svg"
             alt=""
-            width="36"
-            height="36"
+            width="26"
+            height="26"
             class="brand-mark brand-mark-dark"
           />
           <span class="brand-name">Billederapport</span>
@@ -1635,15 +1772,13 @@ button {
         <nav aria-label="Hovedmenu" class="nav-links">
           <a href="#features">Funktioner</a>
           <a href="#how">Sådan virker det</a>
-          <a class="nav-extra" href="#hvorfor">Hvorfor</a>
-          <a href="#skaermbilleder">Skærmbilleder</a>
-          <a class="nav-extra" href="#rapport">Rapport</a>
           <a href="#pricing">Pris</a>
-          <a href="#faq">FAQ</a>
+          <a href="#faq">Spørgsmål</a>
         </nav>
 
         <div class="nav-actions">
-          <a class="btn btn-ghost" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="nav">Prøv gratis</a>
+          <a class="btn btn-ghost nav-login" href="https://app.billederapport.dk/login">Log ind</a>
+          <a class="btn btn-primary" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="nav">Prøv gratis</a>
         </div>
       </div>
     </header>
@@ -1653,10 +1788,9 @@ button {
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">Dansk-udviklet · Offline-klar · GDPR i EU</p>
             <h1>
               Færdig fotorapport på telefonen,
-              <span class="accent">inden du forlader kunden.</span>
+              inden du forlader kunden.
             </h1>
             <p class="lede">
               Uanset om du inspicerer, dokumenterer skader eller laver tilsyn —
@@ -1668,50 +1802,27 @@ button {
               <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="hero">
                 Prøv gratis i 14 dage
               </a>
-              <a class="btn btn-ghost btn-lg" href="#rapport" data-umami-event="report-preview-click" data-umami-event-placement="hero">
+              <a class="btn btn-secondary btn-lg" href="#rapport" data-umami-event="report-preview-click" data-umami-event-placement="hero">
                 Se eksempel-rapporten
               </a>
             </div>
-            <p class="hero-price"><span class="hero-price-item"><strong>199 kr/md</strong> <span class="hero-price-vat">ekskl. moms</span></span> · <span class="hero-price-item">ubegrænset antal brugere</span> · <span class="hero-price-item">14 dage gratis, intet kreditkort</span></p>
+            <dl class="facts">
+              <div><dt>Pris</dt><dd>199 kr pr. måned <span class="fact-note">ekskl. moms</span></dd></div>
+              <div><dt>Brugere</dt><dd>Ubegrænset</dd></div>
+              <div><dt>Prøveperiode</dt><dd>14 dage, intet kort</dd></div>
+            </dl>
 
             <ul class="trust-points" aria-label="Fordele">
               <li>
-                <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18">
-                  <path
-                    d="M4 10.5l4 4 8-9"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
                 Ingen installation — åbn direkte i browseren
               </li>
               <li>
-                <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18">
-                  <path
-                    d="M4 10.5l4 4 8-9"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
                 Virker uden dækning — synkroniseres senere
               </li>
               <li>
-                <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18">
-                  <path
-                    d="M4 10.5l4 4 8-9"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2.25"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
                 Dine data hostes i EU
               </li>
             </ul>
@@ -1738,147 +1849,13 @@ button {
       <!-- LOGO STRIP / SOCIAL PROOF -->
       <section class="strip" aria-label="Bruges til">
         <div class="container strip-inner">
-          <span class="strip-text">Dansk firma · Data i EU · Ikke ejet af nogen i din branche</span>
+          <span class="strip-text">Dansk firma. Data i EU. Ikke ejet af nogen i din branche.</span>
           <ul class="strip-icons">
-            <li><a href="/inspektionsrapport-app/" aria-label="Inspektionsrapport-app til ejendom og bygningsinspektion">
-              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                <path
-                  d="M4 11 12 4l8 7"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M10 20v-5h4v5"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-              Ejendom
-            </a></li>
-            <li><a href="/skadesrapport-app/" aria-label="Skadesrapport-app til skader og forsikring">
-              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                <path
-                  d="M12 3 4 6v6c0 4.5 3.2 8.4 8 9 4.8-.6 8-4.5 8-9V6l-8-3Z"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M9 12.5l2.2 2.2L15.5 10"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-              Skader &amp; forsikring
-            </a></li>
-            <li><a href="/ks-dokumentation/" aria-label="KS-dokumentation til byggeri">
-              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                <path
-                  d="M4 14c1.5-5 4.5-8 8-8s6.5 3 8 8"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M3 14h18v3H3z"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M12 6v8"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                />
-              </svg>
-              Byggeri
-            </a></li>
-            <li><a href="/servicerapport-app/" aria-label="Servicerapport-app til service og vedligehold">
-              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                <path
-                  d="M14.7 6.3a4 4 0 0 1 5 5l-2.6-.7-1.7 1.7.7 2.6a4 4 0 0 1-5-5l2.6.7 1.7-1.7-.7-2.6Z"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="m13.4 13.4-7 7a1.8 1.8 0 0 1-2.5-2.5l7-7"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-              Service &amp; vedligehold
-            </a></li>
-            <li><a href="/byggetilsyn-app/" aria-label="Byggetilsyn-app til rådgivning og tilsyn">
-              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                <rect
-                  x="5"
-                  y="4"
-                  width="14"
-                  height="17"
-                  rx="2"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                />
-                <path
-                  d="M9 3h6v3H9z"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="m9 13 2.2 2.2L15.5 11"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-              Rådgivning &amp; tilsyn
-            </a></li>
-            <li><a href="/loesninger/" aria-label="Se alle løsninger til fag og opgaver">
-              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                <path
-                  d="M5 12h14M13 6l6 6-6 6"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-              Alle løsninger
-            </a></li>
+            <li><a href="/inspektionsrapport-app/" aria-label="Inspektionsrapport-app til ejendom og bygningsinspektion">Ejendom</a></li>
+            <li><a href="/skadesrapport-app/" aria-label="Skadesrapport-app til skader og forsikring">Skader og forsikring</a></li>
+            <li><a href="/ks-dokumentation/" aria-label="KS-dokumentation til byggeri">Byggeri</a></li>
+            <li><a href="/servicerapport-app/" aria-label="Servicerapport-app til service og vedligehold">Service og vedligehold</a></li>
+            <li><a href="/byggetilsyn-app/" aria-label="Byggetilsyn-app til rådgivning og tilsyn">Rådgivning og tilsyn</a></li>
           </ul>
         </div>
       </section>
@@ -1887,7 +1864,6 @@ button {
       <section id="features" class="section">
         <div class="container">
           <div class="section-head">
-            <p class="eyebrow">Funktioner</p>
             <h2>Alt du skal bruge — intet du ikke skal bruge.</h2>
             <p class="section-lede">
               Lavet sammen med håndværkere og inspektører, der laver rapporter
@@ -1899,322 +1875,79 @@ button {
             </p>
           </div>
 
-          <div class="feature-grid">
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <path
-                    d="M4 8a2 2 0 0 1 2-2h2.5l1.5-2h4l1.5 2H18a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                  />
-                  <circle cx="12" cy="12.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6" />
-                </svg>
-              </div>
-              <h3>Foto med annotering</h3>
-              <p>
-                Tag billeder direkte fra telefonen. Tegn cirkler, pile og tekst
-                oven på — og tidsstemplet brændes ind i billedet.
-              </p>
-            </article>
-
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <path
-                    d="M5 17a4 4 0 0 1 .6-7.96A6 6 0 0 1 18 9a4 4 0 0 1 .5 7.94"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                    stroke-linecap="round"
-                  />
-                  <path
-                    d="M12 12v8m0 0-3-3m3 3 3-3"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </div>
-              <h3>Offline-klar</h3>
-              <p>
-                Ingen dækning? Ingen panik. Alt gemmes lokalt og synkroniseres
-                automatisk når du er online igen.
-              </p>
-            </article>
-
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <rect
-                    x="4"
-                    y="4"
-                    width="16"
-                    height="16"
-                    rx="2"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M7.5 9.25l1.5 1.5 3-3"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M14 9h3"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                  />
-                  <path
-                    d="M7.5 15.25l1.5 1.5 3-3"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M14 15h3"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                  />
-                </svg>
-              </div>
-              <h3>Egne skabeloner med tjeklister</h3>
-              <p>
-                Lav skabeloner med dine egne spørgsmål og tjeklister — så hver
-                rapport følger samme faste struktur, og intet bliver glemt.
-              </p>
-            </article>
-
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <rect
-                    x="3"
-                    y="5"
-                    width="18"
-                    height="14"
-                    rx="2"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M12 5v14"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                  />
-                  <path
-                    d="M6 15l2-2 2 1"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <circle cx="8.5" cy="10" r="1" fill="currentColor" />
-                  <path
-                    d="M14 14l2-2 3 3"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                  <circle cx="16.5" cy="10" r="1" fill="currentColor" />
-                </svg>
-              </div>
-              <h3>Før og efter-billeder</h3>
-              <p>
-                Dokumentér arbejdet fra start til slut. Tag før-billeder ved
-                ankomst og efter-billeder når opgaven er løst — så kunden kan
-                se forskellen sort på hvidt.
-              </p>
-            </article>
-
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <path
-                    d="M4 7h16v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M4 7l8 6 8-6"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </div>
-              <h3>PDF direkte til kunden</h3>
-              <p>
-                Afslut rapporten og få en pæn, branded PDF sendt på mail — med
-                dit firmanavn, logo og farver.
-              </p>
-            </article>
-
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <path
-                    d="M12 3.5l2.6 5.3 5.85.85-4.23 4.12 1 5.83L12 16.85l-5.22 2.75 1-5.83L3.55 9.65l5.85-.85L12 3.5Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </div>
-              <h3>Anmeldelser indbygget</h3>
-              <p>
-                Tilføj dit anmeldelses-link én gang — så ligger det i bunden af
-                hver rapport, og glade kunder har én vej til at give dig
-                stjerner.
-              </p>
-            </article>
-
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.6" />
-                  <path
-                    d="M3 20a6 6 0 0 1 12 0"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                  />
-                  <circle cx="17" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6" />
-                  <path
-                    d="M14 18.5a4.5 4.5 0 0 1 7 0"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                  />
-                </svg>
-              </div>
-              <h3>Hele holdet</h3>
-              <p>
-                Inviter dine kolleger, styr rettigheder, og hold alle rapporter
-                samlet ét sted — pr. kunde.
-              </p>
-            </article>
-
-            <article class="feature">
-              <div class="feature-icon">
-                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
-                  <path
-                    d="M12 3 4 6v6c0 4.5 3.2 8.4 8 9 4.8-.6 8-4.5 8-9V6l-8-3Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linejoin="round"
-                  />
-                  <path
-                    d="M9 12.5l2.2 2.2L15.5 10"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.6"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </div>
-              <h3>GDPR og EU-hosting</h3>
-              <p>
-                Dine data og billeder opbevares i EU. Du kan eksportere eller
-                slette det hele med ét klik.
-              </p>
-            </article>
-          </div>
+          <dl class="features">
+            <div class="feature">
+              <dt>Foto med annotering</dt>
+              <dd>Tag billeder direkte fra telefonen. Tegn cirkler, pile og tekst oven på — og tidsstemplet brændes ind i billedet.</dd>
+            </div>
+            <div class="feature">
+              <dt>Offline-klar</dt>
+              <dd>Ingen dækning? Ingen panik. Alt gemmes lokalt og synkroniseres automatisk når du er online igen.</dd>
+            </div>
+            <div class="feature">
+              <dt>Egne skabeloner med tjeklister</dt>
+              <dd>Lav skabeloner med dine egne spørgsmål og tjeklister — så hver rapport følger samme faste struktur, og intet bliver glemt.</dd>
+            </div>
+            <div class="feature">
+              <dt>Før og efter-billeder</dt>
+              <dd>Dokumentér arbejdet fra start til slut. Tag før-billeder ved ankomst og efter-billeder når opgaven er løst — så kunden kan se forskellen sort på hvidt.</dd>
+            </div>
+            <div class="feature">
+              <dt>PDF direkte til kunden</dt>
+              <dd>Afslut rapporten og få en pæn, branded PDF sendt på mail — med dit firmanavn, logo og farver.</dd>
+            </div>
+            <div class="feature">
+              <dt>Anmeldelser indbygget</dt>
+              <dd>Tilføj dit anmeldelses-link én gang — så ligger det i bunden af hver rapport, og glade kunder har én vej til at give dig stjerner.</dd>
+            </div>
+            <div class="feature">
+              <dt>Hele holdet</dt>
+              <dd>Inviter dine kolleger, styr rettigheder, og hold alle rapporter samlet ét sted — pr. kunde.</dd>
+            </div>
+            <div class="feature">
+              <dt>GDPR og EU-hosting</dt>
+              <dd>Dine data og billeder opbevares i EU. Du kan eksportere eller slette det hele med ét klik.</dd>
+            </div>
+          </dl>
         </div>
       </section>
 
       <!-- HOW IT WORKS -->
       <section id="how" class="section section-alt">
         <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">Sådan virker det</p>
-            <h2>Fra ankomst til afsendt rapport — på den tid det tager at drikke en kop kaffe.</h2>
-          </div>
+          <div class="well">
+            <div class="section-head">
+              <h2>Fra ankomst til afsendt rapport — på den tid det tager at drikke en kop kaffe.</h2>
+            </div>
 
-          <ol class="steps">
-            <li class="step">
-              <div class="step-num">1</div>
-              <picture class="step-img">
-                <source type="image/avif" srcset="/assets/screenshots/report-create-500.avif" />
-                <source type="image/webp" srcset="/assets/screenshots/report-create-500.webp" />
-                <img
-                  src="/assets/screenshots/report-create-500.webp"
-                  alt="Skærmbillede: Opret ny rapport — vælg kunde og skabelon."
-                  width="500" height="1022"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <h3>Vælg kunde og skabelon</h3>
-              <p>
-                Åbn appen på telefonen, vælg kunden, og start en ny rapport ud
-                fra din egen skabelon.
-              </p>
-            </li>
-            <li class="step">
-              <div class="step-num">2</div>
-              <picture class="step-img">
-                <source type="image/avif" srcset="/assets/screenshots/report-fill-photo-500.avif" />
-                <source type="image/webp" srcset="/assets/screenshots/report-fill-photo-500.webp" />
-                <img
-                  src="/assets/screenshots/report-fill-photo-500.webp"
-                  alt="Skærmbillede: Udfyldt besvarelse med status, beskrivelse og bemærkning."
-                  width="500" height="1022"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <h3>Gå i gang på stedet</h3>
-              <p>
-                Svar på spørgsmålene, tag billeder, og markér det vigtige med
-                pile og cirkler. Alt gemmes lokalt.
-              </p>
-            </li>
-            <li class="step">
-              <div class="step-num">3</div>
-              <picture class="step-img">
-                <source type="image/avif" srcset="/assets/screenshots/report-send-500.avif" />
-                <source type="image/webp" srcset="/assets/screenshots/report-send-500.webp" />
-                <img
-                  src="/assets/screenshots/report-send-500.webp"
-                  alt="Skærmbillede: Dialog der sender rapporten til kundens mail."
-                  width="500" height="1022"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <h3>Afslut og send</h3>
-              <p>
-                Tryk "Afslut". Appen laver en PDF med dine firmaoplysninger og
-                sender den til kunden. Arkiveret og klar.
-              </p>
-            </li>
-          </ol>
+            <div class="table-wrap">
+              <table class="steps">
+                <thead>
+                  <tr><th scope="col"><span class="sr-only">Nr.</span></th><th scope="col">Trin</th><th scope="col">Hvad der sker</th><th scope="col">Hvor</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="step-n">1</td>
+                    <th scope="row">Vælg kunde og skabelon</th>
+                    <td>Åbn appen på telefonen, vælg kunden, og start en ny rapport ud fra din egen skabelon.</td>
+                    <td class="step-where">I appen, før du kører</td>
+                  </tr>
+                  <tr>
+                    <td class="step-n">2</td>
+                    <th scope="row">Gå i gang på stedet</th>
+                    <td>Svar på spørgsmålene, tag billeder, og markér det vigtige med pile og cirkler. Alt gemmes lokalt.</td>
+                    <td class="step-where">Hos kunden</td>
+                  </tr>
+                  <tr>
+                    <td class="step-n">3</td>
+                    <th scope="row">Afslut og send</th>
+                    <td>Tryk "Afslut". Appen laver en PDF med dine firmaoplysninger og sender den til kunden. Arkiveret og klar.</td>
+                    <td class="step-where">Kundens mail</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -2222,7 +1955,6 @@ button {
       <section id="hvorfor" class="section">
         <div class="container why-grid">
           <div class="why-copy">
-            <p class="eyebrow">Hvorfor Billederapport</p>
             <h2>Fordi du skal videre til næste opgave — ikke bruge aftenen på rapporter.</h2>
             <p class="section-lede">
               Rapporten bliver sjældent lavet på stedet. Den bliver lavet klokken
@@ -2266,29 +1998,138 @@ button {
             </ul>
           </div>
 
-          <aside class="quote-card">
-            <svg class="quote-mark" aria-hidden="true" viewBox="0 0 40 40" width="40" height="40">
-              <path
-                d="M14 10c-4 2-7 6-7 11v9h10V20h-6c0-3 2-6 5-7l-2-3Zm16 0c-4 2-7 6-7 11v9h10V20h-6c0-3 2-6 5-7l-2-3Z"
-                fill="currentColor"
-              />
-            </svg>
+          <figure class="quote">
             <blockquote>
-              "Før brugte jeg en time om aftenen på at samle billeder og skrive
-              rapporter i Word. Nu er de færdige inden jeg sætter mig i bilen."
+              Før brugte jeg en time om aftenen på at samle billeder og skrive
+              rapporter i Word. Nu er de færdige, inden jeg sætter mig i bilen.
             </blockquote>
-            <figcaption>
-              <strong>Michael</strong> · Inspektør, Jylland
-            </figcaption>
-          </aside>
+            <figcaption><strong>Michael</strong>, inspektør i Jylland</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- REPORT PDF SHOWCASE -->
+      <section id="rapport" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Den færdige PDF — pænt, brandet, klar til at sende.</h2>
+              <p class="section-lede">
+                Når besøget er færdigt, får kunden en rapport som denne — med
+                dit logo, kontaktoplysninger, billeder med tekst og en oversigt
+                over hvad der haster.
+              </p>
+            </div>
+
+            <ul class="report-pages" role="list">
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp"
+                    alt="Forside af eksempel-rapport: Rottespærre – servicekontrol Søkrogvej 7, med firmalogo, kundeinfo og resumé."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Forside</strong>
+                  Logo, kunde, resumé.
+                </p>
+              </li>
+
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp"
+                    alt="Indvendig side fra rapporten: tjekpunkter med annoterede billeder, svar og et alvorsbadge."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Punkter med billeder</strong>
+                  Foto, svar og alvor pr. punkt.
+                </p>
+              </li>
+
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp"
+                    alt="Side med funktionstest af rottespærren: svar og foto af den rensede brønd."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Funktionstest</strong>
+                  Resultatet dokumenteret med foto.
+                </p>
+              </li>
+            </ul>
+
+            <div class="report-cta">
+              <a
+                class="btn btn-primary btn-lg"
+                href="/assets/report/Rottespaerre_servicekontrol_Sokrogvej_7.pdf"
+                target="_blank"
+                rel="noopener"
+                data-umami-event="report-pdf-download"
+              >
+                Hent eksempel-rapport
+              </a>
+              <p class="report-cta-note">PDF · 3 sider · 2,6 MB</p>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- APP SCREENSHOTS -->
-      <section id="skaermbilleder" class="section section-alt">
+      <section id="skaermbilleder" class="section">
         <div class="container">
           <div class="section-head">
-            <p class="eyebrow">Skærmbilleder</p>
             <h2>Sådan ser appen ud — fra start til afsendt rapport.</h2>
             <p class="section-lede">
               Otte skærmbilleder fra den rigtige app — vælg mobil, tablet eller
@@ -2299,22 +2140,22 @@ button {
           <div class="device-toggle" role="group" aria-label="Vælg enhed">
             <button type="button" data-device="mobile" class="is-active" aria-pressed="true" data-umami-event="device-toggle" data-umami-event-device="mobile">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
-                <rect x="7" y="3" width="10" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" />
-                <path d="M11 18h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <rect x="7" y="3" width="10" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" />
+                <path d="M11 18h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
               </svg>
               Mobil
             </button>
             <button type="button" data-device="tablet" aria-pressed="false" data-umami-event="device-toggle" data-umami-event-device="tablet">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
-                <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" />
-                <path d="M11 18.5h2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <rect x="4" y="3" width="16" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" />
+                <path d="M11 18.5h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
               </svg>
               Tablet
             </button>
             <button type="button" data-device="desktop" aria-pressed="false" data-umami-event="device-toggle" data-umami-event-device="desktop">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
-                <rect x="3" y="4" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" />
-                <path d="M9 20h6M12 17v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <rect x="3" y="4" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" />
+                <path d="M9 20h6M12 17v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
               </svg>
               Desktop
             </button>
@@ -2323,12 +2164,12 @@ button {
           <div class="carousel">
             <button type="button" class="carousel-arrow carousel-prev" aria-label="Forrige skærmbillede" aria-controls="shots-track">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22">
-                <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </button>
             <button type="button" class="carousel-arrow carousel-next" aria-label="Næste skærmbillede" aria-controls="shots-track">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22">
-                <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </button>
             <ul id="shots-track" class="shots-grid" data-device="mobile" role="list">
@@ -2520,173 +2361,46 @@ button {
         </div>
       </section>
 
-      <!-- REPORT PDF SHOWCASE -->
-      <section id="rapport" class="section section-alt">
-        <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">Rapporten</p>
-            <h2>Den færdige PDF — pænt, brandet, klar til at sende.</h2>
-            <p class="section-lede">
-              Når besøget er færdigt, får kunden en rapport som denne — med
-              dit logo, kontaktoplysninger, billeder med tekst og en oversigt
-              over hvad der haster.
-            </p>
-          </div>
-
-          <ul class="report-pages" role="list">
-            <li class="report-page">
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.avif 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.avif 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <source
-                  type="image/webp"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.webp 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <img
-                  src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp"
-                  alt="Forside af eksempel-rapport: Rottespærre – servicekontrol Søkrogvej 7, med firmalogo, kundeinfo og resumé."
-                  width="1200" height="1697"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <p class="report-page-caption">
-                <strong>Forside</strong>
-                Logo, kunde, resumé.
-              </p>
-            </li>
-
-            <li class="report-page">
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.avif 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.avif 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <source
-                  type="image/webp"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.webp 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <img
-                  src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp"
-                  alt="Indvendig side fra rapporten: tjekpunkter med annoterede billeder, svar og et alvorsbadge."
-                  width="1200" height="1697"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <p class="report-page-caption">
-                <strong>Punkter med billeder</strong>
-                Foto, svar og alvor pr. punkt.
-              </p>
-            </li>
-
-            <li class="report-page">
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.avif 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.avif 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <source
-                  type="image/webp"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.webp 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <img
-                  src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp"
-                  alt="Side med funktionstest af rottespærren: svar og foto af den rensede brønd."
-                  width="1200" height="1697"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <p class="report-page-caption">
-                <strong>Funktionstest</strong>
-                Resultatet dokumenteret med foto.
-              </p>
-            </li>
-          </ul>
-
-          <div class="report-cta">
-            <a
-              class="btn btn-primary btn-lg"
-              href="/assets/report/Rottespaerre_servicekontrol_Sokrogvej_7.pdf"
-              target="_blank"
-              rel="noopener"
-              data-umami-event="report-pdf-download"
-            >
-              Hent eksempel-rapport
-            </a>
-            <p class="report-cta-note">PDF · 3 sider · 2,6 MB</p>
-          </div>
-        </div>
-      </section>
-
       <!-- PRICING -->
-      <section id="pricing" class="section">
+      <section id="pricing" class="section section-alt">
         <div class="container">
-          <div class="section-head">
-            <p class="eyebrow">Pris</p>
-            <h2>Én pris. Alt inkluderet.</h2>
-            <p class="section-lede">
-              Alt det du skal bruge fra dag ét — og sparer den dig bare én
-              time om måneden, har den betalt sig selv. Prøv gratis i 14
-              dage, uden at hive dankortet frem.
-            </p>
-          </div>
+          <div class="well">
+            <div class="section-head">
+              <h2>Én pris. Alt inkluderet.</h2>
+              <p class="section-lede">
+                Alt det du skal bruge fra dag ét — og sparer den dig bare én
+                time om måneden, har den betalt sig selv. Prøv gratis i 14
+                dage, uden at hive dankortet frem.
+              </p>
+            </div>
 
-          <div class="plans plans-single">
-            <article class="plan plan-featured plan-only">
-              <h3 class="plan-name">Billederapport</h3>
-              <p class="plan-price">
-                <span class="plan-amount">199</span>
-                <span class="plan-unit">kr / md</span>
-              </p>
-              <p class="plan-tagline">Alt med. Ubegrænset brug. Ingen binding.</p>
-              <ul class="plan-list">
-                <li>Ubegrænset antal rapporter</li>
-                <li>Ubegrænset antal brugere</li>
-                <li>Ubegrænset fotolagring</li>
-                <li>Ubegrænset antal skabeloner og kunder</li>
-                <li>Offline-tilstand på telefon og tablet</li>
-                <li>Branding med logo og farver</li>
-                <li>PDF direkte på mail til kunden</li>
-                <li>Dansk support</li>
+            <article class="plan">
+              <div class="plan-main">
+                <h3 class="plan-name">Billederapport for hele firmaet</h3>
+                <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
+                <p class="plan-vat">Ekskl. moms.</p>
+                <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Prøv gratis i 14 dage</a>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+              </div>
+              <ul class="plan-list" aria-label="Inkluderet">
+                  <li><span>Rapporter</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Brugere</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Skabeloner og kunder</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Offline-tilstand på telefon og tablet</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>PDF direkte på mail til kunden</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
-              <a class="btn btn-primary btn-block" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">
-                Prøv gratis i 14 dage
-              </a>
-              <p class="plan-promise">
-                <strong>Vores del af aftalen:</strong> Intet kort før du starter.
-                Ingen binding — opsig når du vil. Dine data er dine, og du kan
-                hente dem hjem med ét klik.
-              </p>
-              <p class="plan-foot">Priser ekskl. moms.</p>
             </article>
           </div>
         </div>
       </section>
 
       <!-- FAQ -->
-      <section id="faq" class="section section-alt">
+      <section id="faq" class="section">
         <div class="container">
           <div class="section-head">
-            <p class="eyebrow">Spørgsmål &amp; svar</p>
             <h2>Det folk plejer at spørge om.</h2>
           </div>
 
@@ -2695,7 +2409,7 @@ button {
               <summary>
                 <span class="faq-q">Hvad er Billederapport?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2707,7 +2421,7 @@ button {
               <summary>
                 <span class="faq-q">Virker Billederapport uden internet?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2719,7 +2433,7 @@ button {
               <summary>
                 <span class="faq-q">Hvor meget koster Billederapport?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2731,7 +2445,7 @@ button {
               <summary>
                 <span class="faq-q">Hvad sker der efter de 14 dages prøve?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2743,7 +2457,7 @@ button {
               <summary>
                 <span class="faq-q">Koster det ekstra at have flere kolleger med?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2755,7 +2469,7 @@ button {
               <summary>
                 <span class="faq-q">Hvem bruger Billederapport?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2767,7 +2481,7 @@ button {
               <summary>
                 <span class="faq-q">Hvem står bag Billederapport?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2779,7 +2493,7 @@ button {
               <summary>
                 <span class="faq-q">Kan I se mine kundedata eller bruge dem til noget?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2791,7 +2505,7 @@ button {
               <summary>
                 <span class="faq-q">Er Billederapport GDPR-venlig?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2803,7 +2517,7 @@ button {
               <summary>
                 <span class="faq-q">Hvad sker der med mine data, hvis jeg stopper abonnementet?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2815,7 +2529,7 @@ button {
               <summary>
                 <span class="faq-q">Skal jeg installere en app fra App Store eller Google Play?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2827,7 +2541,7 @@ button {
               <summary>
                 <span class="faq-q">Virker det på iPhone, Android og tablet?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2839,7 +2553,7 @@ button {
               <summary>
                 <span class="faq-q">Kan jeg kun bruge appen fra telefon eller tablet?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2851,7 +2565,7 @@ button {
               <summary>
                 <span class="faq-q">Kan jeg lave mine egne rapporter?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2863,7 +2577,7 @@ button {
               <summary>
                 <span class="faq-q">Kan jeg sende rapporten med mit eget logo og firmanavn?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2875,7 +2589,7 @@ button {
               <summary>
                 <span class="faq-q">Kan jeg få mine kunder til at anmelde mig på Trustpilot eller en anden side?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2887,7 +2601,7 @@ button {
               <summary>
                 <span class="faq-q">Kan kunden underskrive rapporten?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2899,7 +2613,7 @@ button {
               <summary>
                 <span class="faq-q">Kan jeg sende rapporten til flere på én gang?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2911,7 +2625,7 @@ button {
               <summary>
                 <span class="faq-q">Kan man se, hvem der har lavet en rapport?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2923,7 +2637,7 @@ button {
               <summary>
                 <span class="faq-q">Kan jeg redigere en rapport efter den er sendt?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2935,7 +2649,7 @@ button {
               <summary>
                 <span class="faq-q">Hvad hvis jeg mangler funktionalitet i appen?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2947,7 +2661,7 @@ button {
               <summary>
                 <span class="faq-q">Hvordan får jeg hjælp, hvis noget driller?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
@@ -2960,22 +2674,24 @@ button {
 
       <!-- CTA -->
       <section class="cta">
-        <div class="container cta-inner">
-          <h2>Klar til at få rapporterne fra hånden?</h2>
-          <p>
-            Hver uge du venter er endnu en aften med billeder i kamerarullen og
-            en rapport der skulle have været sendt i forgårs.
-          </p>
-          <p>
-            Det tager under et minut at komme i gang.
-          </p>
-          <div class="cta-row cta-row-centered">
-            <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="cta-bottom">
-              Prøv gratis i 14 dage
-            </a>
-            <a class="btn btn-ghost btn-lg" href="https://app.billederapport.dk" target="_blank" rel="noopener" data-umami-event="open-app-click" data-umami-event-placement="cta-bottom">
-              Åbn app.billederapport.dk →
-            </a>
+        <div class="container">
+          <div class="well cta-inner">
+            <h2>Klar til at få rapporterne fra hånden?</h2>
+            <p>
+              Hver uge du venter er endnu en aften med billeder i kamerarullen og
+              en rapport der skulle have været sendt i forgårs.
+            </p>
+            <p>
+              Det tager under et minut at komme i gang.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="cta-bottom">
+                Prøv gratis i 14 dage
+              </a>
+              <a class="btn btn-secondary btn-lg" href="https://app.billederapport.dk" target="_blank" rel="noopener" data-umami-event="open-app-click" data-umami-event-placement="cta-bottom">
+                Åbn app.billederapport.dk
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -2988,15 +2704,15 @@ button {
             <img
               src="/assets/logo/logo-color.svg"
               alt=""
-              width="28"
-              height="28"
+              width="24"
+              height="24"
               class="brand-mark brand-mark-light"
             />
             <img
               src="/assets/logo/logo-dark.svg"
               alt=""
-              width="28"
-              height="28"
+              width="24"
+              height="24"
               class="brand-mark brand-mark-dark"
             />
             <span class="brand-name">Billederapport</span>
@@ -3005,8 +2721,8 @@ button {
             Fotorapporter direkte på telefonen — offline-klar og nem at dele.
           </p>
           <p class="footer-org">
-            12F ApS · CVR 45362957<br />
-            Adjudantvænget 12 · 3520 Farum<br />
+            12F ApS, CVR <span class="cvr">45362957</span><br />
+            Adjudantvænget 12, 3520 Farum<br />
             <a href="mailto:support@billederapport.dk">support@billederapport.dk</a>
           </p>
         </div>
@@ -3036,17 +2752,17 @@ button {
           <a href="/skadesrapport-app/">Skadesrapport-app</a>
           <a href="/byggetilsyn-app/">Byggetilsyn-app</a>
           <a href="/inspektionsrapport-app/">Inspektionsrapport-app</a>
-          <a href="/loesninger/">Alle løsninger →</a>
+          <a href="/loesninger/">Alle løsninger</a>
         </nav>
       </div>
 
       <div class="container footer-bottom">
-        <span>© <span id="year">2026</span> Billederapport. Alle rettigheder forbeholdes. ·
-          Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F.dk</a></span>
+        <span><span>© <span id="year">2026</span> Billederapport</span>
+          <span>Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F.dk</a></span></span>
         <span>
-          <a href="/privatlivspolitik/">Privatlivspolitik</a> ·
-          <a href="/handelsbetingelser/">Handelsbetingelser</a> ·
-          Hostet i EU · GDPR-venlig
+          <a href="/privatlivspolitik/">Privatlivspolitik</a>
+          <a href="/handelsbetingelser/">Handelsbetingelser</a>
+          <span>Hostet i EU. GDPR.</span>
         </span>
       </div>
     </footer>
