@@ -224,7 +224,7 @@ Til byggeledere, tilsynsfolk og bygherrerådgivere. Tilsyn pr. fag og etape, man
 
 ### Fotodokumentation til håndværkere — <https://billederapport.dk/fotodokumentation-haandvaerker/>
 
-Til håndværkere og servicemontører i alle fag (VVS, el, tømrer, murer, maler, kloak, tag). Før/efter-billeder af udført arbejde med tidsstempel, to linjers note, og en pæn PDF med firmaets logo som kvittering til kunden — færdig før bilen starter. Anmeldelses-link og QR-kode i bunden af hver rapport gør tilfredse kunder til anmeldelser. Ingen aften-administration.
+Til håndværkere og servicemontører i alle fag (VVS, el, tømrer, murer, maler, kloak, tag). Før/efter-billeder af udført arbejde med tidsstempel, to linjers note, og en pæn PDF med firmaets logo som kvittering til kunden — færdig før bilen starter. Anmeldelses-link og QR-kode i bunden af hver rapport gør tilfredse kunder til anmeldelser. Ingen aften-administration. Siden forklarer også, hvilke billeder en håndværker bør tage: før-billeder (også af eksisterende skader), det der lukkes inde (rør, kabler, membran), materialer og typeskilte, efter-billeder fra samme vinkel samt afvigelser og ekstraarbejde.
 
 ### Afleveringsforretning-app — <https://billederapport.dk/afleveringsforretning-app/>
 
@@ -240,7 +240,7 @@ Til elinstallatører, elektrikere og serviceafdelinger. Billeder af tavler, før
 
 ### Fraflytningsrapport-app — <https://billederapport.dk/fraflytningsrapport-app/>
 
-Til private udlejere, ejendomsadministratorer og boligselskaber. "Fraflytningsrapporten er klar, før du låser døren." Gå lejligheden igennem rum for rum ved ind- eller fraflytningssynet med egen skabelon, sæt status (OK, bemærkning, fejl) på hvert punkt, tag billeder med indbrændt tidsstempel, og send rapporten som branded PDF på mail til lejeren, mens I står i boligen. Siden opsummerer lejelovens regler: udlejere med mere end én beboelseslejlighed skal holde ind- og fraflytningssyn (§ 90 og § 187, stk. 3), rapporten udleveres ved synet eller sendes senest 2 uger efter, og ellers bortfalder kravet på istandsættelse. Appen har ikke digital underskrift — PDF'en sendes på mail ved synet. Virker offline.
+Til private udlejere, ejendomsadministratorer og boligselskaber. "Fraflytningsrapporten er klar, før du låser døren." Gå lejligheden igennem rum for rum ved ind- eller fraflytningssynet med egen skabelon, sæt status (OK, bemærkning, fejl) på hvert punkt, tag billeder med indbrændt tidsstempel, og send rapporten som branded PDF på mail til lejeren, mens I står i boligen. Siden opsummerer lejelovens regler: udlejere med mere end én beboelseslejlighed skal holde ind- og fraflytningssyn (§ 90 og § 187, stk. 3), rapporten udleveres ved synet eller sendes senest 2 uger efter, og ellers bortfalder kravet på istandsættelse. Appen har ikke digital underskrift — PDF'en sendes på mail ved synet. Virker offline. Siden har også en gratis fraflytningsrapport-skabelon til print og som Word-fil (/assets/skabeloner/fraflytningsrapport-app.docx): lejemål og syn, nøgler og målere, gennemgang af boligen, mangler der kræves istandsat, udlevering og underskrift. Den kan også bruges som indflytningsrapport.
 
 ### Ejendomsservice-rapport — <https://billederapport.dk/ejendomsservice-rapport/>
 

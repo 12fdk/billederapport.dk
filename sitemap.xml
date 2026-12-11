@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://billederapport.dk/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://billederapport.dk/" />
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://billederapport.dk/ks-dokumentation/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://billederapport.dk/ks-dokumentation/" />
@@ -71,7 +71,7 @@
   </url>
   <url>
     <loc>https://billederapport.dk/fotodokumentation-haandvaerker/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://billederapport.dk/fotodokumentation-haandvaerker/" />
@@ -85,7 +85,7 @@
   </url>
   <url>
     <loc>https://billederapport.dk/fraflytningsrapport-app/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

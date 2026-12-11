@@ -31,6 +31,7 @@ PAGES = {
     "mangelliste-skabelon": True,
     "legepladsinspektion-skema": True,
     "skadesrapport-skabelon": False,
+    "fraflytningsrapport-app": False,
 }
 
 INK = RGBColor(0x0E, 0x1A, 0x2B)  # --ink
