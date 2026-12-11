@@ -7,8 +7,8 @@
     <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Fraflytningsrapport og indflytningsrapport | Billederapport</title>
-    <meta name="description" content="Lav fraflytningsrapport og indflytningsrapport på telefonen ved synet: rum for rum, billeder med tidsstempel og PDF til lejeren med det samme. Virker offline." />
+    <title>Fraflytningsrapport: gratis skabelon og app | Billederapport</title>
+    <meta name="description" content="Gratis fraflytningsrapport skabelon til print og Word. Eller lav ind- og fraflytningsrapporten på telefonen med billeder og PDF til lejeren ved synet." />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="da_DK" />
@@ -39,7 +39,7 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="fraflytningsrapport, indflytningsrapport, fraflytningssyn, indflytningssyn, flyttesyn, fraflytningsrapport app, fraflytningsrapport skabelon, lejeloven § 187, udlejer, ejendomsadministration, boligselskab" />
+    <meta name="keywords" content="fraflytningsrapport, indflytningsrapport, fraflytningssyn, indflytningssyn, flyttesyn, fraflytningsrapport app, fraflytningsrapport skabelon, fraflytningsrapport skabelon gratis, fraflytningsrapport blanket, flytterapport skabelon, lejeloven § 187, udlejer, ejendomsadministration, boligselskab" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Fraflytningsrapport-app — ind- og fraflytningssyn på telefonen" />
@@ -1291,6 +1291,433 @@ button {
 .info-source a {
   color: var(--link);
 }
+/* ---------- Skabelon (printable template sheet) ---------- */
+.tpl-answer {
+  max-width: 68ch;
+  margin: 0 auto;
+
+}
+.tpl-sheet {
+  max-width: 880px;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+
+}
+.tpl-sheet-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--hair-strong);
+
+}
+.tpl-sheet-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+
+}
+.tpl-sheet-meta {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+
+}
+.tpl-group {
+  padding-block: 24px;
+  border-bottom: 1px solid var(--border);
+
+}
+.tpl-group:last-of-type {
+  border-bottom: 0;
+
+}
+.tpl-group h3 {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+
+}
+.tpl-num {
+  color: var(--link);
+  font-variant-numeric: tabular-nums;
+
+}
+.tpl-intro {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  max-width: 68ch;
+
+}
+.tpl-fields {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px 24px;
+
+}
+.tpl-fields li {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 56px;
+  padding-top: 4px;
+  border-bottom: 1px dashed color-mix(in srgb, var(--text) 30%, transparent);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+
+}
+.tpl-list {
+  margin-top: 8px;
+
+}
+.tpl-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 16px;
+  align-items: start;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--border);
+
+}
+.tpl-item:last-child {
+  border-bottom: 0;
+
+}
+.tpl-point {
+  color: var(--text);
+
+}
+.tpl-hint {
+  grid-column: 1;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  max-width: 64ch;
+
+}
+.tpl-status {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: flex;
+  gap: 12px;
+  padding-top: 2px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+  padding-right: 4px;
+
+}
+.tpl-status span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+}
+.tpl-status span::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid color-mix(in srgb, var(--text) 45%, transparent);
+  border-radius: var(--radius-sm);
+
+}
+.tpl-table-wrap {
+  margin-top: 16px;
+  overflow-x: auto;
+
+}
+.tpl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.925rem;
+
+}
+.tpl-table th, .tpl-table td {
+  text-align: left;
+  padding: 8px 12px 8px 0;
+  border-bottom: 1px solid var(--border);
+  vertical-align: bottom;
+
+}
+.tpl-table th {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+
+}
+.tpl-table td {
+  height: 40px;
+  color: var(--text);
+
+}
+.tpl-trades {
+  margin-top: 16px;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+
+}
+.tpl-trade {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--well);
+
+}
+.tpl-trade h4 {
+  font-size: 1.0625rem;
+
+}
+.tpl-trade-src {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+
+}
+.tpl-trade h5 {
+  margin: 16px 0 4px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+
+}
+.tpl-trade ul {
+  display: grid;
+  gap: 4px;
+  font-size: 0.925rem;
+  line-height: 1.5;
+
+}
+.tpl-trade li {
+  position: relative;
+  padding-left: 24px;
+
+}
+.tpl-trade li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.2em;
+  width: 14px;
+  height: 14px;
+  border: 1.5px solid color-mix(in srgb, var(--text) 45%, transparent);
+  border-radius: var(--radius-sm);
+
+}
+.tpl-sheet-foot {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+
+}
+.tpl-print-hint {
+  max-width: 880px;
+  margin: 16px auto 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-align: center;
+
+}
+.tpl-notes {
+  max-width: 720px;
+  margin: 40px auto 0;
+
+}
+.tpl-notes .why-list {
+  max-width: none;
+
+}
+.tpl-notes h3 {
+  margin-bottom: 8px;
+
+}
+.tpl-notes .why-list {
+  margin-top: 8px;
+
+}
+.tpl-download {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto 24px;
+  text-align: center;
+
+}
+.tpl-download-note {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+
+}
+.tpl-answer a, .tpl-notes a, .tpl-print-hint a {
+  color: var(--link);
+  text-decoration: none;
+
+}
+.tpl-answer a:hover, .tpl-notes a:hover {
+  text-decoration: underline;
+
+}
+.tpl-answer a:focus-visible, .tpl-notes a:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: var(--radius);
+
+}
+@media (max-width: 560px) {
+  .tpl-table th, .tpl-table td {
+  padding-right: 8px;
+
+} .tpl-table {
+  font-size: 0.85rem;
+
+} .tpl-table th {
+  font-size: 0.75rem;
+
+} .tpl-item {
+  grid-template-columns: 1fr;
+
+} .tpl-status {
+  grid-column: 1;
+  grid-row: auto;
+  margin-top: 4px;
+
+}
+}
+@page {
+  margin: 16mm 14mm;
+
+}
+@media print {
+  :root {
+  --bg: #fff;
+  --surface: #fff;
+  --surface-2: #fff;
+  --text: var(--ink);
+  --text-muted: var(--ink-700);
+  --border: rgba(14, 26, 43, 0.3);
+  --link: var(--ink);
+
+} body {
+  background: #fff;
+  font-size: 11pt;
+
+} .skip-link, .site-header, .site-footer, .crumbs, main > section:not(#skabelon), #skabelon .section-head, .tpl-noprint {
+  display: none !important;
+
+} #skabelon {
+  padding: 0;
+
+} .tpl-sheet {
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+
+} .tpl-trade {
+  background: #fff;
+
+} .tpl-fields {
+  grid-template-columns: 1fr 1fr;
+
+} .tpl-group h3, .tpl-trade h5 {
+  break-after: avoid;
+
+} .tpl-item, .tpl-fields li, .tpl-table tr, .tpl-trade {
+  break-inside: avoid;
+
+}
+}
+.tpl-checks {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  color: var(--text);
+  font-size: 0.95rem;
+
+}
+.tpl-checks li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+}
+.tpl-checks li::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid color-mix(in srgb, var(--text) 45%, transparent);
+  border-radius: var(--radius-sm);
+  flex: 0 0 auto;
+
+}
+.tpl-table tr.tpl-ex td {
+  color: var(--text-muted);
+  font-style: italic;
+  height: auto;
+  vertical-align: top;
+
+}
+.tpl-table tr.tpl-ex td:first-child::before {
+  content: 'Eks. ';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 0.75rem;
+  color: var(--link);
+
+}
+.tpl-table td.tpl-nowrap {
+  white-space: nowrap;
+
+}
+.tpl-example {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  font-style: italic;
+  max-width: 64ch;
+
+}
+.tpl-example strong {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--link);
+  font-size: 0.75rem;
+
+}
+.tpl-table-wide {
+  min-width: 560px;
+
+}
+@media print {
+  .tpl-table tr.tpl-ex td:first-child::before, .tpl-example strong {
+  color: var(--ink);
+
+} .tpl-table-wide {
+  min-width: 0;
+
+}
+}
+.tpl-num {
+  color: var(--text-muted);
+}
+.tpl-table th {
+  font-size: 13px;
+}
+.tpl-example strong,
+.tpl-table tr.tpl-ex td:first-child::before {
+  color: var(--text);
+}
+
     </style>
 
     <script type="application/ld+json">
@@ -1373,10 +1800,10 @@ button {
           "@id": "https://billederapport.dk/fraflytningsrapport-app/#webpage",
           "url": "https://billederapport.dk/fraflytningsrapport-app/",
           "name": "Fraflytningsrapport og indflytningsrapport på telefonen",
-          "description": "Fraflytningsrapport- og indflytningsrapport-app til private udlejere, ejendomsadministratorer og boligselskaber. Gå boligen igennem rum for rum, tag billeder med tidsstempel og send rapporten som PDF til lejeren ved synet.",
+          "description": "Gratis fraflytningsrapport skabelon til print og Word, og en fraflytningsrapport- og indflytningsrapport-app til private udlejere, ejendomsadministratorer og boligselskaber. Gå boligen igennem rum for rum, tag billeder med tidsstempel og send rapporten som PDF til lejeren ved synet.",
           "inLanguage": "da-DK",
           "datePublished": "2026-11-28",
-          "dateModified": "2026-12-06",
+          "dateModified": "2026-12-11",
           "isPartOf": {
             "@id": "https://billederapport.dk/#website"
           },
@@ -1416,6 +1843,14 @@ button {
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "En fraflytningsrapport skal beskrive lejemålets stand ved fraflytningssynet og liste de mangler, udlejeren vil kræve istandsat. Skriv lejemålets adresse, dato for synet og hvem der deltog, og gå boligen igennem rum for rum med billeder af hver mangel. Efter lejelovens § 187, stk. 2, er udgifter til istandsættelse, der ikke står i fraflytningsrapporten, som udgangspunkt lejeren uvedkommende."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Findes der en gratis skabelon til fraflytningsrapport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Længere oppe på siden ligger en gratis fraflytningsrapport skabelon, som du kan printe eller hente som Word-fil. Den har felter til lejemål og deltagere, nøgler og målere, en gennemgang af boligen, de mangler, der kræves istandsat, og udlevering til lejeren. Den kan også bruges som indflytningsrapport."
               }
             },
             {
@@ -1536,6 +1971,7 @@ button {
             </h1>
             <p class="lede">
               Gå lejligheden igennem rum for rum, tag billeder med tidsstempel, og send ind- eller fraflytningsrapporten som PDF til lejeren, mens I står i boligen. Virker også uden dækning.
+              Skal du bare bruge en blanket, så hent vores <a href="#skabelon">gratis fraflytningsrapport skabelon</a>.
             </p>
 
             <div class="cta-row">
@@ -1739,6 +2175,162 @@ button {
         </div>
       </section>
 
+      <!-- SKABELON -->
+      <section id="skabelon" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Gratis fraflytningsrapport skabelon til print og Word.</h2>
+            <p class="section-lede">
+              Holder du kun et enkelt flyttesyn, kan du bruge skabelonen her.
+              Den følger rækkefølgen i et fraflytningssyn: lejemål og deltagere,
+              nøgler og målere, gennemgang af boligen, de mangler, der kræves
+              istandsat, og udlevering til lejeren. Print den, eller hent den
+              som Word-fil og tilpas den. Den kan også bruges som
+              indflytningsrapport.
+            </p>
+          </div>
+
+          <div class="tpl-download tpl-noprint">
+            <a
+              class="btn btn-primary"
+              href="/assets/skabeloner/fraflytningsrapport-app.docx"
+              download="fraflytningsrapport-skabelon.docx"
+              data-umami-event="template-download"
+              data-umami-event-template="fraflytningsrapport-skabelon"
+            >
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+              Download som Word
+            </a>
+            <p class="tpl-download-note">Gratis. Kan redigeres i Word, Google Docs og Pages.</p>
+          </div>
+
+          <article class="tpl-sheet" aria-labelledby="tpl-title">
+            <header class="tpl-sheet-head">
+              <p class="tpl-sheet-title" id="tpl-title">Fraflytningsrapport</p>
+              <span class="tpl-sheet-meta">Skabelon · billederapport.dk</span>
+            </header>
+            <div class="tpl-group">
+              <h3><span class="tpl-num">1</span> Lejemål og syn</h3>
+              <ul class="tpl-fields">
+                <li>Lejemålets adresse (vej, nr., etage, dør):</li>
+                <li>Lejer(e):</li>
+                <li>Udlejer eller administrator:</li>
+                <li>Synet holdt af (navn):</li>
+                <li>Dato og klokkeslæt for synet:</li>
+                <li>Lejer indkaldt skriftligt den:</li>
+                <li>Indflytningsrapport dateret:</li>
+                <li>Lejerens nye adresse eller e-mail:</li>
+              </ul>
+              <p class="tpl-intro">Til stede ved synet:</p>
+              <ul class="tpl-checks" aria-label="Til stede ved synet">
+                <li>Lejer</li>
+                <li>Lejers repræsentant</li>
+                <li>Udlejer eller administrator</li>
+              </ul>
+            </div>
+            <div class="tpl-group">
+              <h3><span class="tpl-num">2</span> Nøgler og målere</h3>
+              <p class="tpl-intro">Tæl nøglerne, og aflæs målerne. Tag et foto af hver måler, så tallet kan ses.</p>
+              <div class="tpl-table-wrap">
+                <table class="tpl-table">
+                  <thead><tr><th scope="col">Type</th><th scope="col">Målernr.</th><th scope="col">Antal / aflæsning</th><th scope="col">Foto</th></tr></thead>
+                  <tbody>
+                    <tr><td>Nøgler (hoveddør, postkasse, kælder)</td><td></td><td></td><td></td></tr>
+                    <tr><td>El</td><td></td><td></td><td></td></tr>
+                    <tr><td>Vand, koldt</td><td></td><td></td><td></td></tr>
+                    <tr><td>Vand, varmt</td><td></td><td></td><td></td></tr>
+                    <tr><td>Varme</td><td></td><td></td><td></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="tpl-group">
+              <h3><span class="tpl-num">3</span> Gennemgang af boligen</h3>
+              <p class="tpl-intro">Gå boligen igennem rum for rum sammen med lejeren. Er der en mangel, så skriv den i afsnit 4 med rum og foto.</p>
+              <ul class="tpl-list">
+                <li class="tpl-item"><span class="tpl-point">Vægge og lofter</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Huller, skjolder, misfarvning og maling eller tapet ud over almindeligt slid.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Gulve og fodlister</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Ridser, mærker, slidt lak og løse fodlister.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Døre, karme og greb</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Skader, låse og at dørene lukker.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Vinduer, ruder og altandør</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Revner i ruder, hængsler, lukning og huller efter gardinbeslag.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Køkken</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Skabe og låger, bordplade, vask og armatur, emhætte og filter.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Hvidevarer</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Komfur og ovn, køleskab og fryser, opvaskemaskine og vaskemaskine. Rengjort og virker.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Badeværelse og toilet</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Fliser og fuger, toilet, håndvask, bruser, afløb, spejl og skab.</span></li>
+                <li class="tpl-item"><span class="tpl-point">El og belysning</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Stikkontakter, afbrydere, lampeudtag og røgalarm.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Radiatorer og ventilation</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Termostater, udsugning og ventiler.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Kælderrum, loftsrum, altan og have</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Tømt og ryddet.</span></li>
+                <li class="tpl-item"><span class="tpl-point">Rengøring</span><span class="tpl-status" aria-hidden="true"><span>OK</span><span>Mangel</span><span>Ikke rel.</span></span><span class="tpl-hint">Hele boligen rengjort ved aflevering.</span></li>
+              </ul>
+            </div>
+            <div class="tpl-group">
+              <h3><span class="tpl-num">4</span> Mangler, der kræves istandsat</h3>
+              <p class="tpl-intro">Én mangel pr. linje med rum, beskrivelse og foto. Udgifter, der ikke står i fraflytningsrapporten, er som udgangspunkt lejeren uvedkommende (lejelovens § 187, stk. 2).</p>
+              <div class="tpl-table-wrap">
+                <table class="tpl-table tpl-table-wide">
+                  <thead><tr><th scope="col">Nr.</th><th scope="col">Rum</th><th scope="col">Mangel</th><th scope="col">Istandsættelse</th><th scope="col">Foto</th></tr></thead>
+                  <tbody>
+                    <tr class="tpl-ex"><td>1</td><td>Stue</td><td>Seks huller i væg efter reol</td><td>Spartling og maling af væggen</td><td class="tpl-nowrap">F04–F05</td></tr>
+                    <tr class="tpl-ex"><td>2</td><td>Køkken</td><td>Brændemærke i bordplade, ca. 5 × 5 cm</td><td>Reparation af bordplade</td><td class="tpl-nowrap">F07</td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="tpl-group">
+              <h3><span class="tpl-num">5</span> Udlevering og underskrift</h3>
+              <p class="tpl-intro">Rapporten udleveres ved synet. Er lejeren ikke til stede, eller vil lejeren ikke kvittere, sendes den senest 2 uger efter synet (§ 187, stk. 4).</p>
+              <ul class="tpl-checks" aria-label="Udlevering">
+                <li>Udleveret til lejer ved synet</li>
+                <li>Sendt digitalt til lejer</li>
+                <li>Sendt efter synet</li>
+              </ul>
+              <ul class="tpl-fields">
+                <li>Sendt den (dato og til hvilken adresse):</li>
+                <li>Bemærkninger fra lejer:</li>
+                <li>Lejer har modtaget rapporten (underskrift og dato):</li>
+                <li>For udlejer (navn, underskrift og dato):</li>
+              </ul>
+            </div>
+            <p class="tpl-sheet-foot">Gratis skabelon fra billederapport.dk/fraflytningsrapport-app. Må frit printes, kopieres og tilpasses.</p>
+          </article>
+
+          <p class="tpl-print-hint tpl-noprint">
+            Udskriv med Ctrl+P (Cmd+P på Mac), så kommer kun fraflytningsrapporten med på papiret. Vil du tilpasse den, så hent Word-filen øverst.
+          </p>
+
+          <div class="tpl-notes tpl-noprint">
+            <h3>Godt at vide om skabelonen</h3>
+            <ul class="why-list">
+              <li>
+                <strong>Brug den også ved indflytning.</strong> Skriv
+                “Indflytningsrapport” øverst, og gå de samme punkter igennem.
+                Så kan standen ved ind- og udflytning sammenlignes punkt for punkt.
+              </li>
+              <li>
+                <strong>Billeder hører med.</strong> Giv hvert billede et
+                nummer (F01, F02 …), og skriv nummeret ved manglen. Så kan
+                lejeren se, præcis hvad der menes.
+              </li>
+              <li>
+                <strong>Fristerne står i lejeloven.</strong> Se
+                <a href="#regler">reglerne for ind- og fraflytningssyn</a>
+                ovenfor. Siden er en orientering, ikke juridisk rådgivning.
+              </li>
+              <li>
+                <strong>Mange flyttesyn om året?</strong> Læg punkterne ind som
+                fast skabelon i Billederapport. Så tager du billederne i appen,
+                og lejeren får PDF'en på mail, mens I står i boligen.
+                <a href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="template">Prøv gratis i 14 dage</a>.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <!-- WHY -->
       <section class="section">
         <div class="container">
@@ -1837,6 +2429,17 @@ button {
               </summary>
               <p>
                 En fraflytningsrapport skal beskrive lejemålets stand ved fraflytningssynet og liste de mangler, udlejeren vil kræve istandsat. Skriv lejemålets adresse, dato for synet og hvem der deltog, og gå boligen igennem rum for rum med billeder af hver mangel. Efter lejelovens § 187, stk. 2, er udgifter til istandsættelse, der ikke står i fraflytningsrapporten, som udgangspunkt lejeren uvedkommende.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Findes der en gratis skabelon til fraflytningsrapport?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja. Længere oppe på siden ligger en <a href="#skabelon">gratis fraflytningsrapport skabelon</a>, som du kan printe eller hente som Word-fil. Den har felter til lejemål og deltagere, nøgler og målere, en gennemgang af boligen, de mangler, der kræves istandsat, og udlevering til lejeren. Den kan også bruges som indflytningsrapport.
               </p>
             </details>
             <details class="faq-item">
