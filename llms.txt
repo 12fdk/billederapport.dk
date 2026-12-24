@@ -41,6 +41,7 @@
 - [Legepladsinspektion-skema (Danish)](https://billederapport.dk/legepladsinspektion-skema/): Free, printable playground inspection form following DS/EN 1176-7's three inspection types (routine visual, operational, annual main inspection) — per-equipment checkpoints, status, faults and actions, sign-off; cites BR18 § 367 and its guidance.
 - [Skadesrapport-skabelon (Danish)](https://billederapport.dk/skadesrapport-skabelon/): Free, printable damage report template for professionals documenting water, fire, storm and burglary damage for insurance — case info, damage type, cause, extent per room, moisture readings with reference points, emergency measures, recommended repair, photo list, drying log and sign-off.
 - [Alle løsninger (Danish)](https://billederapport.dk/loesninger/): Hub page listing every use-case page, grouped into construction, service & maintenance, and property/inspection/damage.
+- [Om os / About (Danish)](https://billederapport.dk/om-os/): Who runs Billederapport — 12F ApS (CVR 45362957), a small, independent Danish software firm in Farum, not owned by a trade, inspection, insurance or property administration company; what the app does and costs, EU hosting, and contact details.
 - [Web app](https://app.billederapport.dk): The Billederapport application — sign in or start the 14-day trial.
 - [Sign up](https://app.billederapport.dk/signup): Start a 14-day free trial without a credit card.
 - [Sign in](https://app.billederapport.dk/login): Sign in to an existing account.

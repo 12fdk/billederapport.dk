@@ -302,3 +302,12 @@ Gratis skadesrapport skabelon til skadeservice, VVS, tømrere og taksatorer, der
 ### Alle løsninger — <https://billederapport.dk/loesninger/>
 
 Oversigt over alle use-case sider, grupperet i byggeri og håndværk, service og vedligehold, samt ejendom, inspektion og skader.
+
+## Om os — <https://billederapport.dk/om-os/>
+
+Billederapport drives af 12F ApS, et lille, uafhængigt dansk softwarefirma i Farum. 12F ApS er ikke ejet af, eller en del af, en håndværker-, inspektions-, forsikrings- eller administrationsvirksomhed. Vi tjener vores penge på abonnementet og sælger ikke dine data. 12F laver også andre apps og webløsninger (<https://www.12f.dk/>).
+
+- Pris: 199 kr pr. måned ekskl. moms for hele firmaet, med ubegrænset antal brugere og rapporter. 14 dages gratis prøve uden kort, ingen binding.
+- Data: hostet hos EU-baserede leverandører. Databehandleraftale indgås ved oprettelse af en firmakonto. Vi læser ikke dine rapporter, sælger dem ikke og bruger dem ikke til at træne AI-modeller.
+- Firma: 12F ApS, CVR 45362957, Adjudantvænget 12, 3520 Farum.
+- Kontakt: support@billederapport.dk (dansk support).
