@@ -34,7 +34,7 @@ Dansk firma · Data i EU · Ikke ejet af nogen i din branche. Bruges af håndvæ
 
 Alt du skal bruge — intet du ikke skal bruge. Lavet sammen med håndværkere og inspektører, der laver rapporter til daglig. Intet unødigt fedt. En simpel løsning, der gør én ting — men gør det godt: laver pæne rapporter til dine kunder med dine oplysninger, sparer dig tid, og giver kunderne et mere professionelt indtryk af dig.
 
-- **Foto med annotering** — tag billeder direkte fra telefonen. Tegn cirkler, pile og tekst oven på, så kunden kan se præcis, hvad du mener.
+- **Foto med annotering** — tag billeder direkte fra telefonen. Sæt cirkler og pile på, så kunden kan se præcis, hvad du mener.
 - **Status på hvert punkt** — sæt Kritisk, Alvorlig, Mindre eller Undersøg med ét tryk, så kunden kan se, hvad der haster, og hvad der kan vente.
 - **Egne skabeloner med tjeklister** — lav skabeloner med dine egne spørgsmål og tjeklister, så hver rapport følger samme faste struktur, og intet bliver glemt.
 - **Før og efter-billeder** — dokumentér arbejdet fra start til slut. Tag før-billeder ved ankomst og efter-billeder når opgaven er løst, så kunden kan se forskellen sort på hvidt.
@@ -50,7 +50,7 @@ Alt du skal bruge — intet du ikke skal bruge. Lavet sammen med håndværkere o
 - [Rapport til brandeftersyn](https://billederapport.dk/brandeftersyn-rapport/): Slukkere, flugtveje og nødbelysning punkt for punkt, med billeder af fejl til ejeren.
 - [Servicerapport til varmepumper](https://billederapport.dk/varmepumpe-servicerapport/): Målinger, kølemiddeldata og billeder af anlægget i én PDF til kunden.
 - [Rapport til ejendomsservice](https://billederapport.dk/ejendomsservice-rapport/): Runderinger i opgange, kældre og udearealer, med fejl og billeder til administrator.
-- [Servicerapport til rottespærrer](https://billederapport.dk/rottespaerre-servicerapport/): Rensning, funktionstest og tilstand dokumenteret ved brønden.
+- [Servicerapport til rottespærrer](https://billederapport.dk/rottespaerre-servicerapport/): Rensning, funktionstest og tilstand dokumenteret ved brønden, og hvad en serviceaftale bør indeholde.
 
 ## Sådan virker det
 
@@ -78,7 +78,7 @@ Otte skærmbilleder fra den rigtige app, taget på iPhone — fra start til afse
 Fordi du skal videre til næste opgave — ikke bruge aftenen på rapporter. Rapporten bliver sjældent lavet på stedet. Den bliver lavet klokken 21, når billederne skal findes frem i telefonen, og du ikke længere kan huske hvilken revne der sad hvor. Sådan har det været, fordi værktøjet var lavet til et skrivebord — ikke til en tagfod. Vi har bygget Billederapport sammen med folk der faktisk laver rapporterne, så det først og fremmest er en mobil-app.
 
 - **Mobil-først.** Designet til store handsker, kolde fingre og skarpt sollys.
-- **Ingen app-store.** Kør den i browseren eller installer den som app med ét tryk.
+- **Ingen app-store.** Kør den i browseren eller læg den på hjemmeskærmen.
 - **Din branding.** Logo og kontaktoplysninger gennem hele rapporten.
 - **Anmeldelser indbygget.** Opret dit link til anmeldelser, og få det tilføjet til alle rapporter, så kunderne nemt kan give dig gode anmeldelser.
 - **Dansk sprog og dansk support.** Vi svarer på dansk, og prisen er i DKK.
@@ -145,19 +145,19 @@ Billederapport drives af 12F ApS (CVR 45362957) — et lille, uafhængigt dansk 
 
 ### Kan I se mine kundedata eller bruge dem til noget?
 
-Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar i appen, og hver rapport kan hentes som PDF. Vil du have billederne samlet eller have alt slettet, så skriv til support@billederapport.dk, så gør vi det.
+Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. Du kan slette rapporter og kunder i appen, og en administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar.
 
 ### Er Billederapport GDPR-venlig?
 
-Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. Der indgås databehandleraftale ved oprettelse af firma-konto. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar i appen, og vil du have alt slettet, gør vi det, når du skriver til support@billederapport.dk.
+Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar under Indstillinger; billeder og PDF’er er ikke med i filen, men PDF’erne kan hentes pr. rapport. Skal hele kontoen slettes, så skriv til support@billederapport.dk. Der indgås databehandleraftale ved oprettelse af firma-konto.
 
 ### Hvad sker der med mine data, hvis jeg stopper abonnementet?
 
-Vi gemmer dine data i 365 dage efter abonnementet er udløbet, så du har god tid til at hente det, du skal bruge. Hent dine PDF-rapporter, og bestil en eksport i appen, inden abonnementet udløber. Nåede du det ikke, eller vil du have billederne med, så skriv til support@billederapport.dk, så sender vi dine data.
+Vi gemmer dine data i 365 dage efter abonnementet er udløbet. Hent de PDF’er, du skal bruge, og bestil en dataeksport, før det udløber. Nåede du det ikke, så skriv til support@billederapport.dk inden for de 365 dage.
 
 ### Skal jeg installere en app fra App Store eller Google Play?
 
-Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan tilføje den til hjemmeskærmen med ét tryk, så den fungerer præcis som en almindelig app — uden app-store, uden opdateringer at huske.
+Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan lægge den på hjemmeskærmen, så den åbner som en almindelig app — uden app-store, uden opdateringer at huske.
 
 ### Virker det på iPhone, Android og tablet?
 
@@ -169,11 +169,11 @@ Nej. Appen virker fra alt, der kan køre en browser — så du kan lave rapporte
 
 ### Kan jeg lave mine egne rapporter?
 
-Ja. Du kan lave dine helt egne rapporter, som kan bruges af alle medlemmer af dit firma. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner.
+Ja. En administrator kan lave jeres egne skabeloner med egne spørgsmål, og alle i firmaet kan bruge dem. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner.
 
 ### Kan jeg sende rapporten med mit eget logo og firmanavn?
 
-Ja. PDF-rapporten får automatisk dit logo, firmanavn og dine kontaktoplysninger, så kunden kan se, at den kommer fra dit firma.
+Ja. PDF-rapporten får automatisk dit logo, firmanavn og dine kontaktoplysninger. Farverne i rapporten er faste, og nederst på siderne står der med småt “Lavet af Billederapport.dk”.
 
 ### Kan jeg få mine kunder til at anmelde mig på Trustpilot eller en anden side?
 
@@ -185,7 +185,7 @@ Rapporten bliver sendt til kunden som PDF, som de selv kan udskrive og underskri
 
 ### Kan jeg sende rapporten til flere på én gang?
 
-Ja. Er kunden oprettet som firma, kan du lægge ekstra modtagere ind på kunden. De får den samme PDF, hver gang du sender en rapport til den kunde. Du kan også hente PDF'en og sende den videre selv.
+Ja, når kunden er oprettet som firma. Så kan du skrive ekstra modtagere på kunden, og de får alle de rapporter, du sender til den kunde. Er kunden privat, går rapporten til kundens egen mail, og du kan selv hente PDF’en og sende den videre.
 
 ### Kan man se, hvem der har lavet en rapport?
 
@@ -193,7 +193,7 @@ Ja. Hver rapport bliver mærket med den medarbejder, der har lavet den — både
 
 ### Kan jeg redigere en rapport efter den er sendt?
 
-Ja. Rapporten ligger i din konto, så du kan genåbne den, rette eller tilføje noget, afslutte den igen og sende en opdateret PDF. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version.
+Ja. En afsluttet rapport er låst for redigering, men du kan trykke “Genåbn”, rette eller tilføje noget, og afslutte og sende den igen. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version.
 
 ### Hvad hvis jeg mangler funktionalitet i appen?
 
