@@ -1423,7 +1423,7 @@ button {
               "name": "Kan jeg sende fejlmeldinger med billeder til administrator?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Når runderingen er færdig, sender du rapporten som branded PDF på mail til en eller flere modtagere, fx administrator og bestyrelse — som vedhæftet fil eller som link. Hver fejl står med billede, beskrivelse, placering og prioritet."
+                "text": "Ja. Når runderingen er færdig, sender du rapporten som PDF med jeres logo til administrator, som vedhæftet fil eller som link. Er kunden oprettet som firma, kan bestyrelsen stå som ekstra modtager. Hver fejl står med billede, beskrivelse og status."
               }
             },
             {
@@ -1439,7 +1439,7 @@ button {
               "name": "Kan jeg følge op på fejl fra sidste rundering?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Hver fejl har en status — ny, i gang eller løst — og kan få en frist og en ansvarlig. Alle rapporter ligger samlet på ejendommen, så du kan se, hvad der blev fundet sidst, inden du går næste runde."
+                "text": "Du kan se dem. Alle rapporter ligger samlet på ejendommen, så du kan åbne den sidste og se fejl, billeder og bemærkninger, inden du går næste runde. Appen holder ikke selv styr på, om en fejl er udbedret, så skriv det i den nye rapport."
               }
             },
             {
@@ -1471,7 +1471,7 @@ button {
               "name": "Er det GDPR-venligt?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Alle billeder og data hostes i EU, og du indgår en databehandleraftale ved oprettelse af firma-konto. Du kan til enhver tid eksportere dine data."
+                "text": "Ja. Alle billeder og data hostes i EU, og du indgår en databehandleraftale ved oprettelse af firma-konto. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar i appen, og hver rapport kan hentes som PDF."
               }
             }
           ]
@@ -1535,7 +1535,7 @@ button {
               med billede af hver fejl.
             </h1>
             <p class="lede">
-              Gå trappeopgange, kældre, tekniske rum og udearealer efter samme tjekliste hver gang. Fotografér fejl, giv dem prioritet, og send rapporten som PDF til administrator eller bestyrelse.
+              Gå trappeopgange, kældre, tekniske rum og udearealer efter samme tjekliste hver gang. Fotografér fejl, sæt status på dem, og send rapporten som PDF til administrator eller bestyrelse.
             </p>
 
             <div class="cta-row">
@@ -1559,7 +1559,7 @@ button {
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Fejl med billede, prioritet og frist
+                Fejl med billede, beskrivelse og status
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
@@ -1621,8 +1621,7 @@ button {
               <h2>Ejendomsservice-rapporten laves på runden, ikke bagefter.</h2>
               <p class="section-lede">
                 Tjekliste, billeder og fejlmeldinger samles i én rapport, mens du
-                går. Når du er færdig, er rapporten sendt — og fejlene står klar
-                til opfølgning.
+                går. Når runden er gået, kan du sende rapporten med det samme.
               </p>
             </div>
 
@@ -1636,16 +1635,16 @@ button {
                 <dd>Markér fejlen med pil eller cirkel. Rapporten viser dato, og hvem der gik runden, så administrator ved, hvem der kan spørges.</dd>
               </div>
               <div class="feature">
-                <dt>Prioritet, status og frist</dt>
-                <dd>Hver fejl får prioritet, status (ny, i gang, løst), placering, frist og en ansvarlig — fx elektrikeren, VVS'eren eller jer selv.</dd>
+                <dt>Status på hver fejl</dt>
+                <dd>Vælg Kritisk, Alvorlig, Mindre eller Undersøg. Skriv i bemærkningen, hvor fejlen sidder, og om det er elektrikeren, VVS'eren eller jer selv, der skal kigge på den.</dd>
               </div>
               <div class="feature">
                 <dt>PDF til administrator og bestyrelse</dt>
-                <dd>Send rapporten med jeres logo til flere modtagere på én gang, som vedhæftet fil eller link. Den færdige rapport låses, så den kan findes frem uændret.</dd>
+                <dd>Send rapporten med jeres logo, som vedhæftet fil eller link. Læg bestyrelsen ind som ekstra modtager på en firmakunde, så får begge den samme PDF.</dd>
               </div>
               <div class="feature">
                 <dt>Historik pr. ejendom</dt>
-                <dd>Opret hver ejendom med egne felter, fx afdeling og antal opgange. Se tidligere runderinger, og hvad der blev fundet sidst.</dd>
+                <dd>Opret hver ejendom som kunde med adresse og kontaktperson. Tidligere runderinger ligger på ejendommen, så du kan se, hvad der blev fundet sidst.</dd>
               </div>
               <div class="feature">
                 <dt>Skriv færdig på kontoret</dt>
@@ -1678,13 +1677,13 @@ button {
                 <tr>
                   <td class="step-n">2</td>
                   <th scope="row">Gå runden</th>
-                  <td>Sæt status på hvert punkt. Står noget til fejl, tager du et billede, skriver hvad og hvor, og giver det prioritet og en ansvarlig.</td>
+                  <td>Udfyld punkterne, mens du går. Er noget galt, tager du et billede, skriver hvad og hvor, og sætter en status.</td>
                   <td class="step-where">På ejendommen</td>
                 </tr>
                 <tr>
                   <td class="step-n">3</td>
-                  <th scope="row">Send og følg op</th>
-                  <td>Tryk “Afslut”. Administrator og bestyrelse får PDF'en på mail, og fejlene ligger på ejendommen til næste runde.</td>
+                  <th scope="row">Afslut og send</th>
+                  <td>Tryk “Afslut rapport” og derefter “Send til kunde”. Administrator får PDF'en på mail, og rapporten ligger på ejendommen til næste runde.</td>
                   <td class="step-where">Fra stedet</td>
                 </tr>
               </tbody>
@@ -1744,9 +1743,7 @@ button {
           <div class="why-copy" style="max-width: 760px;">
             <h2>En fejl, der står i rapporten, bliver ikke glemt.</h2>
             <p class="section-lede">
-              Fejl, der kun bliver nævnt i forbifarten, bliver nemt glemt. Med
-              billede, placering og en ansvarlig ved administrator præcis, hvad
-              der skal laves — og du kan vise, hvornår du meldte det.
+              Fejl, der kun bliver nævnt i forbifarten, bliver nemt glemt. Med billede, placering og status ved administrator præcis, hvad der skal laves, og du kan vise, hvornår du meldte det.
             </p>
 
             <ul class="why-list">
@@ -1756,8 +1753,7 @@ button {
                 som den faste vicevært.
               </li>
               <li>
-                <strong>Færre opkald frem og tilbage.</strong> Administrator får
-                billedet, placeringen og prioriteten med det samme — ingen
+                <strong>Færre opkald frem og tilbage.</strong> Administrator får billedet, beskrivelsen og status med det samme, så I slipper for
                 “hvor var det nu, den utæthed sad?”.
               </li>
               <li>
@@ -1801,14 +1797,14 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og en administrator kan bestille en eksport af kunder, rapporter og svar i appen.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Runderinger og rapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Egne tjeklister pr. ejendom</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Jeres logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF på mail til administrator og bestyrelse</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -1844,7 +1840,7 @@ button {
                 </svg>
               </summary>
               <p>
-                Ja. Når runderingen er færdig, sender du rapporten som branded PDF på mail til en eller flere modtagere, fx administrator og bestyrelse — som vedhæftet fil eller som link. Hver fejl står med billede, beskrivelse, placering og prioritet.
+                Ja. Når runderingen er færdig, sender du rapporten som PDF med jeres logo til administrator, som vedhæftet fil eller som link. Er kunden oprettet som firma, kan bestyrelsen stå som ekstra modtager. Hver fejl står med billede, beskrivelse og status.
               </p>
             </details>
             <details class="faq-item">
@@ -1866,7 +1862,7 @@ button {
                 </svg>
               </summary>
               <p>
-                Hver fejl har en status — ny, i gang eller løst — og kan få en frist og en ansvarlig. Alle rapporter ligger samlet på ejendommen, så du kan se, hvad der blev fundet sidst, inden du går næste runde.
+                Du kan se dem. Alle rapporter ligger samlet på ejendommen, så du kan åbne den sidste og se fejl, billeder og bemærkninger, inden du går næste runde. Appen holder ikke selv styr på, om en fejl er udbedret, så skriv det i den nye rapport.
               </p>
             </details>
             <details class="faq-item">
@@ -1910,7 +1906,7 @@ button {
                 </svg>
               </summary>
               <p>
-                Ja. Alle billeder og data hostes i EU, og du indgår en databehandleraftale ved oprettelse af firma-konto. Du kan til enhver tid eksportere dine data.
+                Ja. Alle billeder og data hostes i EU, og du indgår en databehandleraftale ved oprettelse af firma-konto. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar i appen, og hver rapport kan hentes som PDF.
               </p>
             </details>
           </div>

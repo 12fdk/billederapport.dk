@@ -1408,7 +1408,7 @@ button {
               "name": "Hvor længe skal loggen over brandeftersyn gemmes?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "BR18-vejledningen (kapitel 7, afsnit 7.4.3) siger, at loggen skal opbevares og kunne føres mindst 5 år tilbage. Den kan føres som logskemaer, logbøger eller digitalt. Med Billederapport ligger hver rapport låst pr. kunde, så den kan findes frem uændret."
+                "text": "BR18-vejledningen (kapitel 7, afsnit 7.4.3) siger, at loggen skal opbevares og kunne føres mindst 5 år tilbage. Den kan føres som logskemaer, logbøger eller digitalt. I Billederapport ligger de afsluttede rapporter samlet på kunden, så længe I har en konto, og hver rapport kan hentes som PDF til loggen."
               }
             },
             {
@@ -1424,7 +1424,7 @@ button {
               "name": "Kan jeg bygge tjeklisten efter bygningens DKV-plan?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Du laver din egen skabelon med de punkter, der står i bygningens drifts-, kontrol- og vedligeholdelsesplan — fx én for månedligt eftersyn og én for årligt eftersyn. Hvert punkt kan have hjælpetekst og kræve et billede ved fejl. Vi hjælper gerne med at sætte skabelonen op."
+                "text": "Ja. Du laver din egen skabelon med de punkter, der står i bygningens drifts-, kontrol- og vedligeholdelsesplan — fx én for månedligt eftersyn og én for årligt eftersyn. Hvert punkt kan have en hjælpetekst og en markering af, at der skal foto med. Vi hjælper gerne med at sætte skabelonen op."
               }
             },
             {
@@ -1432,7 +1432,7 @@ button {
               "name": "Kan rapporten sendes til både ejer og driftsansvarlig?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Du sender PDF'en med jeres logo til en eller flere modtagere på én gang, som vedhæftet fil eller som link — direkte fra bygningen, når runden er færdig."
+                "text": "Ja. Når ejeren er oprettet som firmakunde, kan I lægge den driftsansvarlige ind som ekstra modtager. Så får begge PDF'en med jeres logo i samme afsendelse, som vedhæftet fil eller som link."
               }
             },
             {
@@ -1536,7 +1536,7 @@ button {
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Billede påkrævet ved fejl
+                Billeder ved de punkter, hvor noget er galt
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
@@ -1616,23 +1616,23 @@ button {
             <dl class="features">
               <div class="feature">
                 <dt>Tjekliste pr. bygning</dt>
-                <dd>Byg skabelonen efter bygningens DKV-plan eller jeres egen rutine. Hvert punkt får status ok, bemærkning eller fejl og kan have en hjælpetekst.</dd>
+                <dd>Byg skabelonen efter bygningens DKV-plan eller jeres egen rutine. Skriv, hvad der er set ved hvert punkt. En hjælpetekst kan minde om, hvad der skal kontrolleres, fx plombe og manometer.</dd>
               </div>
               <div class="feature">
-                <dt>Billede påkrævet ved fejl</dt>
-                <dd>Står et punkt til fejl, kan skabelonen kræve et billede. Marker den blokerede dør eller den brudte plombe med pil eller cirkel, så ejeren kan se, hvad der skal rettes.</dd>
+                <dt>Billeder ved de punkter, hvor noget er galt</dt>
+                <dd>Tag billedet ved det punkt, det hører til. Marker den blokerede dør eller den brudte plombe med pil eller cirkel, så ejeren kan se, hvad der skal rettes.</dd>
               </div>
               <div class="feature">
-                <dt>Fund med frist og ansvarlig</dt>
-                <dd>Hver mangel bliver et fund med prioritet, status, placering, frist og ansvarlig. Så kan den driftsansvarlige følge med i, om fejlen er udbedret.</dd>
+                <dt>Status på det, der haster</dt>
+                <dd>Sæt fejlen til Kritisk, Alvorlig, Mindre eller Undersøg, og skriv i bemærkningen, hvad der skal ske. Så kan den driftsansvarlige se, hvad der skal tages først.</dd>
               </div>
               <div class="feature">
                 <dt>PDF til ejer og driftsansvarlig</dt>
-                <dd>Send en PDF med jeres logo til en eller flere modtagere, direkte fra bygningen. Rapporten låses, så den kan findes frem uændret til loggen.</dd>
+                <dd>Send PDF'en med jeres logo, inden du går fra bygningen. Den driftsansvarlige kan stå som ekstra modtager på en firmakunde, og PDF'en kan gemmes i loggen.</dd>
               </div>
               <div class="feature">
                 <dt>Historik pr. ejendom</dt>
-                <dd>Kunde- og sagsfelter holder styr på ejendom, bygning og installation. Se sidste eftersyn, før du starter runden.</dd>
+                <dd>Opret ejendommen som kunde, og skriv bygning og installation i rapportens titel. Tidligere rapporter ligger på kunden, så du kan se sidste eftersyn, før du starter.</dd>
               </div>
               <div class="feature">
                 <dt>Hele driften på samme konto</dt>
@@ -1659,19 +1659,19 @@ button {
                 <tr>
                   <td class="step-n">1</td>
                   <th scope="row">Vælg ejendom og skabelon</th>
-                  <td>Åbn appen i browseren, vælg kunden og skabelonen til bygningen. Sidste eftersyn ligger ved siden af, så du ser, hvad der var galt sidst.</td>
+                  <td>Åbn appen i browseren, vælg kunden og skabelonen til bygningen. Åbn rapporten fra sidste eftersyn på kunden, hvis du vil se, hvad der var galt sidst.</td>
                   <td class="step-where">I appen</td>
                 </tr>
                 <tr>
                   <td class="step-n">2</td>
                   <th scope="row">Gå runden</th>
-                  <td>Kryds punkterne af, tag billeder af fejl, og opret fund med frist. Svarene gemmes løbende, mens du går.</td>
+                  <td>Udfyld punkterne, tag billeder af fejl, og sæt status på dem. Svarene gemmes løbende, mens du går.</td>
                   <td class="step-where">På ejendommen</td>
                 </tr>
                 <tr>
                   <td class="step-n">3</td>
                   <th scope="row">Send og læg i loggen</th>
-                  <td>Afslut rapporten. Ejer eller driftsansvarlig får en PDF på mail, og rapporten gemmes låst pr. kunde.</td>
+                  <td>Afslut rapporten, og send den. Ejer eller driftsansvarlig får en PDF på mail, som kan lægges i loggen.</td>
                   <td class="step-where">Kunde og log</td>
                 </tr>
               </tbody>
@@ -1726,10 +1726,10 @@ button {
 
             <ul class="why-list">
               <li>
-                <strong>Loggen fylder sig selv.</strong> Hver rapport gemmes låst pr. kunde og ejendom, så den kan findes frem uændret år efter år.
+                <strong>Runderne samlet ét sted.</strong> Rapporterne ligger på ejendommen med dato, og hver af dem kan hentes som PDF. Læg PDF'en i loggen, når runden er gået.
               </li>
               <li>
-                <strong>Fejl med billede og frist.</strong> En blokeret flugtvej eller en brudt plombe bliver et fund med billede, frist og ansvarlig — ikke en note, der forsvinder.
+                <strong>Fejl med billede og status.</strong> En blokeret flugtvej eller en brudt plombe står i rapporten med billede og alvor, ikke som en note på en blok.
               </li>
               <li>
                 <strong>Samme runde, uanset hvem der går den.</strong> Skabelonen deles i hele firmaet, så vikaren tjekker de samme punkter som den faste vicevært.
@@ -1763,14 +1763,14 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og en administrator kan bestille en eksport af kunder, rapporter og svar i appen.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Servicerapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Tjeklister pr. anlægstype</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Jeres logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF direkte på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -1819,7 +1819,7 @@ button {
                 </svg>
               </summary>
               <p>
-                BR18-vejledningen (kapitel 7, afsnit 7.4.3) siger, at loggen skal opbevares og kunne føres mindst 5 år tilbage. Den kan føres som logskemaer, logbøger eller digitalt. Med Billederapport ligger hver rapport låst pr. kunde, så den kan findes frem uændret.
+                BR18-vejledningen (kapitel 7, afsnit 7.4.3) siger, at loggen skal opbevares og kunne føres mindst 5 år tilbage. Den kan føres som logskemaer, logbøger eller digitalt. I Billederapport ligger de afsluttede rapporter samlet på kunden, så længe I har en konto, og hver rapport kan hentes som PDF til loggen.
               </p>
             </details>
 
@@ -1843,7 +1843,7 @@ button {
                 </svg>
               </summary>
               <p>
-                Ja. Du laver din egen skabelon med de punkter, der står i bygningens drifts-, kontrol- og vedligeholdelsesplan — fx én for månedligt eftersyn og én for årligt eftersyn. Hvert punkt kan have hjælpetekst og kræve et billede ved fejl. Vi hjælper gerne med at sætte skabelonen op.
+                Ja. Du laver din egen skabelon med de punkter, der står i bygningens drifts-, kontrol- og vedligeholdelsesplan — fx én for månedligt eftersyn og én for årligt eftersyn. Hvert punkt kan have en hjælpetekst og en markering af, at der skal foto med. Vi hjælper gerne med at sætte skabelonen op.
               </p>
             </details>
 
@@ -1855,7 +1855,7 @@ button {
                 </svg>
               </summary>
               <p>
-                Ja. Du sender PDF&#x27;en med jeres logo til en eller flere modtagere på én gang, som vedhæftet fil eller som link — direkte fra bygningen, når runden er færdig.
+                Ja. Når ejeren er oprettet som firmakunde, kan I lægge den driftsansvarlige ind som ekstra modtager. Så får begge PDF'en med jeres logo i samme afsendelse, som vedhæftet fil eller som link.
               </p>
             </details>
 

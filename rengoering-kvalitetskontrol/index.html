@@ -1361,7 +1361,7 @@ button {
           "@id": "https://billederapport.dk/rengoering-kvalitetskontrol/#webpage",
           "url": "https://billederapport.dk/rengoering-kvalitetskontrol/",
           "name": "Kvalitetskontrol af rengøring — på telefonen",
-          "description": "Kvalitetskontrol af rengøring til rengøringsfirmaer og facility managers. Egen kontrolliste pr. kunde — også bygget efter DS/INSTA 800 — billeder af afvigelser, opfølgning og en branded PDF til kunden.",
+          "description": "Kvalitetskontrol af rengøring til rengøringsfirmaer og facility managers. Egen kontrolliste pr. kunde — også bygget efter DS/INSTA 800 — billeder af afvigelser, status på det, der skal rettes, og en PDF med jeres logo til kunden.",
           "inLanguage": "da-DK",
           "isPartOf": {
             "@id": "https://billederapport.dk/#website"
@@ -1427,7 +1427,7 @@ button {
               "name": "Kan jeg lave min egen kontrolliste?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Du bygger dine egne skabeloner med de punkter, statusser og hjælpetekster, jeres aftaler kræver, og de deles med hele firmaet. Der findes standardskabeloner i biblioteket, og vi hjælper gerne med at sætte skabelonen op."
+                "text": "Ja. Du bygger dine egne skabeloner med de punkter og hjælpetekster, jeres aftaler kræver, og de deles med hele firmaet. Vi hjælper gerne med at sætte skabelonen op."
               }
             },
             {
@@ -1435,7 +1435,7 @@ button {
               "name": "Kan kunden få rapporten med det samme?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Når kontrollen er færdig, sender du PDF'en med jeres logo til en eller flere modtagere — som vedhæftet fil eller som link. Det kan ske, mens du stadig er i bygningen."
+                "text": "Ja. Når kontrollen er færdig, sender du PDF’en med jeres logo til kunden, som vedhæftet fil eller som link. På en firmakunde kan I lægge ekstra modtagere ind. Det kan ske, mens du stadig er i bygningen."
               }
             },
             {
@@ -1610,16 +1610,16 @@ button {
                 <dd>Byg skabelonen efter aftalen med kunden: lokaletyper, objekter og kontrolpunkter. Arbejder I efter INSTA 800, kan punkterne følge standardens opdeling. Vi hjælper med opsætningen.</dd>
               </div>
               <div class="feature">
-                <dt>Status på hvert punkt</dt>
-                <dd>Hvert punkt får status ok, bemærkning eller fejl — eller jeres egne statusser. Ved fejl kan der kræves et billede, så afvigelsen altid er dokumenteret.</dd>
+                <dt>Status på afvigelserne</dt>
+                <dd>Lever noget ikke op til aftalen, sætter I punktet til Kritisk, Alvorlig, Mindre eller Undersøg. Er det i orden, skriver I bare, hvad der er kontrolleret.</dd>
               </div>
               <div class="feature">
                 <dt>Billeder af afvigelser</dt>
                 <dd>Tag billedet, og sæt en cirkel om pletten eller støvet, så både kunden og medarbejderen kan se, hvad der menes.</dd>
               </div>
               <div class="feature">
-                <dt>Ansvarlig og frist</dt>
-                <dd>Hver afvigelse kan få prioritet, frist og en ansvarlig — en kollega eller et navn i fritekst — og status ny, i gang eller løst.</dd>
+                <dt>Bemærkning til holdet</dt>
+                <dd>Skriv i bemærkningen, hvad der skal gøres om, og hvad I har aftalt med kunden. Så har medarbejderen billede og besked samme sted.</dd>
               </div>
               <div class="feature">
                 <dt>Ingen dækning i kælderen?</dt>
@@ -1627,7 +1627,7 @@ button {
               </div>
               <div class="feature">
                 <dt>PDF til kunde og serviceleder</dt>
-                <dd>Send rapporten med jeres logo til kundens kontaktperson og jeres egen serviceleder på én gang. Historikken ligger samlet pr. kunde.</dd>
+                <dd>Rapporten går til kundens mail med jeres logo. Læg servicelederen ind som ekstra modtager på firmakunden, så får I begge den samme.</dd>
               </div>
             </dl>
           </div>
@@ -1650,19 +1650,19 @@ button {
                 <tr>
                   <td class="step-n">1</td>
                   <th scope="row">Vælg kunde og kontrolliste</th>
-                  <td>Find kunden, og vælg den skabelon, der passer til aftalen. Skriv bygning, etage og lokaler i sagens felter.</td>
+                  <td>Find kunden, og vælg den skabelon, der passer til aftalen. Skriv bygning og etage i rapportens titel.</td>
                   <td class="step-where">I appen</td>
                 </tr>
                 <tr>
                   <td class="step-n">2</td>
                   <th scope="row">Gå lokalerne igennem</th>
-                  <td>Sæt status på hvert punkt, og tag billeder af det, der ikke lever op til aftalen. Svarene gemmes løbende.</td>
+                  <td>Udfyld punkterne, og tag billeder af det, der ikke lever op til aftalen. Svarene gemmes løbende.</td>
                   <td class="step-where">I lokalerne</td>
                 </tr>
                 <tr>
                   <td class="step-n">3</td>
-                  <th scope="row">Send og følg op</th>
-                  <td>Afslut kontrollen, og kunden får rapporten som PDF. Afvigelserne tildeles en medarbejder med en frist, så de bliver rettet.</td>
+                  <th scope="row">Afslut og send</th>
+                  <td>Afslut kontrollen, og send rapporten til kunden som PDF. Brug den samme rapport, når du gennemgår afvigelserne med holdet.</td>
                   <td class="step-where">Kunden</td>
                 </tr>
               </tbody>
@@ -1720,13 +1720,13 @@ button {
 
             <ul class="why-list">
               <li>
-                <strong>Dokumentation, begge parter kan se.</strong> Kunden får samme rapport som jer, med billeder, dato og navn på den, der har kontrolleret. Den færdige rapport låses, så den ser ens ud, når den findes frem igen.
+                <strong>Dokumentation, begge parter kan se.</strong> Kunden får samme rapport som jer, med billeder, dato og navn på den, der har kontrolleret. Den ligger på kunden i appen, når I skal finde den frem igen.
               </li>
               <li>
                 <strong>Samme kontrol, uanset hvem der laver den.</strong> Skabelonen deles i hele firmaet, så alle serviceledere kontrollerer de samme punkter på samme måde.
               </li>
               <li>
-                <strong>Afvigelser bliver rettet.</strong> Hver afvigelse får en ansvarlig og en frist, og status viser, om den er ny, i gang eller løst.
+                <strong>Afvigelser, der er til at rette.</strong> Billede, sted og status viser, hvad der skal gøres om. Ved næste kontrol kan I åbne den sidste rapport og se, om det er blevet bedre.
               </li>
               <li>
                 <strong>Også til ejendomsservice og service.</strong> Samme app laver <a href="/ejendomsservice-rapport/">rapporter til ejendomsservice</a> og <a href="/servicerapport-app/">servicerapporter</a> — én pris for det hele.
@@ -1757,14 +1757,14 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og en administrator kan bestille en eksport af kunder, rapporter og svar i appen.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Kontrolrapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Egne skabeloner og tjeklister</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Jeres logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF direkte på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -1817,7 +1817,7 @@ button {
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </summary>
               <p>
-                Ja. Du bygger dine egne skabeloner med de punkter, statusser og hjælpetekster, jeres aftaler kræver, og de deles med hele firmaet. Der findes standardskabeloner i biblioteket, og vi hjælper gerne med at sætte skabelonen op.
+                Ja. Du bygger dine egne skabeloner med de punkter og hjælpetekster, jeres aftaler kræver, og de deles med hele firmaet. Vi hjælper gerne med at sætte skabelonen op.
               </p>
             </details>
 
@@ -1827,7 +1827,7 @@ button {
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </summary>
               <p>
-                Ja. Når kontrollen er færdig, sender du PDF'en med jeres logo til en eller flere modtagere — som vedhæftet fil eller som link. Det kan ske, mens du stadig er i bygningen.
+                Ja. Når kontrollen er færdig, sender du PDF’en med jeres logo til kunden, som vedhæftet fil eller som link. På en firmakunde kan I lægge ekstra modtagere ind. Det kan ske, mens du stadig er i bygningen.
               </p>
             </details>
 
