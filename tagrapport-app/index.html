@@ -1419,7 +1419,7 @@ button {
               "name": "Findes der en færdig skabelon til tagrapporter?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Du bygger din egen skabelon med de punkter, du plejer at tjekke, og den deles med alle i firmaet. Der findes standardskabeloner i biblioteket, du kan tage udgangspunkt i, og vi hjælper gerne med at sætte skabelonen op."
+                "text": "Du bygger din egen skabelon med de punkter, du plejer at tjekke, og den deles med alle i firmaet. Appen har også en standardskabelon til bygningsgennemgang, du kan kopiere og rette til, og vi hjælper gerne med at sætte den op."
               }
             },
             {
@@ -1427,7 +1427,7 @@ button {
               "name": "Kan rapporten sendes til forsikringsselskabet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Du sender PDF'en til en eller flere modtagere på én gang, fx boligejeren og forsikringsselskabet, som vedhæftet fil eller som link. Rapporten låses, når den er færdig, så den ser ens ud, hvis den skal bruges igen senere."
+                "text": "Ja. Du sender PDF’en til boligejeren på mail, og boligejeren kan sende den videre med sin anmeldelse. Du kan også hente PDF’en og selv sende den til selskabet. Er kunden et firma, fx en administrator, kan I lægge ekstra modtagere ind på kunden."
               }
             },
             {
@@ -1543,7 +1543,7 @@ button {
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                PDF til kunde og forsikring samme dag
+                PDF til kunden, før du kører
               </li>
             </ul>
           </div>
@@ -1614,8 +1614,8 @@ button {
                 <dd>Tag billeder med telefonen, eller vælg flere på én gang fra kamerarullen — fx fra liften eller dronen. Marker skaden med pile og cirkler.</dd>
               </div>
               <div class="feature">
-                <dt>Fund med prioritet</dt>
-                <dd>Hver mangel får titel, beskrivelse, placering og prioritet. Kunden kan se, hvad der haster, og hvad der kan vente til næste sæson.</dd>
+                <dt>Status på skaderne</dt>
+                <dd>En revnet tagsten er måske Alvorlig, mos i skotrenden Mindre. Kunden kan se, hvad der haster, og hvad der kan vente til næste sæson.</dd>
               </div>
               <div class="feature">
                 <dt>Billeder på taget, tekst på jorden</dt>
@@ -1623,7 +1623,7 @@ button {
               </div>
               <div class="feature">
                 <dt>PDF til kunde og forsikring</dt>
-                <dd>Send tagrapporten med jeres logo til flere modtagere på én gang — boligejer, administrator eller forsikringsselskab — som vedhæftet fil eller link.</dd>
+                <dd>Send tagrapporten med jeres logo til kunden, som vedhæftet fil eller link. PDF’en kan også hentes og sendes til forsikringsselskabet.</dd>
               </div>
               <div class="feature">
                 <dt>Historik pr. kunde</dt>
@@ -1656,13 +1656,13 @@ button {
                 <tr>
                   <td class="step-n">2</td>
                   <th scope="row">Gå taget igennem</th>
-                  <td>Sæt status ved hvert punkt — ok, bemærkning eller fejl — tag billeder, og hent dronebilleder fra kamerarullen. Svarene gemmes løbende.</td>
+                  <td>Skriv, hvad du ser ved hvert punkt, tag billeder, og hent dronebilleder fra kamerarullen. Sæt status på det, der skal udbedres. Svarene gemmes løbende.</td>
                   <td class="step-where">På taget</td>
                 </tr>
                 <tr>
                   <td class="step-n">3</td>
                   <th scope="row">Send rapporten</th>
-                  <td>Afslut, og kunden får en PDF med billeder, fund og prioritet på mail. Rapporten låses, så den ser ens ud, også om et år.</td>
+                  <td>Afslut rapporten, og send den. Kunden får en PDF på mail med billeder, beskrivelser og status på det, du fandt.</td>
                   <td class="step-where">Kundens mail</td>
                 </tr>
               </tbody>
@@ -1757,14 +1757,14 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og en administrator kan bestille en eksport af kunder, rapporter og svar i appen.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Tagrapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Egne skabeloner og tjeklister</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Jeres logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF direkte på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -1807,7 +1807,7 @@ button {
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </summary>
               <p>
-                Du bygger din egen skabelon med de punkter, du plejer at tjekke, og den deles med alle i firmaet. Der findes standardskabeloner i biblioteket, du kan tage udgangspunkt i, og vi hjælper gerne med at sætte skabelonen op.
+                Du bygger din egen skabelon med de punkter, du plejer at tjekke, og den deles med alle i firmaet. Appen har også en standardskabelon til bygningsgennemgang, du kan kopiere og rette til, og vi hjælper gerne med at sætte den op.
               </p>
             </details>
 
@@ -1817,7 +1817,7 @@ button {
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </summary>
               <p>
-                Ja. Du sender PDF'en til en eller flere modtagere på én gang, fx boligejeren og forsikringsselskabet, som vedhæftet fil eller som link. Rapporten låses, når den er færdig, så den ser ens ud, hvis den skal bruges igen senere.
+                Ja. Du sender PDF’en til boligejeren på mail, og boligejeren kan sende den videre med sin anmeldelse. Du kan også hente PDF’en og selv sende den til selskabet. Er kunden et firma, fx en administrator, kan I lægge ekstra modtagere ind på kunden.
               </p>
             </details>
 

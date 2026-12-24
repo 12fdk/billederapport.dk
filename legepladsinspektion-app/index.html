@@ -1361,7 +1361,7 @@ button {
           "@id": "https://billederapport.dk/legepladsinspektion-app/#webpage",
           "url": "https://billederapport.dk/legepladsinspektion-app/",
           "name": "Legepladsinspektion-app med tjekliste og billeder",
-          "description": "Legepladsinspektion-app til kommuner, institutioner, boligforeninger og legepladsinspektører. Egen tjekliste pr. inspektionstype, billeder af fund med prioritet og frist, og en branded PDF-rapport. Giver ingen certificering.",
+          "description": "Legepladsinspektion-app til kommuner, institutioner, boligforeninger og legepladsinspektører. Egen tjekliste pr. inspektionstype, billeder af fund med status og bemærkning, og en PDF-rapport med jeres logo. Giver ingen certificering.",
           "inLanguage": "da-DK",
           "isPartOf": {
             "@id": "https://billederapport.dk/#website"
@@ -1427,7 +1427,7 @@ button {
               "name": "Findes der en færdig tjekliste til legepladsinspektion?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Du bygger din egen skabelon — fx én til den visuelle inspektion og én til driftsinspektionen — med punkter, hjælpetekster og fotokrav, og den deles med alle brugere. Der findes standardskabeloner i biblioteket, og vi hjælper gerne med at sætte skabelonen op."
+                "text": "Du bygger din egen skabelon — fx én til den visuelle inspektion og én til driftsinspektionen — med punkter og hjælpetekster, og den deles med alle brugere. Punkterne kan du hente fra vores gratis legepladsinspektion skema, og vi hjælper gerne med at sætte skabelonen op."
               }
             },
             {
@@ -1435,7 +1435,7 @@ button {
               "name": "Minder appen mig om næste inspektion?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nej, appen sender ikke påmindelser og planlægger ikke næste inspektion. Men hvert fund kan få en frist og en ansvarlig, og alle rapporter ligger samlet pr. kunde, så du kan se, hvornår der sidst blev inspiceret."
+                "text": "Nej, appen sender ikke påmindelser og planlægger ikke næste inspektion. Men alle rapporter ligger samlet på legepladsen med dato, så du kan se, hvornår der sidst blev inspiceret, og hvad der blev fundet."
               }
             },
             {
@@ -1539,7 +1539,7 @@ button {
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Fund med prioritet, frist og ansvarlig
+                Fund med billede og status
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
@@ -1610,12 +1610,12 @@ button {
                 <dd>Lav én skabelon til den visuelle inspektion, én til driftsinspektionen og én til hovedinspektionen. Hjælpetekster viser, hvad der skal kigges efter. Punkterne kan du hente fra vores gratis <a href="/legepladsinspektion-skema/">legepladsinspektion skema</a>.</dd>
               </div>
               <div class="feature">
-                <dt>Status og foto ved fejl</dt>
-                <dd>Hvert punkt får ok, bemærkning eller fejl. Ved fejl kan der kræves et billede, så ingen skade bliver registreret uden dokumentation.</dd>
+                <dt>Foto ved hver fejl</dt>
+                <dd>Markér i skabelonen, hvor der skal foto med. Så kan den, der går runden, se det ved punktet, og billedet ligger sammen med beskrivelsen.</dd>
               </div>
               <div class="feature">
-                <dt>Fund med prioritet og frist</dt>
-                <dd>Et løst bræt eller et slidt ophæng bliver til et fund med prioritet, frist og ansvarlig. Status viser, om det er nyt, i gang eller løst.</dd>
+                <dt>Status, der viser faren</dt>
+                <dd>Sæt et løst bræt eller et slidt ophæng til Kritisk, Alvorlig eller Mindre, eller vælg Undersøg, hvis en fagmand skal se på det. Skriv i bemærkningen, hvad der skal gøres.</dd>
               </div>
               <div class="feature">
                 <dt>Billeder med markering</dt>
@@ -1627,7 +1627,7 @@ button {
               </div>
               <div class="feature">
                 <dt>PDF til den ansvarlige</dt>
-                <dd>Send rapporten med jeres logo til institutionen, driftsafdelingen eller boligforeningen. Den færdige rapport låses, så den kan findes frem uændret senere.</dd>
+                <dd>Send rapporten med jeres logo til institutionen, driftsafdelingen eller boligforeningen. Den ligger også på legepladsen i appen til næste inspektion.</dd>
               </div>
             </dl>
           </div>
@@ -1656,13 +1656,13 @@ button {
                 <tr>
                   <td class="step-n">2</td>
                   <th scope="row">Gå redskaberne igennem</th>
-                  <td>Sæt status på hvert punkt, tag billeder, og opret fund med placering i fritekst — fx »gyngestativ ved sandkassen«.</td>
+                  <td>Udfyld punkterne, tag billeder, og sæt status på det, der er galt. Skriv, hvor det er, fx “gyngestativ ved sandkassen”.</td>
                   <td class="step-where">På legepladsen</td>
                 </tr>
                 <tr>
                   <td class="step-n">3</td>
-                  <th scope="row">Send og følg op</th>
-                  <td>Afslut, og rapporten sendes som PDF. Fundene tildeles en kollega med en frist, så de bliver udbedret.</td>
+                  <th scope="row">Afslut og send</th>
+                  <td>Afslut rapporten, og send den som PDF. Den, der skal reparere, kan se billede, sted og status på hvert fund.</td>
                   <td class="step-where">Fra legepladsen</td>
                 </tr>
               </tbody>
@@ -1723,7 +1723,7 @@ button {
                 <strong>Samme runde hver gang.</strong> Skabelonen deles i hele organisationen, så pædagogen, viceværten og driftsfolkene tjekker de samme punkter.
               </li>
               <li>
-                <strong>Fund bliver fulgt til dørs.</strong> Hvert fund får en ansvarlig og en frist, og status viser, om det er nyt, i gang eller løst.
+                <strong>Fund, der er til at reparere efter.</strong> Hvert fund står med billede, beskrivelse og status. Når det er udbedret, tager I et nyt billede ved næste inspektion.
               </li>
               <li>
                 <strong>Billeder, der viser skaden.</strong> Pile og cirkler viser præcis, hvor bolten er løs, eller underlaget er slidt. Rapporten viser dato, og hvem der gik runden.
@@ -1757,14 +1757,14 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og en administrator kan bestille en eksport af kunder, rapporter og svar i appen.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Inspektionsrapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Egne skabeloner og tjeklister</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Jeres logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF direkte på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -1817,7 +1817,7 @@ button {
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </summary>
               <p>
-                Du bygger din egen skabelon — fx én til den visuelle inspektion og én til driftsinspektionen — med punkter, hjælpetekster og fotokrav, og den deles med alle brugere. Der findes standardskabeloner i biblioteket, og vi hjælper gerne med at sætte skabelonen op.
+                Du bygger din egen skabelon — fx én til den visuelle inspektion og én til driftsinspektionen — med punkter og hjælpetekster, og den deles med alle brugere. Punkterne kan du hente fra vores gratis legepladsinspektion skema, og vi hjælper gerne med at sætte skabelonen op.
               </p>
             </details>
 
@@ -1827,7 +1827,7 @@ button {
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20"><path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </summary>
               <p>
-                Nej, appen sender ikke påmindelser og planlægger ikke næste inspektion. Men hvert fund kan få en frist og en ansvarlig, og alle rapporter ligger samlet pr. kunde, så du kan se, hvornår der sidst blev inspiceret.
+                Nej, appen sender ikke påmindelser og planlægger ikke næste inspektion. Men alle rapporter ligger samlet på legepladsen med dato, så du kan se, hvornår der sidst blev inspiceret, og hvad der blev fundet.
               </p>
             </details>
 
