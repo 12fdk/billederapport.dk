@@ -7,15 +7,15 @@
     <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Byggetilsyn-app til tilsyn og mangellister | Billederapport</title>
-    <meta name="description" content="Byggetilsyn-app til byggeledere og tilsynsfolk. Mangellister med foto, tilsyn pr. fag og etape, og PDF til entreprenør og bygherre — direkte fra pladsen." />
+    <title>Byggetilsyn-app og tilsynsrapport: indhold og eksempel</title>
+    <meta name="description" content="Hvad en tilsynsrapport skal indeholde, et udfyldt eksempel, og hvordan tilsyn, KS og mangelliste hænger sammen. Lav den på pladsen. 14 dage gratis." />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="da_DK" />
-    <meta property="og:title" content="Byggetilsyn-app til tilsynsrapporter og mangellister" />
+    <meta property="og:title" content="Byggetilsyn-app og tilsynsrapport: indhold og eksempel" />
     <meta
       property="og:description"
-      content="Tilsyn pr. fag og etape, mangelliste med foto og status, og én PDF til entreprenør og bygherre — direkte fra pladsen."
+      content="Hvad en tilsynsrapport skal indeholde, et udfyldt eksempel før en støbning, og en app til at lave den på pladsen med billeder."
     />
     <meta property="og:image" content="https://billederapport.dk/assets/og/og-byggetilsyn-app.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,13 +39,13 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="byggetilsyn app, tilsynsrapport app, byggepladsrapport, mangelliste app, byggemøde dokumentation, bygherrerådgiver, fotodokumentation byggeplads, GDPR" />
+    <meta name="keywords" content="byggetilsyn app, tilsynsrapport, tilsynsrapport byggeri, tilsynsnotat, kvalitetssikring byggeri app, fagtilsyn, bygherretilsyn, dokumentation byggeplads" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Byggetilsyn-app — tilsynsrapporter og mangellister på telefonen" />
     <meta property="og:image:type" content="image/png" />
-    <meta name="twitter:title" content="Byggetilsyn-app til tilsynsrapporter og mangellister" />
-    <meta name="twitter:description" content="Tilsyn pr. fag og etape, mangelliste med foto og status, og én PDF til entreprenør og bygherre — direkte fra pladsen." />
+    <meta name="twitter:title" content="Byggetilsyn-app og tilsynsrapport: indhold og eksempel" />
+    <meta name="twitter:description" content="Hvad en tilsynsrapport skal indeholde, et udfyldt eksempel før en støbning, og en app til at lave den på pladsen med billeder." />
     <meta name="twitter:image:alt" content="Byggetilsyn-app — tilsynsrapporter og mangellister på telefonen" />
 
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1339,8 +1377,8 @@ button {
           "@type": "WebPage",
           "@id": "https://billederapport.dk/byggetilsyn-app/#webpage",
           "url": "https://billederapport.dk/byggetilsyn-app/",
-          "name": "Byggetilsyn-app til tilsynsrapporter og mangellister",
-          "description": "Byggetilsyn-app til byggeledere, tilsynsfolk og bygherrerådgivere. Tilsyn pr. fag og etape, mangelliste med foto og status, og PDF til entreprenør og bygherre.",
+          "name": "Byggetilsyn-app og tilsynsrapport: indhold og eksempel",
+          "description": "Hvad en tilsynsrapport i byggeriet skal indeholde, et udfyldt eksempel, hvad AB 18 siger om tilsyn, forskellen på tilsyn, kvalitetssikring og mangelliste, og hvordan tilsynet laves på telefonen.",
           "dateModified": "2026-12-24",
           "inLanguage": "da-DK",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
@@ -1372,42 +1410,66 @@ button {
           "mainEntity": [
             {
               "@type": "Question",
+              "name": "Hvad skal en tilsynsrapport indeholde?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sag, dato og deltagere, hvilke fag og steder der er set, den tegning eller beskrivelse, der er kontrolleret efter, det, der var i orden, afvigelser med krav, fund, sted og billede, hvilken KS der er forevist, hvad der er aftalt, og en status på punkterne fra sidste tilsyn."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Hvad er forskellen på et tilsynsnotat og en mangelliste?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Et tilsynsnotat beskriver hvad der blev gennemgået ved tilsynet — fag, etape, tjekpunkter og observationer. En mangelliste er listen over de fejl og mangler, der skal udbedres, med foto og beskrivelse pr. mangel. Med Billederapport laver du begge dele i samme rapport: tjeklisten dokumenterer tilsynet, og manglerne registreres med billeder undervejs."
+                "text": "Tilsynsnotatet beskriver et besøg undervejs i byggeriet, både det, der var i orden, og det, der skal rettes. Mangellisten bruges ved afleveringen og indeholder kun det, der mangler eller er forkert."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan rapporten bruges ved 1- og 5-årsgennemgang?",
+              "name": "Hvad er forskellen på tilsyn og kvalitetssikring?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Rapporterne ligger pr. sag med dato, billeder og noter, så du kan finde tilbage til hvad der blev registreret ved aflevering og tidligere tilsyn. Det gør det nemt at sammenligne ved 1-års og 5-årsgennemgangen — og at vise, i hvilken rapport en mangel blev registreret, og hvornår udbedringen blev dokumenteret."
+                "text": "Kvalitetssikring er entreprenørens kontrol af eget arbejde. Tilsyn er bygherrens kontrol af, at arbejdet svarer til aftalen. Efter AB 18 fritager tilsynet ikke entreprenøren for selv at føre kontrol, så en byggesag har normalt brug for begge dele."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan flere parter få rapporten?",
+              "name": "Findes der en app til kvalitetssikring i byggeri?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Tilføj flere modtagere på samme rapport, så entreprenør, bygherre og rådgiver får den samme PDF — og du kun skal lave rapporten én gang. Hver modtager får rapporten direkte i mailen som vedhæftet PDF."
+                "text": "Ja, flere. Billederapport passer til jer, der vil have kontrolpunkter, billeder og en PDF fra telefonen til en fast pris. Skal I arbejde på tegninger, fordele opgaver og følge dem til dørs, har I brug for et egentligt byggestyringssystem."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan entreprenøren se mangellisten løbende?",
+              "name": "Er appen gratis?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Du bestemmer selv hvornår der sendes. Send en PDF efter hvert tilsyn, så entreprenøren kan gå i gang med udbedringen med det samme — eller saml op og send én samlet rapport, når etapen er gennemgået. Rapporterne ligger arkiveret pr. sag, så du altid kan sende igen."
+                "text": "Nej. Du kan prøve den gratis i 14 dage uden at indtaste et kort. Derefter koster den 199 kr om måneden ekskl. moms for hele firmaet, uanset hvor mange brugere og sager I har."
               }
             },
             {
               "@type": "Question",
-              "name": "Hvad sker der med dokumentationen ved sagsafslutning?",
+              "name": "Kan både bygherre og entreprenør få rapporten?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Du kan eksportere alle rapporter, billeder og noter på en sag med ét klik — fx til bygherrens arkiv eller dit eget sagssystem. Opsiger du abonnementet, opbevares dine data i 365 dage efter ophør, så du kan nå at hente det hele ud."
+                "text": "Ja, når kunden er oprettet som firma. Skriv de ekstra modtagere på kunden, så får de alle de rapporter, du sender til den. Er bygherren en privat kunde, går rapporten til bygherrens mail, og du kan selv sende PDF’en videre til entreprenøren."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan jeg følge op på mangler i appen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ikke som en opgaveliste. Der er ingen felter til ansvarlig, frist eller “løst”. Du kan skrive navn og dato i bemærkningen og begynde næste tilsyn med de punkter, der stadig er åbne."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan rapporterne bruges ved 1- og 5-års eftersyn?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja, som baggrund. Rapporterne bliver liggende på kunden med dato og billeder, så du kan se, hvad der blev registreret under byggeriet. Selve eftersynet skal have sin egen protokol, hvis AB 18 er aftalt."
               }
             },
             {
@@ -1416,14 +1478,6 @@ button {
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i råhuset eller kælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Hvad koster det?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "199 kr om måneden ekskl. moms for hele firmaet — med ubegrænsede rapporter, billeder og brugere. Du kan prøve gratis i 14 dage uden at indtaste et kort, og der er ingen binding."
               }
             }
           ]
@@ -1483,13 +1537,10 @@ button {
         <div class="container hero-grid">
           <div class="hero-copy">
             <h1>
-              Tilsynsrapporten er sendt,
-              før du forlader pladsen.
+              Tilsynsrapporten er sendt, før du forlader pladsen.
             </h1>
             <p class="lede">
-              Før tilsyn pr. fag og etape, lav mangellisten med foto og
-              status, og send én PDF til entreprenør og bygherre, når runden
-              er gået.
+              Gå tilsynet igennem på telefonen med egne punkter pr. fag. Tag billeder af afvigelserne, giv dem en status, og send tilsynsrapporten som PDF til entreprenør og bygherre.
             </p>
 
             <div class="cta-row">
@@ -1509,15 +1560,15 @@ button {
             <ul class="trust-points" aria-label="Fordele">
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Mangelliste med foto og status
-              </li>
-              <li>
-                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
                 Egne skabeloner pr. fag
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Samme PDF til entreprenør og bygherre
+                Billede, sted og status på hver afvigelse
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+                Én PDF til bygherre og entreprenør
               </li>
             </ul>
           </div>
@@ -1579,42 +1630,164 @@ button {
         </div>
       </section>
 
+      <!-- WHAT IT IS -->
+      <section id="indhold" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Hvad skal en tilsynsrapport indeholde?</h2>
+            <p class="section-lede">
+              En tilsynsrapport (eller et tilsynsnotat) viser, hvad tilsynet har set på pladsen, hvad det blev holdt op imod, og hvad entreprenøren skal rette. Den skal kunne forstås af en, der først kommer ind i sagen ved afleveringen.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Del af rapporten</th><th scope="col" role="columnheader">Det skriver du</th><th scope="col" role="columnheader">Derfor</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Sag og besøg</th>
+                  <td role="cell" data-label="Det skriver du">Sagsnavn, tilsynets nummer, dato, vejr, og hvem der var til stede.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Tilsynene kan lægges i rækkefølge</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Omfang</th>
+                  <td role="cell" data-label="Det skriver du">Fag, etape og sted, fx modullinje eller rum. Skriv også, hvad du ikke så.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Ingen tror, at resten er godkendt</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Grundlag</th>
+                  <td role="cell" data-label="Det skriver du">Den tegning eller beskrivelse, du kontrollerede efter, med revision.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Afvigelsen kan efterprøves</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Set og i orden</th>
+                  <td role="cell" data-label="Det skriver du">De punkter, der svarede til projektet.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Viser, at der er ført tilsyn</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Afvigelser</th>
+                  <td role="cell" data-label="Det skriver du">Krav, hvad du fandt, og hvor. Ét billede på afstand og ét tæt på.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Entreprenøren kan gå direkte til stedet</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Forevist KS</th>
+                  <td role="cell" data-label="Det skriver du">Hvilke kontrolskemaer og følgesedler du har set, og hvad der manglede.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Hullerne findes, før der lukkes</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Aftalt på stedet</th>
+                  <td role="cell" data-label="Det skriver du">Hvem der retter hvad, og hvornår det skal ses igen.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Mundtlige aftaler kommer på skrift</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Siden sidst</th>
+                  <td role="cell" data-label="Det skriver du">Afvigelser fra forrige tilsyn, der er rettet, og dem, der ikke er.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Intet falder ud mellem to besøg</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXAMPLE -->
+      <section id="eksempel" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Eksempel: tilsynsrapport før en støbning.</h2>
+              <p class="section-lede">
+                Sagen er opdigtet. Tilsynet er lagt dagen før støbning, fordi armeringen ikke kan ses bagefter.
+              </p>
+            </div>
+
+            <div class="table-wrap">
+              <table class="steps steps-stack" role="table">
+                <thead role="rowgroup">
+                  <tr role="row"><th scope="col" role="columnheader">Punkt</th><th scope="col" role="columnheader">Det står der i rapporten</th><th scope="col" role="columnheader">Status og billede</th></tr>
+                </thead>
+                <tbody role="rowgroup">
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Omfang og grundlag</th>
+                    <td role="cell" data-label="Det står der i rapporten">Fundament, modullinje A-C. Kontrolleret efter konstruktionstegning, revision B. Modullinje D er ikke klar og ikke set.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Oversigt fra nord</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Armering, linje A-B</th>
+                    <td role="cell" data-label="Det står der i rapporten">Antal, dimension og afstand svarer til tegningen.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Billede med tommestok</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Dæklag, linje C</th>
+                    <td role="cell" data-label="Det står der i rapporten">Afstandsklodser mangler på ca. 2 m mod nord. Armeringen ligger mod jord.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Kritisk. Cirkel om området</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Forskalling</th>
+                    <td role="cell" data-label="Det står der i rapporten">Buler lidt ud ved støbeskel. Skal stives af før støbning.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Mindre. Pil på samlingen</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Rørgennemføring</th>
+                    <td role="cell" data-label="Det står der i rapporten">Placeret 15 cm fra det, tegningen viser. Forelægges konstruktionsingeniøren.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Undersøg. Billede med mål</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Forevist KS</th>
+                    <td role="cell" data-label="Det står der i rapporten">Følgeseddel på armering set. Kontrolskema for linje C var ikke udfyldt.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Billede af følgeseddel</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Aftalt</th>
+                    <td role="cell" data-label="Det står der i rapporten">Entreprenøren sætter klodser i dag og sender billede. Linje C må først støbes, når tilsynet har svaret.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Ingen</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-secondary" href="/#rapport">Se en eksempel-rapport som PDF</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- FEATURES -->
       <section id="features" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Tilsyn, mangler og fotos — samlet i én rapport.</h2>
+            <h2>Sådan fører du tilsyn med appen.</h2>
             <p class="section-lede">
-              Et tilsyn skal kunne findes frem måneder senere — ved aflevering,
-              gennemgange eller en tvist. Billederapport gemmer det hele:
-              tjeklister, fotos, status og noter, pr. sag og etape.
+              Billederapport laver rapporten fra besøget. Den er ikke et byggestyringssystem: Der er ingen tegninger, tidsplan eller opgaveliste i den.
             </p>
           </div>
 
           <dl class="features">
             <div class="feature">
-              <dt>Tilsyn pr. fag og etape</dt>
-              <dd>Lav en skabelon pr. fag én gang, og hvert tilsyn følger samme faste punkter — sag for sag, etape for etape. Så intet bliver glemt på runden.</dd>
+              <dt>Skabelon pr. fag</dt>
+              <dd>Lav én til råhus, én til vådrum og én til tag. Punkterne er de samme, uanset hvem der fører tilsynet.</dd>
             </div>
             <div class="feature">
-              <dt>Mangelliste med foto</dt>
-              <dd>Hver mangel dokumenteres med billede, pil og beskrivelse i en dateret rapport — klar til udbedring og opfølgning. Se felterne i vores gratis <a href="/mangelliste-skabelon/">mangelliste skabelon</a>.</dd>
+              <dt>Afvigelser med billede</dt>
+              <dd>Tag billedet ved punktet, sæt pil eller cirkel på, og beskriv kravet og det, du fandt.</dd>
             </div>
             <div class="feature">
-              <dt>Før og efter udbedring</dt>
-              <dd>Fotografér manglen ved tilsynet og udbedringen ved næste besøg. Så er afhjælpningen dokumenteret sort på hvidt — i samme sag.</dd>
+              <dt>Status, der viser alvoren</dt>
+              <dd>Vælg Kritisk, Alvorlig, Mindre eller Undersøg, så entreprenøren kan se, hvad der skal rettes, før arbejdet går videre.</dd>
             </div>
             <div class="feature">
-              <dt>Status på hver mangel</dt>
-              <dd>Sæt Kritisk, Alvorlig, Mindre eller Undersøg på hvert punkt, så entreprenøren kan se, hvad der skal laves først.</dd>
+              <dt>Sagsnummer på forsiden</dt>
+              <dd>Skriv sagsnummeret i feltet “Reference” og hovedindtrykket i “Resumé”. Begge dele står på forsiden af PDF’en.</dd>
             </div>
             <div class="feature">
-              <dt>Én PDF til alle parter</dt>
-              <dd>Send samme rapport til entreprenør, bygherre og rådgiver i samme afsendelse — med dit logo og kontaktoplysninger, og arkiveret pr. sag.</dd>
+              <dt>Samme PDF til parterne</dt>
+              <dd>Opret bygherren som firma, og skriv entreprenørens mail som ekstra modtager. Så får begge hver rapport på den kunde.</dd>
             </div>
             <div class="feature">
-              <dt>GDPR og EU-hosting</dt>
-              <dd>Alle data hostes i EU, databehandleraftale er klar fra dag ét, og du kan eksportere hele sagen med ét klik ved sagsafslutning.</dd>
+              <dt>Tilsynene samlet</dt>
+              <dd>Rapporterne ligger på kunden og kan søges frem på titel. Skriv etape og tilsynsnummer i titlen.</dd>
             </div>
           </dl>
         </div>
@@ -1625,7 +1798,7 @@ button {
         <div class="container">
           <div class="well">
             <div class="section-head">
-              <h2>Fra runde på pladsen til afsendt rapport — samme dag.</h2>
+              <h2>Fra runde på pladsen til sendt tilsynsrapport.</h2>
             </div>
 
             <div class="table-wrap">
@@ -1636,21 +1809,21 @@ button {
                 <tbody>
                   <tr>
                     <td class="step-n">1</td>
-                    <th scope="row">Start tilsynet</th>
-                    <td>Åbn appen, vælg sag og etape, og vælg skabelonen for det fag du fører tilsyn med. Tjeklisten åbner med de faste punkter.</td>
-                    <td class="step-where">I appen</td>
+                    <th scope="row">Opret tilsynet</th>
+                    <td>Vælg kunden og skabelonen til faget. Skriv sag, etape og tilsynsnummer i titlen.</td>
+                    <td class="step-where">Før runden</td>
                   </tr>
                   <tr>
                     <td class="step-n">2</td>
-                    <th scope="row">Gå pladsen igennem</th>
-                    <td>Kryds tjeklisten af pr. fag, fotografér mangler, sæt pil på det, der skal udbedres, og skriv noter. Giv hver mangel en status.</td>
+                    <th scope="row">Gå runden</th>
+                    <td>Svar på punkterne, fotografér afvigelser, og skriv i bemærkningen, hvem der har lovet hvad.</td>
                     <td class="step-where">På pladsen</td>
                   </tr>
                   <tr>
                     <td class="step-n">3</td>
-                    <th scope="row">Send til parterne</th>
-                    <td>Tryk "Afslut". Appen samler tilsynet i én branded PDF og sender den til entreprenør og bygherre i samme afsendelse — arkiveret pr. sag.</td>
-                    <td class="step-where">Alle parter</td>
+                    <th scope="row">Afslut og send</th>
+                    <td>Afslut rapporten, og tryk “Send til kunde”. Er rapporten for stor til en mail, kan du sende et downloadlink, der virker i 30 dage.</td>
+                    <td class="step-where">Før du kører</td>
                   </tr>
                 </tbody>
               </table>
@@ -1659,45 +1832,70 @@ button {
         </div>
       </section>
 
-      <!-- WHY -->
-      <section class="section">
+      <!-- SUPERVISION VS QA, MISTAKES -->
+      <section id="krav" class="section">
         <div class="container">
           <div class="why-copy" style="max-width: 760px;">
-            <h2>Et tilsynsnotat skal holde helt til 5-årsgennemgangen.</h2>
+            <h2>Tilsyn, kvalitetssikring og mangelliste: hvem laver hvad?</h2>
             <p class="section-lede">
-              Et byggetilsyn er ikke bare en runde på pladsen. Notatet bliver
-              trukket frem ved mangelafhjælpning, aflevering og gennemgange år
-              senere — og så skal dokumentationen kunne stå alene.
-              Billederapport er bygget til den slags arbejde.
+              De tre bliver tit blandet sammen, også når man leder efter en app til kvalitetssikring i byggeriet. De har hver sin afsender.
             </p>
-
             <ul class="why-list">
               <li>
-                <strong>Dokumentation der holder.</strong> Daterede rapporter med
-                fotos af hver mangel giver dig belæg, når afhjælpningen skal følges
-                op — eller når en tvist kræver, at du kan vise hvad der blev
-                registreret hvornår.
+                <strong>Entreprenørens kvalitetssikring (KS)</strong> er kontrol af eget arbejde. Skal du dokumentere den, så start med <a href="/ks-dokumentation/">KS-dokumentation</a>.
               </li>
               <li>
-                <strong>Aflevering og gennemgange.</strong> Samme dokumentation
-                genbruges ved afleveringsforretningen og ved 1-års og
-                5-årsgennemgang. Alt ligger pr. sag, så du kan finde tilbage.
+                <strong>Bygherrens tilsyn</strong> kontrollerer, om det udførte svarer til aftalen. Det er tilsynsrapporten på denne side.
               </li>
               <li>
-                <strong>Mobil-først til pladsen.</strong> Store handsker, skarpt
-                sollys og støv — appen er designet til at blive brugt på
-                byggepladsen, ikke bag et skrivebord.
-              </li>
-              <li>
-                <strong>Uafhængigt dansk firma.</strong> Billederapport drives af
-                12F ApS — vi er ikke ejet af en entreprenør eller et
-                rådgiverhus. Dine sager går ikke videre til nogen i din egen
-                branche.
-              </li>
-              <li>
-                <strong>Også til aflevering, sikkerhed og KS.</strong> Samme app laver <a href="/afleveringsforretning-app/">afleveringsforretning og 1- og 5-års eftersyn</a>, <a href="/sikkerhedsrunde-app/">sikkerhedsrunder</a> og <a href="/ks-dokumentation/">KS-dokumentation</a> — én pris for det hele.
+                <strong>Mangellisten</strong> samler det, der ikke er i orden ved afleveringen. Se <a href="/afleveringsforretning-app/">afleveringsforretning i appen</a> eller hent en gratis <a href="/mangelliste-skabelon/">mangelliste i Word</a>.
               </li>
             </ul>
+            <h3 style="margin-top: 48px;">Hvad siger AB 18 om tilsynet?</h3>
+            <p class="section-lede">
+              Er AB 18 aftalt, gælder bl.a. disse regler (<a href="https://www.retsinformation.dk/eli/retsinfo/2018/9632">læs AB 18</a>):
+            </p>
+            <ul class="why-list">
+              <li>
+                <strong>Bygherren skal udpege et tilsyn.</strong> Tilsynet kan godkende eller kassere materialer og arbejde på bygherrens vegne (§ 28, stk. 1).
+              </li>
+              <li>
+                <strong>Kassation skal ske så hurtigt som muligt.</strong> Derfor bør rapporten afsted samme dag og ikke til næste byggemøde (§ 21, stk. 6).
+              </li>
+              <li>
+                <strong>Tilsynsgennemgang kræver en protokol.</strong> Når et arbejde er udpeget til gennemgang, skrives de gennemgåede egenskaber ned med godkendelse eller kassation, og entreprenøren skal på forhånd have lavet den aftalte KS (§ 21, stk. 4 og 5).
+              </li>
+              <li>
+                <strong>Tilsyn fritager ikke entreprenøren.</strong> Entreprenøren skal stadig føre sin egen kontrol (§ 21, stk. 7).
+              </li>
+              <li>
+                <strong>Mangler ved afleveringen skal have en frist.</strong> Bygherren fastsætter den skriftligt og laver en protokol, når det rettede gennemgås (§ 48, stk. 2 og 3).
+              </li>
+            </ul>
+            <p class="section-lede">
+              Det er en orientering, ikke juridisk rådgivning. Sagens egen aftale går forud.
+            </p>
+            <h3 style="margin-top: 48px;">Fem fejl i tilsynsrapporter</h3>
+            <ul class="why-list">
+              <li>
+                <strong>Kravet mangler.</strong> “Dæklag for lille” åbner en diskussion. Skriv, hvad tegningen kræver, og hvad du målte.
+              </li>
+              <li>
+                <strong>Kun afvigelserne er med.</strong> Så kan ingen se bagefter, om du så på resten.
+              </li>
+              <li>
+                <strong>Stedet kan ikke findes.</strong> “Ved trappen” holder ikke, når der er fire trapper. Brug modullinje, etage og rum.
+              </li>
+              <li>
+                <strong>Den kommer efter støbningen.</strong> En afvigelse er lettest at rette, mens den kan ses. Læg tilsynet, før der lukkes.
+              </li>
+              <li>
+                <strong>Sidste besøg bliver ikke fulgt op.</strong> Begynd hver rapport med de åbne punkter fra den forrige.
+              </li>
+            </ul>
+            <p class="section-lede">
+              Billederapport drives af 12F ApS, som ikke er ejet af en entreprenør eller et rådgiverfirma.
+            </p>
           </div>
         </div>
       </section>
@@ -1721,15 +1919,15 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Tilsynsrapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
-                  <li><span>Skabeloner pr. fag og etape</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Egne skabeloner pr. fag</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
-                  <li><span>PDF til entreprenør, bygherre og rådgiver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Dit logo på hver rapport</span><span class="incl">Inkluderet</span></li>
+                  <li><span>PDF på mail til bygherre og entreprenør</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
             </article>
@@ -1741,10 +1939,22 @@ button {
       <section id="faq" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Det byggeledere plejer at spørge om.</h2>
+            <h2>Spørgsmål om byggetilsyn og tilsynsrapporter.</h2>
           </div>
 
           <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad skal en tilsynsrapport indeholde?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Sag, dato og deltagere, hvilke fag og steder der er set, den tegning eller beskrivelse, der er kontrolleret efter, det, der var i orden, afvigelser med krav, fund, sted og billede, hvilken KS der er forevist, hvad der er aftalt, og en status på punkterne fra sidste tilsyn.
+              </p>
+            </details>
+
             <details class="faq-item">
               <summary>
                 <span class="faq-q">Hvad er forskellen på et tilsynsnotat og en mangelliste?</span>
@@ -1753,55 +1963,79 @@ button {
                 </svg>
               </summary>
               <p>
-                Et tilsynsnotat beskriver hvad der blev gennemgået ved tilsynet — fag, etape, tjekpunkter og observationer. En mangelliste er listen over de fejl og mangler, der skal udbedres, med foto og beskrivelse pr. mangel. Med Billederapport laver du begge dele i samme rapport: tjeklisten dokumenterer tilsynet, og manglerne registreres med billeder undervejs.
+                Tilsynsnotatet beskriver et besøg undervejs i byggeriet, både det, der var i orden, og det, der skal rettes. Mangellisten bruges ved afleveringen og indeholder kun det, der mangler eller er forkert.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan rapporten bruges ved 1- og 5-årsgennemgang?</span>
+                <span class="faq-q">Hvad er forskellen på tilsyn og kvalitetssikring?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Rapporterne ligger pr. sag med dato, billeder og noter, så du kan finde tilbage til hvad der blev registreret ved aflevering og tidligere tilsyn. Det gør det nemt at sammenligne ved 1-års og 5-årsgennemgangen — og at vise, i hvilken rapport en mangel blev registreret, og hvornår udbedringen blev dokumenteret.
+                Kvalitetssikring er entreprenørens kontrol af eget arbejde. Tilsyn er bygherrens kontrol af, at arbejdet svarer til aftalen. Efter AB 18 fritager tilsynet ikke entreprenøren for selv at føre kontrol, så en byggesag har normalt brug for begge dele.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan flere parter få rapporten?</span>
+                <span class="faq-q">Findes der en app til kvalitetssikring i byggeri?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Tilføj flere modtagere på samme rapport, så entreprenør, bygherre og rådgiver får den samme PDF — og du kun skal lave rapporten én gang. Hver modtager får rapporten direkte i mailen som vedhæftet PDF.
+                Ja, flere. Billederapport passer til jer, der vil have kontrolpunkter, billeder og en PDF fra telefonen til en fast pris. Skal I arbejde på tegninger, fordele opgaver og følge dem til dørs, har I brug for et egentligt byggestyringssystem.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan entreprenøren se mangellisten løbende?</span>
+                <span class="faq-q">Er appen gratis?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Du bestemmer selv hvornår der sendes. Send en PDF efter hvert tilsyn, så entreprenøren kan gå i gang med udbedringen med det samme — eller saml op og send én samlet rapport, når etapen er gennemgået. Rapporterne ligger arkiveret pr. sag, så du altid kan sende igen.
+                Nej. Du kan prøve den gratis i 14 dage uden at indtaste et kort. Derefter koster den 199 kr om måneden ekskl. moms for hele firmaet, uanset hvor mange brugere og sager I har.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvad sker der med dokumentationen ved sagsafslutning?</span>
+                <span class="faq-q">Kan både bygherre og entreprenør få rapporten?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Du kan eksportere alle rapporter, billeder og noter på en sag med ét klik — fx til bygherrens arkiv eller dit eget sagssystem. Opsiger du abonnementet, opbevares dine data i 365 dage efter ophør, så du kan nå at hente det hele ud.
+                Ja, når kunden er oprettet som firma. Skriv de ekstra modtagere på kunden, så får de alle de rapporter, du sender til den. Er bygherren en privat kunde, går rapporten til bygherrens mail, og du kan selv sende PDF’en videre til entreprenøren.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan jeg følge op på mangler i appen?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ikke som en opgaveliste. Der er ingen felter til ansvarlig, frist eller “løst”. Du kan skrive navn og dato i bemærkningen og begynde næste tilsyn med de punkter, der stadig er åbne.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan rapporterne bruges ved 1- og 5-års eftersyn?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja, som baggrund. Rapporterne bliver liggende på kunden med dato og billeder, så du kan se, hvad der blev registreret under byggeriet. Selve eftersynet skal have sin egen protokol, hvis AB 18 er aftalt.
               </p>
             </details>
 
@@ -1814,18 +2048,6 @@ button {
               </summary>
               <p>
                 Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i råhuset eller kælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Hvad koster det?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                199 kr om måneden ekskl. moms for hele firmaet — med ubegrænsede rapporter, billeder og brugere. Du kan prøve gratis i 14 dage uden at indtaste et kort, og der er ingen binding.
               </p>
             </details>
           </div>
