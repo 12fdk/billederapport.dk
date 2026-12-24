@@ -1448,6 +1448,44 @@ button {
     animation-duration: 0.001ms !important;
   }
 }
+
+/* ---------- solution-grid ---------- */
+.solution-grid {
+  display: grid;
+  column-gap: 48px;
+  border-top: 1px solid var(--hair-strong);
+}
+@media (min-width: 860px) {
+  .solution-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+a.solution {
+  display: block;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--hair);
+  color: inherit;
+  text-decoration: none;
+}
+a.solution h3 {
+  color: var(--link);
+  font-size: 17px;
+}
+a.solution:hover h3 {
+  text-decoration: underline;
+}
+a.solution p {
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 16px;
+}
+/* Two white sections in a row share one gap */
+.section-follow {
+  padding-top: 0;
+}
+.section-follow .cta-row {
+  margin-top: 24px;
+}
     </style>
 
     <script type="application/ld+json">
@@ -1500,7 +1538,7 @@ button {
           "name": "Fotorapport-app til håndværkere og inspektører",
           "description": "Slut med at samle billeder og skrive rapporter om aftenen. Lav fotorapporten færdig på telefonen hos kunden — også uden dækning. Dansk, GDPR og data i EU.",
           "inLanguage": "da-DK",
-          "dateModified": "2026-12-11",
+          "dateModified": "2026-12-24",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
           "primaryImageOfPage": "https://billederapport.dk/assets/og/og-card.png"
@@ -1909,6 +1947,44 @@ button {
               <dd>Dine data og billeder opbevares i EU. Du kan eksportere eller slette det hele med ét klik.</dd>
             </div>
           </dl>
+        </div>
+      </section>
+
+      <!-- SOLUTIONS -->
+      <section id="fag" class="section section-follow">
+        <div class="container">
+          <div class="section-head">
+            <h2>Samme app til dit fag.</h2>
+          </div>
+          <div class="solution-grid">
+            <a class="solution" href="/skadedyr-rapport-app/">
+              <h3>Skadedyrsrapport-app</h3>
+              <p>Servicerapport til skadedyrsfirmaer: rotter, mus, insekter, stationer og sikring.</p>
+            </a>
+            <a class="solution" href="/tagrapport-app/">
+              <h3>Tagrapport til tagdækkere</h3>
+              <p>Tjekliste for tagflade, inddækninger og render, med billeder fra stige eller drone.</p>
+            </a>
+            <a class="solution" href="/brandeftersyn-rapport/">
+              <h3>Rapport til brandeftersyn</h3>
+              <p>Slukkere, flugtveje og nødbelysning punkt for punkt, med billeder af fejl til ejeren.</p>
+            </a>
+            <a class="solution" href="/varmepumpe-servicerapport/">
+              <h3>Servicerapport til varmepumper</h3>
+              <p>Målinger, kølemiddeldata og billeder af anlægget i én PDF til kunden.</p>
+            </a>
+            <a class="solution" href="/ejendomsservice-rapport/">
+              <h3>Rapport til ejendomsservice</h3>
+              <p>Runderinger i opgange, kældre og udearealer, med fejl og billeder til administrator.</p>
+            </a>
+            <a class="solution" href="/rottespaerre-servicerapport/">
+              <h3>Servicerapport til rottespærrer</h3>
+              <p>Rensning, funktionstest og tilstand dokumenteret ved brønden.</p>
+            </a>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-secondary" href="/loesninger/">Se alle løsninger</a>
+          </div>
         </div>
       </section>
 
