@@ -43,6 +43,15 @@ Alt du skal bruge — intet du ikke skal bruge. Lavet sammen med håndværkere o
 - **Hele holdet** — inviter dine kolleger, styr rettigheder, og hold alle rapporter samlet ét sted pr. kunde.
 - **GDPR og EU-hosting** — dine data og billeder opbevares i EU. Du kan eksportere eller slette det hele med ét klik.
 
+## Samme app til dit fag
+
+- [Skadedyrsrapport-app](https://billederapport.dk/skadedyr-rapport-app/): Servicerapport til skadedyrsfirmaer: rotter, mus, insekter, stationer og sikring.
+- [Tagrapport til tagdækkere](https://billederapport.dk/tagrapport-app/): Tjekliste for tagflade, inddækninger og render, med billeder fra stige eller drone.
+- [Rapport til brandeftersyn](https://billederapport.dk/brandeftersyn-rapport/): Slukkere, flugtveje og nødbelysning punkt for punkt, med billeder af fejl til ejeren.
+- [Servicerapport til varmepumper](https://billederapport.dk/varmepumpe-servicerapport/): Målinger, kølemiddeldata og billeder af anlægget i én PDF til kunden.
+- [Rapport til ejendomsservice](https://billederapport.dk/ejendomsservice-rapport/): Runderinger i opgange, kældre og udearealer, med fejl og billeder til administrator.
+- [Servicerapport til rottespærrer](https://billederapport.dk/rottespaerre-servicerapport/): Rensning, funktionstest og tilstand dokumenteret ved brønden.
+
 ## Sådan virker det
 
 Fra ankomst til afsendt rapport — på den tid det tager at drikke en kop kaffe.
@@ -209,6 +218,10 @@ Til serviceteknikere: VVS-service, ventilation, varmepumper, portservice, hvidev
 ### KS-dokumentation — <https://billederapport.dk/ks-dokumentation/>
 
 Til kvalitetssikring i byggeriet: tømrer, murer, VVS, el, entreprise. "KS-dokumentation der laver sig selv, mens du bygger." KS er et krav i de fleste byggesager — lav den løbende på telefonen i stedet for som aftenarbejde: tjekliste pr. fag og etape, tidsstemplede billeder inden konstruktionen lukkes, og én samlet KS-rapport som PDF pr. sag eller etape, klar til bygherre eller hovedentreprenør. Ubegrænset brugere, så hele sjakket kan dokumentere.
+
+### Skadedyrsrapport-app — <https://billederapport.dk/skadedyr-rapport-app/>
+
+Til professionelle skadedyrsfirmaer. "Skadedyrsrapporten er sendt, før du kører fra kunden." Forslag til punkter for rotter og mus, insekter, kontrol af stationer, sikring, rottespærrer og opfølgning. Billeder med pil og cirkel, status pr. fund (Kritisk, Alvorlig, Mindre, Undersøg) og en PDF med firmaets logo på mail til kunden, med ekstra modtagere på firmakunder. Tidligere rapporter ligger på kunden. Skabelonen til servicekontrol af rottespærrer ligger klar i appen; skabeloner til de andre besøg laver firmaet selv. Siden forklarer også, hvad en god skadedyrsrapport indeholder. Billederapport sender ikke indberetninger til myndigheder og fører ikke regnskab over bekæmpelsesmidler.
 
 ### Rottespærre-servicerapport — <https://billederapport.dk/rottespaerre-servicerapport/>
 

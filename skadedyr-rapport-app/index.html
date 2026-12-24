@@ -1,0 +1,2210 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <title>Skadedyrsrapport-app til skadedyrsfirmaer | Billederapport</title>
+    <meta name="description" content="App til skadedyrsbekæmpelse: lav servicerapporten på telefonen med billeder, status og jeres egne punkter, og send den som PDF til kunden. Prøv gratis i 14 dage." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="da_DK" />
+    <meta property="og:title" content="Skadedyrsrapport-app til skadedyrsfirmaer" />
+    <meta
+      property="og:description"
+      content="Rotter, mus, insekter, stationer og sikring: lav rapporten på telefonen, og send den som PDF med jeres logo, før du kører fra kunden."
+    />
+    <meta property="og:image" content="https://billederapport.dk/assets/og/og-skadedyr-rapport-app.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://billederapport.dk/skadedyr-rapport-app/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://billederapport.dk/assets/og/og-skadedyr-rapport-app.png" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo/logo-color.svg" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/svg+xml" href="/assets/logo/logo-dark.svg" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/logo/apple-touch-icon.png" />
+
+    <link rel="canonical" href="https://billederapport.dk/skadedyr-rapport-app/" />
+    <link rel="alternate" hreflang="da-DK" href="https://billederapport.dk/skadedyr-rapport-app/" />
+    <link rel="alternate" hreflang="x-default" href="https://billederapport.dk/skadedyr-rapport-app/" />
+
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="Billederapport" />
+    <meta name="publisher" content="Billederapport" />
+    <meta name="geo.region" content="DK" />
+    <meta name="geo.placename" content="Denmark" />
+    <meta name="language" content="Danish" />
+    <meta name="keywords" content="skadedyrsrapport, app til skadedyrsbekæmpelse, servicerapport skadedyr, skadedyrsfirma, rotter, mus, insekter, fotodokumentation, PDF rapport" />
+
+    <meta property="og:site_name" content="Billederapport" />
+    <meta property="og:image:alt" content="Skadedyrsrapport på telefonen: Billederapport til skadedyrsfirmaer" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:title" content="Skadedyrsrapport-app til skadedyrsfirmaer" />
+    <meta name="twitter:description" content="Rotter, mus, insekter, stationer og sikring: lav rapporten på telefonen, og send den som PDF med jeres logo, før du kører fra kunden." />
+    <meta name="twitter:image:alt" content="Skadedyrsrapport på telefonen: Billederapport til skadedyrsfirmaer" />
+
+    <meta name="apple-mobile-web-app-title" content="Billederapport" />
+    <meta name="application-name" content="Billederapport" />
+
+    <link rel="preload" href="/assets/fonts/SourceSans3Variable-v1.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="dns-prefetch" href="https://app.billederapport.dk" />
+    <link rel="dns-prefetch" href="https://umami.robert-jensen.dk" />
+    <style>
+@font-face {
+  font-family: 'Source Sans 3';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('/assets/fonts/SourceSans3Variable-v1.woff2') format('woff2-variations');
+}
+
+/* ---------- Tokens (see design.md) ---------- */
+:root {
+  --ink: #0e1a2b;
+  --ink-700: #25334a;
+  --ink-600: #3d485c;
+  --slate: #5c6678;
+  --subtle: #616b80;
+  --ink-400: #8c94a3;
+  --ink-300: #bdc2cc;
+  --ink-200: #dcdfe5;
+  --ink-100: #ebedf1;
+
+  --hair: rgba(14, 26, 43, 0.12);
+  --hair-soft: rgba(14, 26, 43, 0.08);
+  --hair-strong: rgba(14, 26, 43, 0.2);
+
+  --primary: #2c5a8c;
+  --primary-hover: #1f3f66;
+  --primary-pressed: #163059;
+  --primary-soft: #eef3f9;
+  --on-primary-soft: #1f3f66;
+  --focus-halo: #dce7f2;
+  --link: var(--primary);
+
+  --brand: #2f5d4f;
+  --brand-dark: #21443a;
+  --brand-soft: #dbe7e2;
+
+  --success-fill: #e2f3e9;
+  --success-border: #a5d6b9;
+  --success-text: #1d6b41;
+  --warning-fill: #f8f2da;
+  --warning-border: #e5d696;
+  --warning-text: #7a5e10;
+  --danger-fill: #f7eaea;
+  --danger-border: #e4b9b9;
+  --danger-text: #7a1f1f;
+  --info-fill: #e3edfa;
+  --info-border: #a9c5ea;
+  --info-text: #24558f;
+  --amber: #a38219;
+  --crimson: #9b2c2c;
+
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-lg: 6px;
+  --radius-full: 999px;
+
+  --lift: 0 1px 2px rgba(14, 26, 43, 0.08);
+  --shadow-1: 0 1px 0 rgba(14, 26, 43, 0.04), 0 1px 2px rgba(14, 26, 43, 0.06);
+  --shadow-2: 0 2px 4px rgba(14, 26, 43, 0.06), 0 8px 16px rgba(14, 26, 43, 0.06);
+  --shadow-3: 0 12px 32px rgba(14, 26, 43, 0.12);
+  --focus: 0 0 0 1px var(--primary), 0 0 0 4px var(--focus-halo);
+
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --well: #f4f5f8;
+  --text: var(--ink);
+  --text-muted: var(--slate);
+  --border: var(--hair);
+
+  --font-sans: 'Source Sans 3', 'Source Sans Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #0a111c;
+    --surface: #131f2e;
+    --well: #182536;
+    --ink: #e6ebf2;
+    --ink-700: #cfd6e0;
+    --ink-600: #b8c1ce;
+    --slate: #9ba5b5;
+    --subtle: #9ba5b5;
+    --hair: rgba(230, 235, 242, 0.14);
+    --hair-soft: rgba(230, 235, 242, 0.09);
+    --hair-strong: rgba(230, 235, 242, 0.24);
+    --link: #6096d0;
+    --primary-soft: #1a2a40;
+    --on-primary-soft: #b9d0ea;
+    --focus-halo: rgba(96, 150, 208, 0.35);
+    --brand-soft: #1c3a30;
+    --brand-dark: #a5d6b9;
+    --success-fill: #163426;
+    --success-border: #2b5a40;
+    --success-text: #a5d6b9;
+    --warning-fill: #352c0f;
+    --warning-border: #5e4e1c;
+    --warning-text: #e5d696;
+    --danger-fill: #3a1a1a;
+    --danger-border: #6a2e2e;
+    --danger-text: #e4b9b9;
+    --info-fill: #172b45;
+    --info-border: #2f4f78;
+    --info-text: #a9c5ea;
+    --lift: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-1: 0 1px 0 rgba(0, 0, 0, 0.2), 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-2: 0 2px 4px rgba(0, 0, 0, 0.3), 0 8px 16px rgba(0, 0, 0, 0.3);
+    --shadow-3: 0 12px 32px rgba(0, 0, 0, 0.45);
+    --focus: 0 0 0 1px #6096d0, 0 0 0 4px var(--focus-halo);
+  }
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+a {
+  color: var(--link);
+}
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: var(--text);
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2.125rem, 4.6vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: clamp(1.75rem, 3.2vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+h3 {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+h4 {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+p {
+  margin: 0;
+}
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+button {
+  font: inherit;
+  color: inherit;
+}
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: var(--radius);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 100;
+  padding: 12px 16px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+}
+.skip-link:focus {
+  top: calc(env(safe-area-inset-top, 0px) + 8px);
+}
+
+/* ---------- Layout ---------- */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: clamp(1rem, 4vw, 4rem);
+}
+.section {
+  padding-block: 64px;
+}
+.section-alt {
+  padding-block: 32px;
+}
+.well {
+  background: var(--well);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 4vw, 48px);
+}
+.section-head {
+  max-width: 46rem;
+  margin-bottom: 32px;
+}
+.section-lede {
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: 1.0625rem;
+  max-width: 40em;
+}
+.section-head .section-lede + .section-lede {
+  margin-top: 12px;
+}
+.num,
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: var(--lift);
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+.btn:focus-visible {
+  box-shadow: var(--focus);
+}
+.btn-lg {
+  height: 48px;
+  padding: 0 20px;
+  font-size: 16px;
+}
+.btn-block {
+  display: flex;
+  width: 100%;
+}
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: var(--lift), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+.btn-primary:active {
+  background: var(--primary-pressed);
+}
+.btn-secondary {
+  background: var(--primary-soft);
+  color: var(--on-primary-soft);
+}
+.btn-secondary:hover {
+  background: var(--focus-halo);
+}
+.btn-confirm {
+  background: var(--brand-soft);
+  color: var(--brand-dark);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--ink-600);
+  box-shadow: none;
+}
+.btn-ghost:hover {
+  background: var(--well);
+}
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: default;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--hair);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 64px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: var(--text);
+  text-decoration: none;
+}
+.brand-name {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.brand-mark {
+  width: 26px;
+  height: 26px;
+}
+.brand-mark-dark {
+  display: none;
+}
+@media (prefers-color-scheme: dark) {
+  .brand-mark-light {
+    display: none;
+  }
+  .brand-mark-dark {
+    display: block;
+  }
+}
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 24px;
+  margin-left: 16px;
+}
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: inset 0 -2px 0 transparent;
+}
+.nav-links a:hover,
+.nav-links a[aria-current='page'] {
+  box-shadow: inset 0 -2px 0 var(--primary);
+}
+.nav-links a:focus-visible {
+  box-shadow: var(--focus);
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+.nav-login {
+  display: none;
+}
+@media (min-width: 560px) {
+  .nav-login {
+    display: inline-flex;
+  }
+}
+@media (min-width: 820px) {
+  .nav-links {
+    display: flex;
+  }
+}
+@media (max-width: 399px) {
+  .site-header .brand-name {
+    display: none;
+  }
+}
+
+/* ---------- Breadcrumbs ---------- */
+.crumbs {
+  padding-top: 16px;
+  font-size: 15px;
+  color: var(--text-muted);
+}
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 8px;
+}
+.crumbs li {
+  display: inline-flex;
+  align-items: center;
+}
+.crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-block: -12px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.crumbs a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+.crumbs li[aria-current='page'] {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.crumbs-sep {
+  color: var(--text-muted);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding-block: 48px 64px;
+}
+@media (min-width: 900px) {
+  .hero {
+    padding-block: 96px;
+  }
+  .crumbs + .hero {
+    padding-top: 48px;
+  }
+}
+.hero-grid {
+  display: grid;
+  gap: 48px;
+  align-items: center;
+}
+@media (min-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
+  }
+}
+.hero h1 {
+  max-width: 18ch;
+}
+.lede {
+  margin-top: 24px;
+  color: var(--text-muted);
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  max-width: 34em;
+}
+.facts {
+  display: grid;
+  margin-top: 32px;
+  border-top: 1px solid var(--hair-strong);
+}
+.facts > div {
+  padding-block: 12px;
+}
+.facts > div + div {
+  border-top: 1px solid var(--hair-soft);
+}
+.facts dt {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+.facts dd {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+}
+.facts .fact-note {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+@media (min-width: 900px) {
+  .facts {
+    grid-template-columns: repeat(3, auto);
+    justify-content: start;
+    column-gap: 40px;
+  }
+  .facts > div {
+    padding-block: 16px 0;
+  }
+  .facts > div + div {
+    border-top: 0;
+  }
+}
+.trust-points {
+  display: grid;
+  gap: 8px;
+  margin-top: 24px;
+  color: var(--text);
+}
+.trust-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.trust-points svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--brand);
+}
+.hero-visual {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: 360px;
+}
+.phone {
+  display: block;
+  filter: drop-shadow(0 12px 32px rgba(14, 26, 43, 0.12));
+}
+.phone img {
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 480px) {
+  .hero .cta-row .btn {
+    width: 100%;
+  }
+  .hero-visual {
+    max-width: 300px;
+  }
+}
+
+/* ---------- Hero card ---------- */
+.hero-card {
+  position: absolute;
+  left: -8%;
+  bottom: 8%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 260px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+@media (min-width: 900px) {
+  .hero-card {
+    top: -28px;
+    right: -18%;
+    bottom: auto;
+    left: auto;
+  }
+}
+.hero-card-icon {
+  flex: 0 0 auto;
+  color: var(--brand);
+}
+.hero-card-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+.hero-card-sub {
+  color: var(--text-muted);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+@media (max-width: 899px) {
+  .hero-card {
+    position: static;
+    margin: 16px auto 0;
+    max-width: 340px;
+  }
+}
+
+/* ---------- Strip ---------- */
+.strip-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 32px;
+  padding-block: 16px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.strip-text {
+  font-weight: 600;
+  color: var(--text);
+}
+.strip-icons {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 24px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.strip-icons li {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.strip-icons svg {
+  display: none;
+}
+.strip-icons a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+}
+.strip-icons a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+/* ---------- Features (definition list) ---------- */
+.features {
+  display: grid;
+  column-gap: 48px;
+  border-top: 1px solid var(--hair-strong);
+}
+@media (min-width: 860px) {
+  .features {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 13em) 1fr;
+  gap: 4px 24px;
+  padding-block: 16px;
+  border-bottom: 1px solid var(--hair);
+}
+.feature dt {
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+}
+.feature dd {
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.55;
+}
+@media (min-width: 860px) and (max-width: 1100px) {
+  .feature {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .feature {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Steps (table) ---------- */
+.table-wrap {
+  overflow-x: auto;
+}
+.steps {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  text-align: left;
+}
+.steps th,
+.steps td {
+  padding: 14px 16px 14px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+}
+.steps thead th {
+  padding-block: 8px;
+  border-bottom-color: var(--hair-strong);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+.steps .step-n {
+  width: 3ch;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.steps tbody th {
+  width: 26%;
+  font-weight: 600;
+  color: var(--text);
+}
+.steps tbody td {
+  color: var(--text-muted);
+}
+.steps .step-where {
+  width: 24%;
+  padding-right: 0;
+}
+
+/* ---------- Why / quote ---------- */
+.why-grid {
+  display: grid;
+  gap: 40px;
+}
+@media (min-width: 760px) {
+  .why-grid:has(.quote) {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: start;
+  }
+}
+.why-copy {
+  max-width: 46rem;
+}
+.why-copy .section-lede {
+  margin-top: 16px;
+}
+.why-list {
+  display: grid;
+  margin-top: 24px;
+  border-top: 1px solid var(--hair-strong);
+  color: var(--text-muted);
+  max-width: 68ch;
+}
+.why-list li {
+  padding-block: 12px;
+  border-bottom: 1px solid var(--hair);
+}
+.why-list strong {
+  color: var(--text);
+  font-weight: 600;
+}
+.why-list a,
+.prose a {
+  color: var(--link);
+  text-underline-offset: 2px;
+}
+.quote {
+  margin: 0;
+  padding: 40px;
+  background: var(--well);
+  border-radius: var(--radius-lg);
+}
+.quote blockquote {
+  margin: 0;
+  max-width: 34em;
+  color: var(--text);
+  font-size: clamp(1.25rem, 2.3vw, 1.625rem);
+  line-height: 1.4;
+}
+.quote figcaption {
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.quote figcaption strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ---------- Screenshot carousel ---------- */
+.device-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.device-toggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--primary-soft);
+  color: var(--on-primary-soft);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--lift);
+}
+.device-toggle button.is-active {
+  background: var(--primary);
+  color: #fff;
+}
+.device-toggle button:focus-visible {
+  box-shadow: var(--focus);
+}
+.carousel {
+  position: relative;
+}
+.shots-grid {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-bottom: 8px;
+}
+.shots-grid::-webkit-scrollbar {
+  display: none;
+}
+.shots-grid[data-device='mobile'] {
+  grid-auto-columns: calc((100% - 48px) / 3);
+}
+.shots-grid[data-device='tablet'] {
+  grid-auto-columns: calc((100% - 24px) / 2);
+}
+.shots-grid[data-device='desktop'] {
+  grid-auto-columns: 100%;
+}
+@media (max-width: 860px) {
+  .shots-grid[data-device='mobile'] {
+    grid-auto-columns: calc((100% - 24px) / 2);
+  }
+  .shots-grid[data-device='tablet'] {
+    grid-auto-columns: 100%;
+  }
+}
+@media (max-width: 560px) {
+  .shots-grid[data-device='mobile'] {
+    grid-auto-columns: 80%;
+  }
+}
+.shot {
+  scroll-snap-align: start;
+  min-width: 0;
+}
+.shot-img {
+  display: block;
+}
+.shots-grid[data-device='mobile'] .shot-img {
+  max-width: 300px;
+  margin-inline: auto;
+}
+.shot-img img {
+  width: 100%;
+  height: auto;
+}
+.shot-caption {
+  margin-top: 16px;
+}
+.shot-caption h3 {
+  font-size: 17px;
+}
+.shot-caption p {
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.carousel-arrow {
+  position: absolute;
+  top: 40%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  box-shadow: var(--shadow-2);
+}
+.carousel-arrow svg {
+  width: 20px;
+  height: 20px;
+}
+.carousel-arrow:hover:not(:disabled) {
+  background: var(--well);
+}
+.carousel-arrow:focus-visible {
+  box-shadow: var(--focus);
+  border-radius: var(--radius-full);
+}
+.carousel-arrow:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.carousel-prev {
+  left: -12px;
+}
+.carousel-next {
+  right: -12px;
+}
+
+/* ---------- Report pages ---------- */
+.report-pages {
+  display: grid;
+  gap: 24px;
+  justify-items: center;
+}
+@media (min-width: 760px) {
+  .report-pages {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+  }
+}
+.report-page {
+  width: 100%;
+  max-width: 420px;
+}
+.report-page picture {
+  display: block;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #fff;
+}
+.report-page img {
+  width: 100%;
+  height: auto;
+}
+.report-page-caption {
+  margin-top: 12px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.report-page-caption strong {
+  display: block;
+  color: var(--text);
+  font-weight: 600;
+}
+.report-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+  margin-top: 32px;
+}
+.report-cta-note {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* ---------- Pricing ---------- */
+.plan {
+  display: grid;
+  gap: 32px;
+  padding: 32px;
+  background: var(--surface);
+  border: 1px solid var(--hair);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1);
+}
+@media (min-width: 760px) {
+  .plan {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+}
+@media (max-width: 480px) {
+  .plan {
+    padding: 24px;
+  }
+}
+.plan-name {
+  font-size: 1.1875rem;
+}
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 16px;
+}
+.plan-amount {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.plan-unit {
+  color: var(--text-muted);
+  font-size: 17px;
+}
+.plan-vat {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.plan .btn {
+  margin-top: 24px;
+}
+.plan-promise {
+  margin-top: 24px;
+  padding: 16px;
+  background: var(--well);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.plan-promise strong {
+  color: var(--text);
+  font-weight: 600;
+}
+.plan-list {
+  border-top: 1px solid var(--hair-strong);
+}
+.plan-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 10px;
+  border-bottom: 1px solid var(--hair);
+}
+.plan-list .incl {
+  flex: 0 0 auto;
+  color: var(--success-text);
+  font-weight: 600;
+}
+
+/* ---------- FAQ ---------- */
+.faq-list {
+  max-width: 52rem;
+  border-top: 1px solid var(--hair-strong);
+}
+.faq-item {
+  border-bottom: 1px solid var(--hair);
+}
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 44px;
+  padding-block: 14px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-chev {
+  flex: 0 0 auto;
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
+}
+.faq-item[open] .faq-chev {
+  transform: rotate(180deg);
+}
+.faq-item p {
+  max-width: 70ch;
+  padding-bottom: 16px;
+  font-size: 17px;
+  line-height: 1.65;
+}
+.faq-item p a {
+  color: var(--link);
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  padding-block: 32px 64px;
+}
+.cta-inner > * {
+  max-width: 40rem;
+}
+.cta-inner p {
+  margin-top: 12px;
+  color: var(--text-muted);
+}
+.cta-inner .cta-row {
+  margin-top: 24px;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--hair);
+  background: var(--bg);
+}
+.footer-grid {
+  display: grid;
+  gap: 32px;
+  padding-block: 48px 32px;
+}
+@media (min-width: 680px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  }
+}
+.site-footer .brand-mark {
+  width: 24px;
+  height: 24px;
+}
+.footer-tag {
+  margin-top: 12px;
+  max-width: 30ch;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.footer-org {
+  margin-top: 16px;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+.footer-org .cvr {
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+.footer-org a {
+  color: var(--text-muted);
+}
+.footer-col {
+  display: grid;
+  align-content: start;
+}
+.footer-col h3 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.footer-col a {
+  display: flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+  color: var(--text-muted);
+  font-size: 15px;
+  text-decoration: none;
+}
+.footer-col a:hover,
+.footer-bottom a:hover,
+.footer-org a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 24px;
+  padding-block: 16px 32px;
+  border-top: 1px solid var(--hair-soft);
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.footer-bottom > span {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 16px;
+}
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+/* ---------- Motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.001ms !important;
+    animation-duration: 0.001ms !important;
+  }
+}
+
+/* ---------- guide-note ---------- */
+.guide-note {
+  margin-top: 24px;
+  max-width: 68ch;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.guide-note a {
+  color: var(--link);
+}
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://billederapport.dk/#organization",
+          "name": "Billederapport",
+          "url": "https://billederapport.dk/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://billederapport.dk/assets/logo/logo-color.svg",
+            "width": 512,
+            "height": 512
+          },
+          "image": "https://billederapport.dk/assets/og/og-card.png",
+          "description": "Dansk-udviklet mobil app til fotorapporter, inspektioner og skadesdokumentation. GDPR-venlig og hostet i EU.",
+          "areaServed": {
+            "@type": "Country",
+            "name": "DK"
+          },
+          "legalName": "12F ApS",
+          "vatID": "DK45362957",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Adjudantvænget 12",
+            "postalCode": "3520",
+            "addressLocality": "Farum",
+            "addressCountry": "DK"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "support@billederapport.dk",
+            "availableLanguage": "da"
+          },
+          "sameAs": []
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://billederapport.dk/#website",
+          "url": "https://billederapport.dk/",
+          "name": "Billederapport",
+          "inLanguage": "da-DK",
+          "publisher": {
+            "@id": "https://billederapport.dk/#organization"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://billederapport.dk/#app",
+          "name": "Billederapport",
+          "operatingSystem": "Web, iOS, Android (PWA)",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "FieldServiceManagement",
+          "url": "https://app.billederapport.dk",
+          "downloadUrl": "https://app.billederapport.dk",
+          "softwareVersion": "1.0",
+          "inLanguage": "da-DK",
+          "publisher": {
+            "@id": "https://billederapport.dk/#organization"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "199",
+            "priceCurrency": "DKK",
+            "category": "subscription",
+            "availability": "https://schema.org/InStock",
+            "url": "https://app.billederapport.dk/signup",
+            "eligibleRegion": {
+              "@type": "Country",
+              "name": "DK"
+            }
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://billederapport.dk/skadedyr-rapport-app/#webpage",
+          "url": "https://billederapport.dk/skadedyr-rapport-app/",
+          "name": "Skadedyrsrapport-app til skadedyrsfirmaer",
+          "description": "App til skadedyrsbekæmpelse: lav servicerapporten på telefonen med billeder, status og jeres egne punkter, og send den som PDF til kunden. Prøv gratis i 14 dage.",
+          "inLanguage": "da-DK",
+          "isPartOf": {
+            "@id": "https://billederapport.dk/#website"
+          },
+          "about": {
+            "@id": "https://billederapport.dk/#app"
+          },
+          "primaryImageOfPage": "https://billederapport.dk/assets/og/og-skadedyr-rapport-app.png",
+          "breadcrumb": {
+            "@id": "https://billederapport.dk/skadedyr-rapport-app/#breadcrumb"
+          },
+          "datePublished": "2026-12-24",
+          "dateModified": "2026-12-24"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://billederapport.dk/skadedyr-rapport-app/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Forside",
+              "item": "https://billederapport.dk/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Skadedyrsrapport",
+              "item": "https://billederapport.dk/skadedyr-rapport-app/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://billederapport.dk/skadedyr-rapport-app/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Hvad skal en skadedyrsrapport indeholde?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Kunde, adresse og dato, hvem der udførte besøget, hvilke skadedyr der er set tegn på og hvor, hvad der er gjort, og hvad kunden selv skal gøre. Tag billeder af fund og adgangsveje, og skriv, hvornår I kommer igen. I Billederapport bliver hvert punkt en overskrift i PDF'en med beskrivelse, billeder og eventuel status."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Er der en færdig skabelon til skadedyrsbekæmpelse?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Der er en færdig skabelon til servicekontrol af rottespærrer. Vælg Skadedyr som fag, når du opretter firmaet, så starter din første rapport med den. Til rotter og mus, insekter, stationer og sikring laver I jeres egne skabeloner med de punkter, I bruger i dag. Mangler du en bestemt skabelon, så skriv til os. Vi hjælper gerne."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan vi bruge appen til både skadedyr og rottespærrer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Lav én skabelon til hver type besøg, og vælg den rigtige, når du opretter rapporten. Kunden kan have rapporter fra både gnaverbesøg og kontrol af rottespærren. Prisen er den samme."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan rapporten sendes til både boligforening og administrator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. På en firmakunde kan du tilføje ekstra modtagere. De får den samme rapport i samme afsendelse som kunden, hver gang du sender."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan vi se, hvad der blev fundet ved sidste besøg?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Åbn kunden i appen, så ligger de tidligere rapporter der. Du kan se beskrivelser, billeder og status, også når det var en kollega, der tog det sidste besøg."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Erstatter rapporten vores indberetninger og andre registreringer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nej. Billederapport laver rapporten til jeres kunde. Appen sender ikke noget videre til kommunen eller andre myndigheder, og den fører ikke regnskab over bekæmpelsesmidler. Det gør I på samme måde som i dag."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Skal teknikerne installere noget?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nej. Billederapport åbner i browseren på iPhone, Android, tablet og computer og kan lægges på hjemmeskærmen som en app. En administrator inviterer kollegerne, og alle i firmaet bruger de samme skabeloner."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvad koster det?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "199 kr. om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du kan prøve gratis i 14 dage uden kort. Der er ingen binding."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Spring til indhold</a>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/" aria-label="Billederapport — forside">
+          <img
+            src="/assets/logo/logo-color.svg"
+            alt=""
+            width="26"
+            height="26"
+            class="brand-mark brand-mark-light"
+          />
+          <img
+            src="/assets/logo/logo-dark.svg"
+            alt=""
+            width="26"
+            height="26"
+            class="brand-mark brand-mark-dark"
+          />
+          <span class="brand-name">Billederapport</span>
+        </a>
+
+        <nav aria-label="Hovedmenu" class="nav-links">
+          <a href="#features">Funktioner</a>
+          <a href="#how">Sådan virker det</a>
+          <a href="#pricing">Pris</a>
+          <a href="#faq">Spørgsmål</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="btn btn-ghost nav-login" href="https://app.billederapport.dk/login">Log ind</a>
+          <a class="btn btn-primary" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="nav">Prøv gratis</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <nav class="container crumbs" aria-label="Brødkrummer">
+        <ol>
+          <li><a href="/">Forside</a></li>
+          <li class="crumbs-sep" aria-hidden="true">/</li>
+          <li aria-current="page">Skadedyrsrapport</li>
+        </ol>
+      </nav>
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>
+              Skadedyrsrapporten er sendt, før du kører fra kunden.
+            </h1>
+            <p class="lede">
+              Billederapport er en app til skadedyrsfirmaer. Tag billeder af
+              fund og adgangsveje, udfyld jeres egne punkter på telefonen, og
+              send servicerapporten som PDF med jeres logo.
+            </p>
+
+            <div class="cta-row">
+              <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="hero">
+                Prøv gratis i 14 dage
+              </a>
+              <a class="btn btn-secondary btn-lg" href="#rapport" data-umami-event="report-preview-click" data-umami-event-placement="hero">
+                Se eksempel-rapporten
+              </a>
+            </div>
+            <dl class="facts">
+              <div><dt>Pris</dt><dd>199 kr pr. måned <span class="fact-note">ekskl. moms</span></dd></div>
+              <div><dt>Brugere</dt><dd>Ubegrænset</dd></div>
+              <div><dt>Prøveperiode</dt><dd>14 dage, intet kort</dd></div>
+            </dl>
+
+            <ul class="trust-points" aria-label="Fordele">
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+                Egne skabeloner til gnavere, insekter og stationer
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+                Pile og cirkler på billederne, så fundet er let at se
+              </li>
+              <li>
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+                PDF til kunde og administrator i samme afsendelse
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <picture class="phone">
+              <source type="image/avif" srcset="/assets/screenshots/trade-rottespaerre-360.avif 360w, /assets/screenshots/trade-rottespaerre-720.avif 720w" sizes="(max-width: 480px) 300px, 360px" />
+              <source type="image/webp" srcset="/assets/screenshots/trade-rottespaerre-360.webp 360w, /assets/screenshots/trade-rottespaerre-720.webp 720w" sizes="(max-width: 480px) 300px, 360px" />
+              <img
+                src="/assets/screenshots/trade-rottespaerre-720.webp"
+                alt="Billederapport på en iPhone: en servicerapport for en rottespærre. Punktet “Rottespærre i brønd” er markeret som mindre, med beskrivelse og foto af rottespærren i kloakbrønden."
+                width="720"
+                height="1472"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </picture>
+
+            <div class="hero-card" aria-hidden="true">
+              <div class="hero-card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                  <path
+                    d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M14 3v5h5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="hero-card-title">PDF sendt til kunden</div>
+                <div class="hero-card-sub">med jeres logo og billeder</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STRIP / SOCIAL PROOF -->
+      <section class="strip" aria-label="Bruges til">
+        <div class="container strip-inner">
+          <span class="strip-text">Til alle besøg hos kunden</span>
+          <ul class="strip-icons">
+            <li>Rotter</li>
+            <li>Mus</li>
+            <li>Insekter</li>
+            <li>Stationer</li>
+            <li>Sikring</li>
+            <li><a href="/rottespaerre-servicerapport/" aria-label="Servicerapport til rottespærrer">Rottespærrer</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section id="features" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Kunden skal kunne se, hvad du fandt.</h2>
+              <p class="section-lede">
+                Et hul under facaden er svært at forklare i en sms. Vis det på et billede, sæt en pil, og skriv, hvad der skal ske.
+              </p>
+            </div>
+
+            <dl class="features">
+              <div class="feature">
+                <dt>Skabelon til hvert besøg</dt>
+                <dd>Lav faste punkter til gnavere, insekter, stationer og sikring. Alle teknikere bruger de samme skabeloner.</dd>
+              </div>
+              <div class="feature">
+                <dt>Billeder med pil og cirkel</dt>
+                <dd>Tag billedet i appen, eller hent det fra telefonen. Sæt en pil ved gnavet eller en cirkel om hullet.</dd>
+              </div>
+              <div class="feature">
+                <dt>Status på hvert fund</dt>
+                <dd>Vælg Kritisk, Alvorlig, Mindre eller Undersøg. Kunden ser i rapporten, hvad der haster.</dd>
+              </div>
+              <div class="feature">
+                <dt>PDF med jeres logo</dt>
+                <dd>Kunden får rapporten på mail med jeres logo, kontaktoplysninger og navnet på den, der udførte besøget.</dd>
+              </div>
+              <div class="feature">
+                <dt>Tidligere rapporter på kunden</dt>
+                <dd>Åbn kunden før næste besøg, og se billeder og beskrivelser fra sidst.</dd>
+              </div>
+              <div class="feature">
+                <dt>Data i EU</dt>
+                <dd>Kundedata og billeder ligger i EU. Databehandleraftalen er med, og I kan altid eksportere jeres data.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Sådan laver du rapporten på telefonen.</h2>
+          </div>
+
+          <div class="table-wrap">
+            <table class="steps">
+              <thead>
+                <tr><th scope="col"><span class="sr-only">Nr.</span></th><th scope="col">Trin</th><th scope="col">Hvad der sker</th><th scope="col">Hvor</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="step-n">1</td>
+                  <th scope="row">Vælg kunde og skabelon</th>
+                  <td>Find kunden, eller opret en ny. Vælg skabelonen til besøget, fx gnavere eller kontrol af stationer.</td>
+                  <td class="step-where">I bilen</td>
+                </tr>
+                <tr>
+                  <td class="step-n">2</td>
+                  <th scope="row">Udfyld punkterne</th>
+                  <td>Skriv, hvad du ser, tag billeder, og sæt pile og cirkler. Vælg en status, hvis noget skal udbedres.</td>
+                  <td class="step-where">Hos kunden</td>
+                </tr>
+                <tr>
+                  <td class="step-n">3</td>
+                  <th scope="row">Afslut og send</th>
+                  <td>Tryk "Afslut rapport" og derefter "Send til kunde". Kunden får PDF'en på mail, og rapporten ligger på kunden i appen.</td>
+                  <td class="step-where">Før du kører</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISIT TYPES -->
+      <section id="besoeg" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Punkter til de besøg, I kører hver uge.</h2>
+              <p class="section-lede">
+                Brug forslagene her, når I laver jeres egne skabeloner. Ret dem til, så de passer til jeres måde at arbejde på.
+              </p>
+            </div>
+
+            <dl class="features">
+              <div class="feature">
+                <dt>Rotter og mus</dt>
+                <dd>Tegn på aktivitet som ekskrementer, gnav og gangveje. Adgangsveje ude og inde. Hvad der er gjort, og hvornår I kommer igen.</dd>
+              </div>
+              <div class="feature">
+                <dt>Insekter</dt>
+                <dd>Hvilket insekt, hvor det er fundet, og hvor udbredt det er. Behandlede rum, og hvad kunden skal gøre før og efter.</dd>
+              </div>
+              <div class="feature">
+                <dt>Kontrol af stationer</dt>
+                <dd>Stationens nummer og placering, aktivitet siden sidst, skader på stationen, og hvad der er skiftet eller flyttet.</dd>
+              </div>
+              <div class="feature">
+                <dt>Sikring</dt>
+                <dd>Huller, utætte riste, døre og rørgennemføringer. Et billede før og et efter, når hullet er lukket.</dd>
+              </div>
+              <div class="feature">
+                <dt>Rottespærrer</dt>
+                <dd>Rensning, funktionstest, skader og skiltning. Se <a href="/rottespaerre-servicerapport/">servicerapport til rottespærrer</a>.</dd>
+              </div>
+              <div class="feature">
+                <dt>Opfølgning</dt>
+                <dd>Hvad der er ændret siden sidste besøg, hvilke punkter der er løst, og hvad der stadig mangler.</dd>
+              </div>
+            </dl>
+
+            <p class="guide-note">
+              Skabelonen til servicekontrol af rottespærrer ligger klar i appen. De andre laver I selv under Indstillinger, og I kan markere de punkter, hvor der skal være et foto.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- GOOD REPORT -->
+      <section id="god-rapport" class="section">
+        <div class="container">
+          <div class="why-copy" style="max-width: 760px;">
+            <h2>Det skal stå i en god skadedyrsrapport.</h2>
+            <p class="section-lede">
+              Kunden var måske ikke hjemme, og næste gang er det måske en anden
+              tekniker, der kører. Rapporten skal kunne forstås af dem begge.
+            </p>
+
+            <ul class="why-list">
+              <li>
+                <strong>Hvor og hvornår.</strong> Kunde, adresse, dato og navnet
+                på den, der udførte besøget.
+              </li>
+              <li>
+                <strong>Hvad du fandt.</strong> Skriv, hvilket skadedyr der er
+                tegn på, og præcis hvor: "Museekskrementer bag køleskabet"
+                siger mere end "aktivitet i køkken".
+              </li>
+              <li>
+                <strong>Billeder af fund og adgangsveje.</strong> Tag ét billede
+                på afstand og ét tæt på, så stedet kan findes igen.
+              </li>
+              <li>
+                <strong>Hvad du gjorde.</strong> Beskriv behandling, opsætning
+                og lukning af huller, så det kan ses, hvad kunden har betalt
+                for.
+              </li>
+              <li>
+                <strong>Hvad kunden skal gøre.</strong> Skriv det som en konkret
+                opgave: skift risten ved kælderskakten, hold porten lukket, ryd
+                op langs muren.
+              </li>
+              <li>
+                <strong>Næste skridt.</strong> Hvornår I kommer igen, og hvad I
+                ser efter.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- REPORT PDF SHOWCASE -->
+      <section id="rapport" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Sådan ser rapporten ud hos kunden.</h2>
+              <p class="section-lede">
+                Eksemplet er en servicekontrol af en rottespærre, lavet i appen med opdigtede kundeoplysninger. Jeres egne skabeloner giver en PDF med samme opbygning.
+              </p>
+            </div>
+
+            <ul class="report-pages" role="list">
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp"
+                    alt="Forside af eksempel-rapport: Rottespærre – servicekontrol Søkrogvej 7, med firmalogo, kundeinfo og resumé."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Forside</strong>
+                  Logo, kunde, resumé.
+                </p>
+              </li>
+
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp"
+                    alt="Indvendig side fra rapporten: tjekpunkter med annoterede billeder, svar og et alvorsbadge."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Punkter med billeder</strong>
+                  Foto, svar og alvor pr. punkt.
+                </p>
+              </li>
+
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp"
+                    alt="Side med funktionstest af rottespærren: svar og foto af den rensede brønd."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Funktionstest</strong>
+                  Resultatet dokumenteret med foto.
+                </p>
+              </li>
+            </ul>
+
+            <div class="report-cta">
+              <a
+                class="btn btn-primary btn-lg"
+                href="/assets/report/Rottespaerre_servicekontrol_Sokrogvej_7.pdf"
+                target="_blank"
+                rel="noopener"
+                data-umami-event="report-pdf-download"
+              >
+                Hent eksempel-rapport
+              </a>
+              <p class="report-cta-note">PDF · 3 sider · 2,6 MB</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- APP SCREENSHOTS -->
+      <section id="skaermbilleder" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Tre skærme fra appen.</h2>
+          </div>
+
+          <ul class="shots-grid" data-device="mobile" role="list">
+            <li class="shot">
+              <picture class="shot-img">
+                <source type="image/avif" srcset="/assets/screenshots/report-create-500.avif" />
+                <source type="image/webp" srcset="/assets/screenshots/report-create-500.webp" />
+                <img
+                  src="/assets/screenshots/report-create-500.webp"
+                  alt="Skærmbillede: Opret ny rapport med valg af eksisterende eller ny kunde og en titel."
+                  width="500" height="1022"
+                  loading="lazy" decoding="async"
+                />
+              </picture>
+              <div class="shot-caption">
+                <h3>Ny rapport</h3>
+                <p>Vælg kunden, og giv rapporten en titel, fx adressen.</p>
+              </div>
+            </li>
+            <li class="shot">
+              <picture class="shot-img">
+                <source type="image/avif" srcset="/assets/screenshots/customer-detail-500.avif" />
+                <source type="image/webp" srcset="/assets/screenshots/customer-detail-500.webp" />
+                <img
+                  src="/assets/screenshots/customer-detail-500.webp"
+                  alt="Skærmbillede: Kundekort for Mette Holm Pedersen med navn, mail, telefon og adresse."
+                  width="500" height="1022"
+                  loading="lazy" decoding="async"
+                />
+              </picture>
+              <div class="shot-caption">
+                <h3>Kunden</h3>
+                <p>Kontaktoplysninger og tidligere rapporter samme sted.</p>
+              </div>
+            </li>
+            <li class="shot">
+              <picture class="shot-img">
+                <source type="image/avif" srcset="/assets/screenshots/report-send-500.avif" />
+                <source type="image/webp" srcset="/assets/screenshots/report-send-500.webp" />
+                <img
+                  src="/assets/screenshots/report-send-500.webp"
+                  alt="Skærmbillede: Dialog der spørger, om rapporten skal sendes til kundens mail."
+                  width="500" height="1022"
+                  loading="lazy" decoding="async"
+                />
+              </picture>
+              <div class="shot-caption">
+                <h3>Send til kunden</h3>
+                <p>Bekræft mailadressen, og send PDF'en.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section id="pricing" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Én pris. Alt inkluderet.</h2>
+              <p class="section-lede">
+                Prisen er den samme, uanset hvor mange teknikere I er, og hvor
+                mange rapporter I sender.
+              </p>
+            </div>
+
+            <article class="plan">
+              <div class="plan-main">
+                <h3 class="plan-name">Billederapport for hele firmaet</h3>
+                <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
+                <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
+                <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Prøv gratis i 14 dage</a>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+              </div>
+              <ul class="plan-list" aria-label="Inkluderet">
+                  <li><span>Rapporter</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Brugere</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Egne skabeloner</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Jeres logo på rapporten</span><span class="incl">Inkluderet</span></li>
+                  <li><span>PDF til kunde og administrator</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Spørgsmål fra skadedyrsfirmaer.</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad skal en skadedyrsrapport indeholde?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Kunde, adresse og dato, hvem der udførte besøget, hvilke skadedyr der er set tegn på og hvor, hvad der er gjort, og hvad kunden selv skal gøre. Tag billeder af fund og adgangsveje, og skriv, hvornår I kommer igen. I Billederapport bliver hvert punkt en overskrift i PDF'en med beskrivelse, billeder og eventuel status.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Er der en færdig skabelon til skadedyrsbekæmpelse?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Der er en færdig skabelon til servicekontrol af rottespærrer. Vælg Skadedyr som fag, når du opretter firmaet, så starter din første rapport med den. Til rotter og mus, insekter, stationer og sikring laver I jeres egne skabeloner med de punkter, I bruger i dag. Mangler du en bestemt skabelon, så skriv til os. Vi hjælper gerne.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan vi bruge appen til både skadedyr og rottespærrer?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja. Lav én skabelon til hver type besøg, og vælg den rigtige, når du opretter rapporten. Kunden kan have rapporter fra både gnaverbesøg og <a href="/rottespaerre-servicerapport/">kontrol af rottespærren</a>. Prisen er den samme.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan rapporten sendes til både boligforening og administrator?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja. På en firmakunde kan du tilføje ekstra modtagere. De får den samme rapport i samme afsendelse som kunden, hver gang du sender.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan vi se, hvad der blev fundet ved sidste besøg?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja. Åbn kunden i appen, så ligger de tidligere rapporter der. Du kan se beskrivelser, billeder og status, også når det var en kollega, der tog det sidste besøg.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Erstatter rapporten vores indberetninger og andre registreringer?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Nej. Billederapport laver rapporten til jeres kunde. Appen sender ikke noget videre til kommunen eller andre myndigheder, og den fører ikke regnskab over bekæmpelsesmidler. Det gør I på samme måde som i dag.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Skal teknikerne installere noget?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Nej. Billederapport åbner i browseren på iPhone, Android, tablet og computer og kan lægges på hjemmeskærmen som en app. En administrator inviterer kollegerne, og alle i firmaet bruger de samme skabeloner.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad koster det?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                199 kr. om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du kan prøve gratis i 14 dage uden kort. Der er ingen binding.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta">
+        <div class="container">
+          <div class="well cta-inner">
+            <h2>Send din første rapport til dig selv.</h2>
+            <p>
+              Opret firmaet, vælg Skadedyr som fag, og følg guiden. Så ser du
+              præcis, hvad jeres kunder får i indbakken. Prøven er gratis i 14
+              dage, uden kort.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="cta-bottom">
+                Opret konto gratis
+              </a>
+              <a class="btn btn-secondary btn-lg" href="https://app.billederapport.dk" target="_blank" rel="noopener" data-umami-event="open-app-click" data-umami-event-placement="cta-bottom">
+                Åbn app.billederapport.dk
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="Billederapport">
+            <img
+              src="/assets/logo/logo-color.svg"
+              alt=""
+              width="24"
+              height="24"
+              class="brand-mark brand-mark-light"
+            />
+            <img
+              src="/assets/logo/logo-dark.svg"
+              alt=""
+              width="24"
+              height="24"
+              class="brand-mark brand-mark-dark"
+            />
+            <span class="brand-name">Billederapport</span>
+          </a>
+          <p class="footer-tag">
+            Fotorapporter direkte på telefonen, sendt til kunden som PDF.
+          </p>
+          <p class="footer-org">
+            12F ApS, CVR <span class="cvr">45362957</span><br />
+            Adjudantvænget 12, 3520 Farum<br />
+            <a href="mailto:support@billederapport.dk">support@billederapport.dk</a>
+          </p>
+        </div>
+
+        <nav class="footer-col" aria-label="App">
+          <h3>App</h3>
+          <a href="https://app.billederapport.dk" target="_blank" rel="noopener" data-umami-event="open-app-click" data-umami-event-placement="footer">Åbn app</a>
+          <a href="https://app.billederapport.dk/login">Log ind</a>
+          <a href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="footer">Opret konto</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Produkt">
+          <h3>Produkt</h3>
+          <a href="/">Forside</a>
+          <a href="#features">Funktioner</a>
+          <a href="#how">Sådan virker det</a>
+          <a href="#pricing">Pris</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Løsninger">
+          <h3>Løsninger</h3>
+          <a href="/servicerapport-app/">Servicerapport-app</a>
+          <a href="/ks-dokumentation/">KS-dokumentation</a>
+          <a href="/fraflytningsrapport-app/">Fraflytningsrapport</a>
+          <a href="/afleveringsforretning-app/">Afleveringsforretning</a>
+          <a href="/skadesrapport-app/">Skadesrapport-app</a>
+          <a href="/byggetilsyn-app/">Byggetilsyn-app</a>
+          <a href="/inspektionsrapport-app/">Inspektionsrapport-app</a>
+          <a href="/loesninger/">Alle løsninger</a>
+        </nav>
+      </div>
+
+      <div class="container footer-bottom">
+        <span><span>© <span id="year">2026</span> Billederapport</span>
+          <span>Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F.dk</a></span></span>
+        <span>
+          <a href="/privatlivspolitik/">Privatlivspolitik</a>
+          <a href="/handelsbetingelser/">Handelsbetingelser</a>
+          <span>Hostet i EU. GDPR.</span>
+        </span>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // FAQ open tracking (Umami)
+      document.querySelectorAll('.faq-item').forEach(function (item) {
+        item.addEventListener('toggle', function () {
+          if (!item.open || !window.umami) return;
+          var q = item.querySelector('.faq-q');
+          window.umami.track('faq-open', { question: q ? q.textContent.trim() : '' });
+        });
+      });
+    </script>
+    <!-- Umami analytics: production-hostname guard — local dev (localhost/127.0.0.1/preview domains) never reports to the billederapport.dk production site. -->
+<script>
+(function(){var H="billederapport.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="39882bf2-3493-429b-bb09-25e00528822a";s.dataset.performance="true";d.head.appendChild(s);}})();
+</script>
+  </body>
+</html>
