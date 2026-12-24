@@ -32,7 +32,7 @@ import-screenshots:
 
 # Render the demo PDF report from the app repo into AVIF + WebP page previews
 # and copy the source PDF into assets/report/ for download. Thin wrapper
-# around scripts/import-report-pdf.sh — see that script for page selection
+# around scripts/import-report-pdf.py — see that script for page selection
 # and quality settings.
 #
 # Usage:
@@ -40,7 +40,7 @@ import-screenshots:
 #   make import-report-pdf APP_REPO=/path/to/app.billederapport.dk
 #   make import-report-pdf APP_REPORT_PDF=/custom/path/to.pdf
 import-report-pdf:
-	@APP_REPORT_PDF="$(APP_REPORT_PDF)" scripts/import-report-pdf.sh
+	@APP_REPORT_PDF="$(APP_REPORT_PDF)" uv run --script scripts/import-report-pdf.py
 
 # Local preview. Mirrors the command in CLAUDE.md so newcomers don't have to
 # dig it out of the docs.
