@@ -628,6 +628,43 @@ button {
   }
 }
 
+/* Part of the finished report in the first screen on phones and tablets */
+.hero-proof {
+  max-width: 440px;
+  margin: 24px 0 0;
+}
+.hero-proof img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: 0 13%;
+  background: #ffffff;
+  border: 1px solid var(--hair);
+  border-radius: var(--radius-sm);
+}
+.hero-proof figcaption {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+@media (max-width: 899px) {
+  .hero {
+    padding-top: 24px;
+  }
+  .hero .lede {
+    margin-top: 16px;
+  }
+  .hero .cta-row {
+    margin-top: 24px;
+  }
+}
+@media (min-width: 900px) {
+  .hero-proof {
+    display: none;
+  }
+}
+
 /* ---------- Mock phone (vertical pages) ---------- */
 .hero-visual:has(.phone-screen) {
   aspect-ratio: 9 / 17;
@@ -1557,7 +1594,7 @@ a.solution p {
           "browserRequirements": "Requires modern browser with JavaScript enabled and an internet connection.",
           "publisher": { "@id": "https://billederapport.dk/#organization" },
           "featureList": [
-            "Foto med annotering (cirkler, pile, tekst)",
+            "Foto med pile og cirkler",
             "Status på hvert punkt (Kritisk, Alvorlig, Mindre, Undersøg)",
             "Egne skabeloner med spørgsmål og tjeklister",
             "Før og efter-billeder",
@@ -1631,7 +1668,7 @@ a.solution p {
               "name": "Hvad sker der efter de 14 dages prøve?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ingenting automatisk. Vi beder ikke om et kort før prøven starter, så du bliver hverken trukket eller bundet til noget. Når de 14 dage er gået, vælger du selv om du vil oprette et abonnement og fortsætte — eller bare lukke kontoen."
+                "text": "Du bliver hverken trukket eller bundet til noget, for vi beder ikke om et kort, før prøven starter. Når de 14 dage er gået, vælger du selv, om du vil oprette et abonnement. Gør du ikke det, sletter vi rapporter, billeder og kunder tidligst 16 dage efter prøvens udløb, og vi skriver til dig på mail inden."
               }
             },
             {
@@ -1663,7 +1700,7 @@ a.solution p {
               "name": "Kan I se mine kundedata eller bruge dem til noget?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. Du kan til enhver tid eksportere eller slette alle dine data med ét klik."
+                "text": "Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. Du kan slette rapporter og kunder i appen, og en administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar."
               }
             },
             {
@@ -1671,7 +1708,7 @@ a.solution p {
               "name": "Er Billederapport GDPR-venlig?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. Du kan til enhver tid eksportere eller slette alle data fra din konto med ét klik, og der indgås databehandleraftale ved oprettelse af firma-konto."
+                "text": "Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar under Indstillinger; billeder og PDF’er er ikke med i filen, men PDF’erne kan hentes pr. rapport. Skal hele kontoen slettes, så skriv til support@billederapport.dk. Der indgås databehandleraftale ved oprettelse af firma-konto."
               }
             },
             {
@@ -1679,7 +1716,7 @@ a.solution p {
               "name": "Hvad sker der med mine data, hvis jeg stopper abonnementet?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Vi gemmer dine data i 365 dage efter abonnementet er udløbet, så du har god tid til at hente det, du skal bruge. Du kan til enhver tid bestille en eksport af alle dine rapporter og billeder, hvis du ikke nåede det inden udløb."
+                "text": "Vi gemmer dine data i 365 dage efter abonnementet er udløbet. Hent de PDF’er, du skal bruge, og bestil en dataeksport, før det udløber. Nåede du det ikke, så skriv til support@billederapport.dk inden for de 365 dage."
               }
             },
             {
@@ -1687,7 +1724,7 @@ a.solution p {
               "name": "Skal jeg installere en app fra App Store eller Google Play?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan tilføje den til hjemmeskærmen med ét tryk, så den fungerer præcis som en almindelig app — uden app-store, uden opdateringer at huske."
+                "text": "Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan lægge den på hjemmeskærmen, så den åbner som en almindelig app — uden app-store, uden opdateringer at huske."
               }
             },
             {
@@ -1711,7 +1748,7 @@ a.solution p {
               "name": "Kan jeg lave mine egne rapporter?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Du kan lave dine helt egne rapporter, som kan bruges af alle medlemmer af dit firma. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner."
+                "text": "Ja. En administrator kan lave jeres egne skabeloner med egne spørgsmål, og alle i firmaet kan bruge dem. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner."
               }
             },
             {
@@ -1719,7 +1756,7 @@ a.solution p {
               "name": "Kan jeg sende rapporten med mit eget logo og firmanavn?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. PDF-rapporten brander automatisk med dit logo, dine farver og dine kontaktoplysninger, så kunden modtager en professionel rapport, der ligner den kommer fra dit firma — ikke fra Billederapport."
+                "text": "Ja. PDF-rapporten får automatisk dit logo, firmanavn og dine kontaktoplysninger. Farverne i rapporten er faste, og nederst på siderne står der med småt “Lavet af Billederapport.dk”."
               }
             },
             {
@@ -1743,7 +1780,7 @@ a.solution p {
               "name": "Kan jeg sende rapporten til flere på én gang?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Du kan tilføje flere modtagere på samme rapport, så alle får den samme PDF — hver gang rapporten bliver sendt."
+                "text": "Ja, når kunden er oprettet som firma. Så kan du skrive ekstra modtagere på kunden, og de får alle de rapporter, du sender til den kunde. Er kunden privat, går rapporten til kundens egen mail, og du kan selv hente PDF’en og sende den videre."
               }
             },
             {
@@ -1759,7 +1796,7 @@ a.solution p {
               "name": "Kan jeg redigere en rapport efter den er sendt?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Rapporten ligger i din konto, så du kan altid åbne den igen, rette eller tilføje noget, og sende en opdateret PDF. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version."
+                "text": "Ja. En afsluttet rapport er låst for redigering, men du kan trykke “Genåbn”, rette eller tilføje noget, og afslutte og sende den igen. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version."
               }
             },
             {
@@ -1844,6 +1881,32 @@ a.solution p {
                 Se eksempel-rapporten
               </a>
             </div>
+
+            <figure class="hero-proof">
+              <picture>
+                <source media="(min-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
+                <source
+                  type="image/avif"
+                  srcset="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.avif 500w, /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.avif 1200w"
+                  sizes="(max-width: 480px) calc(100vw - 32px), 440px"
+                />
+                <source
+                  type="image/webp"
+                  srcset="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp 500w, /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.webp 1200w"
+                  sizes="(max-width: 480px) calc(100vw - 32px), 440px"
+                />
+                <img
+                  src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp"
+                  alt="Udsnit af en færdig PDF-rapport: spørgsmål med svar og billeder, hvor en pil og en cirkel viser det vigtige."
+                  width="1200" height="1697"
+                  loading="eager"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>Udsnit af den PDF, kunden får. Eksemplet er opdigtet.</figcaption>
+            </figure>
+
             <dl class="facts">
               <div><dt>Pris</dt><dd>199 kr pr. måned <span class="fact-note">ekskl. moms</span></dd></div>
               <div><dt>Brugere</dt><dd>Ubegrænset</dd></div>
@@ -1915,8 +1978,8 @@ a.solution p {
 
           <dl class="features">
             <div class="feature">
-              <dt>Foto med annotering</dt>
-              <dd>Tag billeder direkte fra telefonen. Tegn cirkler, pile og tekst oven på, så kunden kan se præcis, hvad du mener.</dd>
+              <dt>Foto med pile og cirkler</dt>
+              <dd>Tag billeder direkte fra telefonen. Sæt en pil eller en cirkel, så kunden kan se præcis, hvad du mener.</dd>
             </div>
             <div class="feature">
               <dt>Status på hvert punkt</dt>
@@ -1932,7 +1995,7 @@ a.solution p {
             </div>
             <div class="feature">
               <dt>PDF direkte til kunden</dt>
-              <dd>Afslut rapporten og få en pæn, branded PDF sendt på mail — med dit firmanavn, logo og farver.</dd>
+              <dd>Afslut rapporten, og send den som PDF til kundens mail — med dit firmanavn, logo og dine kontaktoplysninger.</dd>
             </div>
             <div class="feature">
               <dt>Anmeldelser indbygget</dt>
@@ -1944,7 +2007,7 @@ a.solution p {
             </div>
             <div class="feature">
               <dt>GDPR og EU-hosting</dt>
-              <dd>Dine data og billeder opbevares i EU. Du kan eksportere eller slette det hele med ét klik.</dd>
+              <dd>Dine data og billeder opbevares i EU. Rapporter og kunder kan slettes i appen, og I kan bestille en eksport af jeres data.</dd>
             </div>
           </dl>
         </div>
@@ -2017,7 +2080,7 @@ a.solution p {
                   <tr>
                     <td class="step-n">3</td>
                     <th scope="row">Afslut og send</th>
-                    <td>Tryk "Afslut". Appen laver en PDF med dine firmaoplysninger og sender den til kunden. Arkiveret og klar.</td>
+                    <td>Tryk “Afslut rapport”, så laver appen en PDF med dine firmaoplysninger. Tryk “Send til kunde”, og den ligger i kundens mail.</td>
                     <td class="step-where">Kundens mail</td>
                   </tr>
                 </tbody>
@@ -2050,8 +2113,8 @@ a.solution p {
                 fingre og skarpt sollys.
               </li>
               <li>
-                <strong>Ingen app-store.</strong> Kør den i browseren eller
-                installer den som app med ét tryk.
+                <strong>Ingen app-store.</strong> Kør den i browseren, eller
+                læg den på hjemmeskærmen.
               </li>
               <li>
                 <strong>Din branding.</strong> Logo og kontaktoplysninger
@@ -2092,8 +2155,8 @@ a.solution p {
               <h2>Den færdige PDF — pænt, brandet, klar til at sende.</h2>
               <p class="section-lede">
                 Når besøget er færdigt, får kunden en rapport som denne — med
-                dit logo, kontaktoplysninger, billeder med tekst og en oversigt
-                over hvad der haster.
+                dit logo, kontaktoplysninger, billeder med pile og cirkler
+                og en status på det, der haster.
               </p>
             </div>
 
@@ -2429,7 +2492,7 @@ a.solution p {
               </picture>
               <div class="shot-caption">
                 <h3>Din branding</h3>
-                <p>Logo, farver og firmaoplysninger — gennem hele rapporten.</p>
+                <p>Logo, firmanavn og kontaktoplysninger på rapporten.</p>
               </div>
             </li>
             </ul>
@@ -2456,7 +2519,7 @@ a.solution p {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Prøv gratis i 14 dage</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Rapporter</span><span class="incl">Ubegrænset</span></li>
@@ -2464,7 +2527,7 @@ a.solution p {
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Skabeloner og kunder</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Dit logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF direkte på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -2525,7 +2588,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Ingenting automatisk. Vi beder ikke om et kort før prøven starter, så du bliver hverken trukket eller bundet til noget. Når de 14 dage er gået, vælger du selv om du vil oprette et abonnement og fortsætte — eller bare lukke kontoen.
+                Du bliver hverken trukket eller bundet til noget, for vi beder ikke om et kort, før prøven starter. Når de 14 dage er gået, vælger du selv, om du vil oprette et abonnement. Gør du ikke det, sletter vi rapporter, billeder og kunder tidligst 16 dage efter prøvens udløb, og vi skriver til dig på mail inden.
               </p>
             </details>
 
@@ -2573,7 +2636,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. Du kan til enhver tid eksportere eller slette alle dine data med ét klik.
+                Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. Du kan slette rapporter og kunder i appen, og en administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar.
               </p>
             </details>
 
@@ -2585,7 +2648,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. Du kan til enhver tid eksportere eller slette alle data fra din konto med ét klik, og der indgås databehandleraftale ved oprettelse af firma-konto.
+                Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar under Indstillinger; billeder og PDF’er er ikke med i filen, men PDF’erne kan hentes pr. rapport. Skal hele kontoen slettes, så skriv til support@billederapport.dk. Der indgås databehandleraftale ved oprettelse af firma-konto.
               </p>
             </details>
 
@@ -2597,7 +2660,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Vi gemmer dine data i 365 dage efter abonnementet er udløbet, så du har god tid til at hente det, du skal bruge. Du kan til enhver tid bestille en eksport af alle dine rapporter og billeder, hvis du ikke nåede det inden udløb.
+                Vi gemmer dine data i 365 dage efter abonnementet er udløbet. Hent de PDF’er, du skal bruge, og bestil en dataeksport, før det udløber. Nåede du det ikke, så skriv til support@billederapport.dk inden for de 365 dage.
               </p>
             </details>
 
@@ -2609,7 +2672,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan tilføje den til hjemmeskærmen med ét tryk, så den fungerer præcis som en almindelig app — uden app-store, uden opdateringer at huske.
+                Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan lægge den på hjemmeskærmen, så den åbner som en almindelig app — uden app-store, uden opdateringer at huske.
               </p>
             </details>
 
@@ -2645,7 +2708,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Ja. Du kan lave dine helt egne rapporter, som kan bruges af alle medlemmer af dit firma. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner.
+                Ja. En administrator kan lave jeres egne skabeloner med egne spørgsmål, og alle i firmaet kan bruge dem. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner.
               </p>
             </details>
 
@@ -2657,7 +2720,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Ja. PDF-rapporten brander automatisk med dit logo, dine farver og dine kontaktoplysninger, så kunden modtager en professionel rapport, der ligner den kommer fra dit firma — ikke fra Billederapport.
+                Ja. PDF-rapporten får automatisk dit logo, firmanavn og dine kontaktoplysninger. Farverne i rapporten er faste, og nederst på siderne står der med småt “Lavet af Billederapport.dk”.
               </p>
             </details>
 
@@ -2693,7 +2756,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Ja. Du kan tilføje flere modtagere på samme rapport, så alle får den samme PDF — hver gang rapporten bliver sendt.
+                Ja, når kunden er oprettet som firma. Så kan du skrive ekstra modtagere på kunden, og de får alle de rapporter, du sender til den kunde. Er kunden privat, går rapporten til kundens egen mail, og du kan selv hente PDF’en og sende den videre.
               </p>
             </details>
 
@@ -2717,7 +2780,7 @@ a.solution p {
                 </svg>
               </summary>
               <p>
-                Ja. Rapporten ligger i din konto, så du kan altid åbne den igen, rette eller tilføje noget, og sende en opdateret PDF. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version.
+                Ja. En afsluttet rapport er låst for redigering, men du kan trykke “Genåbn”, rette eller tilføje noget, og afslutte og sende den igen. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version.
               </p>
             </details>
 
