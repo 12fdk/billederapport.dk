@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://billederapport.dk/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://billederapport.dk/" />
@@ -46,8 +46,16 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://billederapport.dk/skadedyr-rapport-app/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://billederapport.dk/skadedyr-rapport-app/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://billederapport.dk/skadedyr-rapport-app/" />
+  </url>
+  <url>
     <loc>https://billederapport.dk/rottespaerre-servicerapport/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://billederapport.dk/rottespaerre-servicerapport/" />
@@ -79,7 +87,7 @@
   </url>
   <url>
     <loc>https://billederapport.dk/loesninger/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
