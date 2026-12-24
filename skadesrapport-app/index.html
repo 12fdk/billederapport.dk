@@ -7,15 +7,15 @@
     <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Skadesrapport til forsikring og taksation | Billederapport</title>
-    <meta name="description" content="Skadesrapport-app til skadesservice og taksation. Billeder med pile og cirkler, tjekliste pr. skadetype og branded PDF til kunde og selskab — inden du forlader adressen." />
+    <title>Skadesrapport: indhold, eksempel og app | Billederapport</title>
+    <meta name="description" content="Hvad en skadesrapport skal indeholde, et udfyldt eksempel på en vandskade, og hvem der læser den. Lav den på telefonen. Prøv 14 dage gratis." />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="da_DK" />
-    <meta property="og:title" content="Skadesrapport-app til forsikring og taksation" />
+    <meta property="og:title" content="Skadesrapport: indhold, eksempel og app" />
     <meta
       property="og:description"
-      content="Dokumentér skaden på stedet — billeder med pile og cirkler, egne tjeklister og branded PDF direkte til kunde og forsikringsselskab."
+      content="Hvad en skadesrapport skal svare på, et udfyldt eksempel på en vandskade, og en app til at lave den på skadestedet med billeder."
     />
     <meta property="og:image" content="https://billederapport.dk/assets/og/og-skadesrapport-app.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,13 +39,13 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="skadesrapport app, skadesdokumentation app, forsikringsrapport, skadesrapport mobil, taksation, skadesservice, vandskade, brandskade, fotodokumentation, GDPR" />
+    <meta name="keywords" content="skadesrapport, skadesrapport eksempel, skadesrapport app, skadedokumentation, vandskade rapport, skadesfotografering, skadesservice" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Skadesrapport-app — fotodokumentation til forsikring og taksation" />
     <meta property="og:image:type" content="image/png" />
-    <meta name="twitter:title" content="Skadesrapport-app til forsikring og taksation" />
-    <meta name="twitter:description" content="Dokumentér skaden på stedet — billeder med pile og cirkler, egne tjeklister og branded PDF direkte til kunde og forsikringsselskab." />
+    <meta name="twitter:title" content="Skadesrapport: indhold, eksempel og app" />
+    <meta name="twitter:description" content="Hvad en skadesrapport skal svare på, et udfyldt eksempel på en vandskade, og en app til at lave den på skadestedet med billeder." />
     <meta name="twitter:image:alt" content="Skadesrapport-app — fotodokumentation til forsikring og taksation" />
 
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1339,9 +1377,10 @@ button {
           "@type": "WebPage",
           "@id": "https://billederapport.dk/skadesrapport-app/#webpage",
           "url": "https://billederapport.dk/skadesrapport-app/",
-          "name": "Skadesrapport-app til forsikring og taksation",
-          "description": "Skadesrapport app til skadesservice, forsikring og taksation. Dokumentér på stedet med billeder og tjekliste, og send branded PDF til kunde og selskab.",
+          "name": "Skadesrapport: indhold, eksempel og app",
+          "description": "Hvad en skadesrapport er og skal indeholde, et udfyldt eksempel på en vandskade, hvem der læser den, typiske fejl, og hvordan skadesservice laver rapporten på telefonen på skadestedet.",
           "inLanguage": "da-DK",
+          "dateModified": "2026-12-24",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
           "primaryImageOfPage": "https://billederapport.dk/assets/og/og-skadesrapport-app.png",
@@ -1374,23 +1413,39 @@ button {
               "name": "Hvad er en skadesrapport?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "En skadesrapport er en struktureret dokumentation af en skade — typisk vand-, brand-, indbruds- eller stormskade. Den indeholder billeder af skadens omfang, en beskrivelse af årsag og forløb, samt relevante målinger og noter. Med Billederapport laver du rapporten på telefonen mens du står på skadestedet, og sender en færdig PDF til kunden og forsikringsselskabet, før du forlader adressen."
+                "text": "En skadesrapport er en samlet beskrivelse af en skade, fx efter vand, brand, storm eller indbrud. Den viser, hvad der er sket, den sandsynlige årsag, hvor meget der er ramt, og hvad der er gjort for at begrænse skaden. Den bruges som bilag, når sagen skal behandles."
               }
             },
             {
               "@type": "Question",
-              "name": "Hvilke krav stiller forsikringsselskaber til fotodokumentation?",
+              "name": "Hvad skal en skadesrapport indeholde?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "De fleste selskaber forventer billeder af skadens omfang, oversigtsbilleder af lokationen, nærbilleder af de specifikke skader, og — hvor relevant — billeder af årsag og indtrængningsvej. Med Billederapport lægger du punkterne ind i din egen skabelon, markerer, hvor der skal være foto, og sætter pile og cirkler direkte på billedet. Rapporten viser dato, og hvem der har lavet den."
+                "text": "Adresse og dato, skadetype, årsag og om den er set eller formodet, omfang rum for rum med mål og billeder, eventuelle fugtmålinger, skader, der var der i forvejen, akutte tiltag, det, der mangler at blive undersøgt, og en anbefaling."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan rapporten bruges som dokumentation over for forsikringen?",
+              "name": "Hvilke billeder vil forsikringsselskabet have?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. PDF-rapporten samler billeder, noter, tjeklister og kundeoplysninger i ét dokument med dit firmas branding. Den kan vedhæftes en skadesanmeldelse, bruges som bilag i en taksationssag, eller sendes som dokumentation til forsikringsselskabet. Du bestemmer selv med din skabelon, hvilke punkter rapporten skal indeholde."
+                "text": "Vi kender ikke et fælles krav, så spørg selskabet, hvis du er i tvivl. En god tommelfingerregel er et oversigtsbillede af hvert rum, nærbilleder af hver skade, et billede af årsagen og billeder, der viser det akutte arbejde før og efter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan rapporten bruges over for forsikringen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Den kan vedhæftes skadesanmeldelsen og bruges som bilag i sagen. Den er din dokumentation af, hvad du så. Selskabet afgør selv, om skaden er dækket, og kan bede om mere eller sende en taksator."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan jeg sende rapporten til både kunde og forsikringsselskab?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Er kunden oprettet som firma, fx en boligforening, kan du skrive ekstra modtagere på kunden, og de får alle rapporter til den kunde. Er kunden privat, går rapporten til kundens egen mail. Kunden kan sende PDF’en videre, eller du kan hente den og selv sende den til selskabet."
               }
             },
             {
@@ -1403,18 +1458,10 @@ button {
             },
             {
               "@type": "Question",
-              "name": "Hvad med GDPR når jeg dokumenterer skader hjemme hos kunder?",
+              "name": "Hvad med GDPR, når jeg tager billeder i private hjem?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Alle billeder og kundedata hostes i EU, og Billederapport er bygget efter GDPR. Du indgår en databehandleraftale ved oprettelse af firma-konto, og du kan til enhver tid eksportere eller slette alle rapporter med ét klik. Det er især vigtigt på skadesarbejde, hvor du ofte fotograferer private hjem og personlige ejendele."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Kan jeg sende rapporten til både kunde og forsikringsselskab?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Ja. Tilføj flere modtagere på samme rapport, så både kunden, forsikringsselskabet og fx en taksator får den samme PDF — og du kun skal lave rapporten én gang. Hver modtager får rapporten direkte i mailen som vedhæftet PDF."
+                "text": "Billeder og kundedata hostes i EU, og der indgås databehandleraftale, når I opretter firmaets konto. Rapporter og kunder kan slettes i appen. Tag kun billeder af det, der har med skaden at gøre, og undgå personer og private papirer."
               }
             },
             {
@@ -1423,6 +1470,14 @@ button {
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i kælderen eller på loftet, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvad koster det?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "199 kr om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding."
               }
             }
           ]
@@ -1482,13 +1537,10 @@ button {
         <div class="container hero-grid">
           <div class="hero-copy">
             <h1>
-              Skadesrapport-app til forsikring,
-              taksation og skadesservice.
+              Kunden har skadesrapporten, før du kører fra skadestedet.
             </h1>
             <p class="lede">
-              Dokumentér skaden på stedet med billeder, tjekliste og noter, og send
-              en branded PDF til kunde og forsikringsselskab, før du forlader
-              adressen.
+              Dokumentér skaden på telefonen, mens den kan ses: årsag, omfang, målinger og billeder. Send rapporten som PDF til kunden, som kan give den videre til forsikringsselskabet.
             </p>
 
             <div class="cta-row">
@@ -1508,15 +1560,15 @@ button {
             <ul class="trust-points" aria-label="Fordele">
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Pile og cirkler direkte på billedet
+                Pile og cirkler på billederne
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Egen tjekliste pr. skadetype
+                Egne punkter pr. skadetype
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                PDF til kunde og forsikring i samme afsendelse
+                PDF på mail, mens du er på adressen
               </li>
             </ul>
           </div>
@@ -1556,8 +1608,8 @@ button {
                 </svg>
               </div>
               <div>
-                <div class="hero-card-title">PDF sendt til forsikring</div>
-                <div class="hero-card-sub">skade@forsikring.dk · kl. 09:21</div>
+                <div class="hero-card-title">PDF sendt til kunden</div>
+                <div class="hero-card-sub">kunde@mail.dk · kl. 09:21</div>
               </div>
             </div>
           </div>
@@ -1578,42 +1630,162 @@ button {
         </div>
       </section>
 
+      <!-- WHAT IT IS -->
+      <section id="indhold" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Hvad skal en skadesrapport indeholde?</h2>
+            <p class="section-lede">
+              En skadesrapport beskriver en skade på en bygning eller indbo, så en person, der ikke har set den, kan behandle sagen. Tænk på den som svar på de spørgsmål, der ellers kommer på mail ugen efter.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Spørgsmålet</th><th scope="col" role="columnheader">Det svarer rapporten</th><th scope="col" role="columnheader">Billedet, der viser det</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Hvad er der sket, og hvornår?</th>
+                  <td role="cell" data-label="Det svarer rapporten">Skadetype, og hvornår skaden skete eller blev opdaget.</td>
+                  <td class="step-where" role="cell" data-label="Billedet, der viser det">Rummet fra døren</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Hvorfor?</th>
+                  <td role="cell" data-label="Det svarer rapporten">Årsagen, og om du har set den eller kun formoder den.</td>
+                  <td class="step-where" role="cell" data-label="Billedet, der viser det">Bruddet, revnen eller det sted, vandet kom ind</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Hvor langt går skaden?</th>
+                  <td role="cell" data-label="Det svarer rapporten">Rum for rum med mål. Ved fugt også målinger med enhed og målested.</td>
+                  <td class="step-where" role="cell" data-label="Billedet, der viser det">Hver beskadiget flade og måleren på stedet</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Hvad var der i forvejen?</th>
+                  <td role="cell" data-label="Det svarer rapporten">Slid, ældre skjolder og tidligere reparationer, der ikke hører til skaden.</td>
+                  <td class="step-where" role="cell" data-label="Billedet, der viser det">Nærbillede med pil</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Hvad er gjort?</th>
+                  <td role="cell" data-label="Det svarer rapporten">Hvornår vandet blev lukket, hvad der er suget op, dækket af eller sat til tørring.</td>
+                  <td class="step-where" role="cell" data-label="Billedet, der viser det">Før og efter</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Hvad ved vi ikke endnu?</th>
+                  <td role="cell" data-label="Det svarer rapporten">Det, der skal åbnes, måles igen eller undersøges af et andet fag.</td>
+                  <td class="step-where" role="cell" data-label="Billedet, der viser det">Stedet, der skal undersøges</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Hvad anbefales?</th>
+                  <td role="cell" data-label="Det svarer rapporten">Forslag til udbedring. Selskabet afgør, hvad det dækker.</td>
+                  <td class="step-where" role="cell" data-label="Billedet, der viser det">Ikke nødvendigt</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="section-lede">
+            Vil du have felterne på papir, så hent den gratis <a href="/skadesrapport-skabelon/">skadesrapport-skabelon i Word</a>. Den har også skema til fugtmålinger og udtørring.
+          </p>
+        </div>
+      </section>
+
+      <!-- EXAMPLE -->
+      <section id="eksempel" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Eksempel: skadesrapport for en vandskade.</h2>
+              <p class="section-lede">
+                Skaden er opdigtet. Læg mærke til, at årsagen står som formodet, indtil den er set, og at den gamle skjold er holdt ude af skaden.
+              </p>
+            </div>
+
+            <div class="table-wrap">
+              <table class="steps steps-stack" role="table">
+                <thead role="rowgroup">
+                  <tr role="row"><th scope="col" role="columnheader">Punkt</th><th scope="col" role="columnheader">Det står der i rapporten</th><th scope="col" role="columnheader">Status og billede</th></tr>
+                </thead>
+                <tbody role="rowgroup">
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Skaden</th>
+                    <td role="cell" data-label="Det står der i rapporten">Vand fra loftet i stuen, opdaget af beboeren kl. 7.10. Badeværelset ligger lige over.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Stuen fra døren</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Omfang</th>
+                    <td role="cell" data-label="Det står der i rapporten">Brun plet og afskallet maling omkring loftlampen, ca. 1,5 m². Parkettet under er tørt.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Alvorlig. Cirkel om pletten</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Fugtmåling</th>
+                    <td role="cell" data-label="Det står der i rapporten">Loft ved lampe 85, tør reference i gang 20 (relativ skala, kapacitiv måler). Forhøjet ud til 1 m fra pletten.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Alvorlig. Måler ved målepunkt</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Årsag</th>
+                    <td role="cell" data-label="Det står der i rapporten">Formodet: utæt rør i badeværelsesgulvet. Ikke set endnu.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Undersøg. Gulv ved toilet</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Var der i forvejen</th>
+                    <td role="cell" data-label="Det står der i rapporten">Lys skjold i hjørnet mod vinduet. Måler tørt og hører efter alt at dømme ikke til denne skade.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Nærbillede med pil</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Akut</th>
+                    <td role="cell" data-label="Det står der i rapporten">Vand til badeværelset lukket kl. 8.05. Strøm til loftlampen afbrudt. Ca. 3 liter vand opsamlet.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Før og efter</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Næste skridt</th>
+                    <td role="cell" data-label="Det står der i rapporten">Badeværelsesgulvet åbnes ved røret. Fugt måles igen samme steder om en uge.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Ingen</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-secondary" href="/#rapport">Se en eksempel-rapport som PDF</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- FEATURES -->
       <section id="features" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Bevismateriale, ikke bare billeder.</h2>
+            <h2>Sådan laver du skadesrapporten i appen.</h2>
             <p class="section-lede">
-              Skadesarbejde skal kunne stå mål med en sagsbehandling der starter
-              dage eller uger senere. Billederapport samler det hele — billeder,
-              tjeklister, status og noter — i ét dokument du kan stå inde for.
+              Du laver en skabelon med jeres egne punkter. På skadestedet svarer du på dem ét for ét, så du ikke skal huske, hvad der mangler.
             </p>
           </div>
 
           <dl class="features">
             <div class="feature">
-              <dt>Billeder med pile og cirkler</dt>
-              <dd>Markér skaden direkte på billedet, og skriv en beskrivelse ved punktet. Rapporten viser dato, og hvem der har lavet den, så den kan findes frem, hvis sagen senere bliver bestridt.</dd>
+              <dt>Skabelon pr. skadetype</dt>
+              <dd>Lav én til vand, én til brand og én til storm. Hvert punkt kan have en hjælpetekst og mærkes “Foto kræves”.</dd>
             </div>
             <div class="feature">
-              <dt>Før og efter skadesudbedring</dt>
-              <dd>Tag før-billeder ved ankomst og efter-billeder når udbedringen er kørt — så forsikring og kunde kan se omfanget af det udførte arbejde sort på hvidt.</dd>
+              <dt>Markér skaden på billedet</dt>
+              <dd>Sæt pil eller cirkel på bruddet eller pletten, og skriv forklaringen ved punktet.</dd>
             </div>
             <div class="feature">
-              <dt>Status på hver skade</dt>
-              <dd>Sæt Kritisk, Alvorlig, Mindre eller Undersøg på hvert punkt. Så kan kunde og selskab se, hvad der haster, og hvad der skal undersøges nærmere.</dd>
+              <dt>Skadesnummer på forsiden</dt>
+              <dd>Skriv skades- eller policenummer i feltet “Reference”. Det står på forsiden sammen med adresse, dato, og hvem der har lavet rapporten.</dd>
             </div>
             <div class="feature">
-              <dt>Branded PDF til forsikring</dt>
-              <dd>Afslut rapporten og få en pæn, branded PDF sendt direkte til kunde, forsikringsselskab og taksator — i samme afsendelse, med dit logo og kontaktoplysninger.</dd>
+              <dt>Status på fundene</dt>
+              <dd>Brug Kritisk, Alvorlig og Mindre til det, du har set, og Undersøg til det, der endnu er uvist.</dd>
             </div>
             <div class="feature">
-              <dt>Tjeklister pr. skadetype</dt>
-              <dd>Vandskade, brand, indbrud og storm har hver deres faste punkter. Lav en skabelon pr. skadetype én gang, og hver rapport følger samme struktur — så intet bliver glemt under stress. Se punkterne i vores gratis <a href="/skadesrapport-skabelon/">skadesrapport skabelon</a>.</dd>
+              <dt>PDF, som kunden kan sende videre</dt>
+              <dd>Kunden får én fil på mail og kan vedhæfte den i sin anmeldelse. Er filen for stor, kan du sende et link, der virker i 30 dage.</dd>
             </div>
             <div class="feature">
-              <dt>GDPR og EU-hosting</dt>
-              <dd>Du fotograferer ofte private hjem og personlige ejendele. Alle data hostes i EU, databehandleraftale er klar fra dag ét, og du kan eksportere eller slette en sag helt med ét klik.</dd>
+              <dt>Private hjem kræver omtanke</dt>
+              <dd>Billeder og kundedata hostes i EU, I får en databehandleraftale, og en enkelt rapport kan slettes i appen.</dd>
             </div>
           </dl>
         </div>
@@ -1624,7 +1796,7 @@ button {
         <div class="container">
           <div class="well">
             <div class="section-head">
-              <h2>Fra ankomst til afsendt rapport — uden at forlade adressen.</h2>
+              <h2>Fra ankomst til sendt skadesrapport.</h2>
             </div>
 
             <div class="table-wrap">
@@ -1635,21 +1807,21 @@ button {
                 <tbody>
                   <tr>
                     <td class="step-n">1</td>
-                    <th scope="row">Ankomst</th>
-                    <td>Åbn appen, opret en ny skadesrapport, vælg skadetype og indtast police- eller sagsnummer. Skabelonen åbner med de rigtige spørgsmål og tjeklister.</td>
+                    <th scope="row">Opret rapporten</th>
+                    <td>Vælg kunden og skabelonen til skadetypen. Skriv skadesnummeret, hvis kunden har fået et.</td>
                     <td class="step-where">Ved ankomst</td>
                   </tr>
                   <tr>
                     <td class="step-n">2</td>
-                    <th scope="row">Dokumentation</th>
-                    <td>Tag oversigts- og nærbilleder, markér det vigtige med pile og cirkler, kryds tjeklisten af, og skriv noter. Sæt en status på hver skade, så det er til at se, hvad der haster.</td>
+                    <th scope="row">Dokumentér, før der ryddes op</th>
+                    <td>Tag oversigten først, derefter årsag og nærbilleder. Skriv målinger og bemærkninger ved punktet.</td>
                     <td class="step-where">På skadestedet</td>
                   </tr>
                   <tr>
                     <td class="step-n">3</td>
-                    <th scope="row">PDF til kunde og selskab</th>
-                    <td>Tryk "Afslut". Appen samler rapporten i én branded PDF og sender den til kunden, forsikringsselskabet og evt. taksator — i samme afsendelse, mens du stadig står på adressen.</td>
-                    <td class="step-where">Kunde og selskab</td>
+                    <th scope="row">Afslut og send</th>
+                    <td>Tryk “Afslut rapport” og derefter “Send til kunde”. Kommer der nyt, kan du genåbne rapporten og sende den igen.</td>
+                    <td class="step-where">Før du kører</td>
                   </tr>
                 </tbody>
               </table>
@@ -1658,44 +1830,53 @@ button {
         </div>
       </section>
 
-      <!-- WHY -->
-      <section class="section">
+      <!-- READERS, MISTAKES -->
+      <section id="krav" class="section">
         <div class="container">
           <div class="why-copy" style="max-width: 760px;">
-            <h2>En skadesrapport skal kunne stå mål med en sagsbehandling.</h2>
-            <p class="section-lede">
-              Skadesservice er ikke som almindelig service. Rapporten er ikke kun
-              en kvittering — den er bevismateriale, der kan blive trukket frem
-              uger eller måneder senere, hvis sagen bliver bestridt eller går
-              videre til taksator. Billederapport er bygget til den slags arbejde.
-            </p>
-
+            <h2>Hvem læser skadesrapporten?</h2>
             <ul class="why-list">
               <li>
-                <strong>Orden i sagen fra første billede.</strong> Hvert billede
-                ligger ved det punkt, det hører til, med beskrivelse og status.
-                PDF'en viser adresse, dato, og hvem der har lavet rapporten.
+                <strong>Skadelidte</strong> skal bruge den til sin anmeldelse. Skriv, så den kan forstås uden fagord.
               </li>
               <li>
-                <strong>GDPR fra dag ét.</strong> Følsomme billeder af private
-                hjem og personlige ejendele hostes i EU, og databehandleraftale
-                er en del af firma-kontoen. Sletning af en hel sag tager ét klik.
+                <strong>Sagsbehandleren</strong> ser på årsag, tidspunkt og omfang og på, om noget peger på en ældre skade.
               </li>
               <li>
-                <strong>Uafhængigt dansk firma.</strong> Billederapport drives af
-                12F ApS — vi er ikke ejet af et forsikringsselskab eller en
-                skadesservice-kæde. Dine data og dine sager går ikke videre til
-                en konkurrent i din egen branche.
+                <strong>Taksatoren</strong> kommer måske først, når der er tørret og revet ned. Så viser dine billeder, hvordan det så ud.
               </li>
               <li>
-                <strong>Designet til feltet.</strong> Mobil-først, store
-                knapper, virker med handsker og i fugtige miljøer. Ingen
-                desktop-software, der også kan bruges på telefonen.
-              </li>
-              <li>
-                <strong>Også til tag, service og KS.</strong> Samme app laver <a href="/tagrapport-app/">tagrapporter</a>, <a href="/servicerapport-app/">servicerapporter</a> og <a href="/ks-dokumentation/">KS-dokumentation</a> — én pris for det hele.
+                <strong>Håndværkeren</strong> skal bruge mål og sted for at kunne give en pris på udbedringen.
               </li>
             </ul>
+            <h3 style="margin-top: 48px;">Hvad skal skadelidte selv gøre?</h3>
+            <p class="section-lede">
+              Efter <a href="https://www.retsinformation.dk/eli/lta/2015/1237">forsikringsaftaleloven</a> skal den, der er forsikret, give selskabet besked uden ophold, hvis der skal rejses krav (§ 21), give de oplysninger, der har betydning for sagen (§ 22), og efter evne afværge eller begrænse skaden (§ 52).
+            </p>
+            <p class="section-lede">
+              En rapport samme dag hjælper med alle tre: Den viser, hvad der er sket, hvad det omfatter, og hvad der er gjort for at stoppe det. Har selskabet egne skemaer eller krav til billeder, går de forud. Det er en orientering, ikke juridisk rådgivning.
+            </p>
+            <h3 style="margin-top: 48px;">Fem fejl, der giver ekstra spørgsmål</h3>
+            <ul class="why-list">
+              <li>
+                <strong>En formodning står som et faktum.</strong> Skriv “formodet”, indtil gulvet er åbnet. Ellers skal rapporten rettes, når årsagen viser sig at være en anden.
+              </li>
+              <li>
+                <strong>Der er ryddet op før billederne.</strong> Tag oversigten, før tæppet bæres ud. Det, der er væk, kan ikke vurderes.
+              </li>
+              <li>
+                <strong>Fugttal uden reference.</strong> “85” siger intet alene. Skriv måler og skala, og mål det samme materiale et tørt sted.
+              </li>
+              <li>
+                <strong>Gamle skader bliver ikke nævnt.</strong> Opdager taksator dem først, kan der opstå tvivl om resten af rapporten.
+              </li>
+              <li>
+                <strong>Rapporten lover dækning.</strong> Skriv, hvad der er skadet, og hvad du anbefaler. Det er selskabet, der tager stilling til dækningen.
+              </li>
+            </ul>
+            <p class="section-lede">
+              Er det taget, der er skadet efter storm, så se <a href="/tagrapport-app/">tagrapporten</a>. Skal en bygning gennemgås uden en konkret skade, er det en <a href="/inspektionsrapport-app/">inspektionsrapport</a>. Billederapport drives af 12F ApS, som ikke er ejet af et forsikringsselskab eller en skadesservicekæde.
+            </p>
           </div>
         </div>
       </section>
@@ -1718,15 +1899,15 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Skadesrapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Tjeklister pr. skadetype</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
-                  <li><span>PDF til kunde, selskab og taksator</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Dit logo på hver rapport</span><span class="incl">Inkluderet</span></li>
+                  <li><span>PDF på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
             </article>
@@ -1738,7 +1919,7 @@ button {
       <section id="faq" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Det skadesservice plejer at spørge om.</h2>
+            <h2>Spørgsmål om skadesrapporter.</h2>
           </div>
 
           <div class="faq-list">
@@ -1750,31 +1931,55 @@ button {
                 </svg>
               </summary>
               <p>
-                En skadesrapport er en struktureret dokumentation af en skade — typisk vand-, brand-, indbruds- eller stormskade. Den indeholder billeder af skadens omfang, en beskrivelse af årsag og forløb, samt relevante målinger og noter. Med Billederapport laver du rapporten på telefonen mens du står på skadestedet, og sender en færdig PDF til kunden og forsikringsselskabet, før du forlader adressen.
+                En skadesrapport er en samlet beskrivelse af en skade, fx efter vand, brand, storm eller indbrud. Den viser, hvad der er sket, den sandsynlige årsag, hvor meget der er ramt, og hvad der er gjort for at begrænse skaden. Den bruges som bilag, når sagen skal behandles.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvilke krav stiller forsikringsselskaber til fotodokumentation?</span>
+                <span class="faq-q">Hvad skal en skadesrapport indeholde?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                De fleste selskaber forventer billeder af skadens omfang, oversigtsbilleder af lokationen, nærbilleder af de specifikke skader, og — hvor relevant — billeder af årsag og indtrængningsvej. Med Billederapport lægger du punkterne ind i din egen skabelon, markerer, hvor der skal være foto, og sætter pile og cirkler direkte på billedet. Rapporten viser dato, og hvem der har lavet den.
+                Adresse og dato, skadetype, årsag og om den er set eller formodet, omfang rum for rum med mål og billeder, eventuelle fugtmålinger, skader, der var der i forvejen, akutte tiltag, det, der mangler at blive undersøgt, og en anbefaling.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan rapporten bruges som dokumentation over for forsikringen?</span>
+                <span class="faq-q">Hvilke billeder vil forsikringsselskabet have?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. PDF-rapporten samler billeder, noter, tjeklister og kundeoplysninger i ét dokument med dit firmas branding. Den kan vedhæftes en skadesanmeldelse, bruges som bilag i en taksationssag, eller sendes som dokumentation til forsikringsselskabet. Du bestemmer selv med din skabelon, hvilke punkter rapporten skal indeholde.
+                Vi kender ikke et fælles krav, så spørg selskabet, hvis du er i tvivl. En god tommelfingerregel er et oversigtsbillede af hvert rum, nærbilleder af hver skade, et billede af årsagen og billeder, der viser det akutte arbejde før og efter.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan rapporten bruges over for forsikringen?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Den kan vedhæftes skadesanmeldelsen og bruges som bilag i sagen. Den er din dokumentation af, hvad du så. Selskabet afgør selv, om skaden er dækket, og kan bede om mere eller sende en taksator.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan jeg sende rapporten til både kunde og forsikringsselskab?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Er kunden oprettet som firma, fx en boligforening, kan du skrive ekstra modtagere på kunden, og de får alle rapporter til den kunde. Er kunden privat, går rapporten til kundens egen mail. Kunden kan sende PDF’en videre, eller du kan hente den og selv sende den til selskabet.
               </p>
             </details>
 
@@ -1792,25 +1997,13 @@ button {
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvad med GDPR når jeg dokumenterer skader hjemme hos kunder?</span>
+                <span class="faq-q">Hvad med GDPR, når jeg tager billeder i private hjem?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Alle billeder og kundedata hostes i EU, og Billederapport er bygget efter GDPR. Du indgår en databehandleraftale ved oprettelse af firma-konto, og du kan til enhver tid eksportere eller slette alle rapporter med ét klik. Det er især vigtigt på skadesarbejde, hvor du ofte fotograferer private hjem og personlige ejendele.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Kan jeg sende rapporten til både kunde og forsikringsselskab?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                Ja. Tilføj flere modtagere på samme rapport, så både kunden, forsikringsselskabet og fx en taksator får den samme PDF — og du kun skal lave rapporten én gang. Hver modtager får rapporten direkte i mailen som vedhæftet PDF.
+                Billeder og kundedata hostes i EU, og der indgås databehandleraftale, når I opretter firmaets konto. Rapporter og kunder kan slettes i appen. Tag kun billeder af det, der har med skaden at gøre, og undgå personer og private papirer.
               </p>
             </details>
 
@@ -1823,6 +2016,18 @@ button {
               </summary>
               <p>
                 Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i kælderen eller på loftet, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad koster det?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                199 kr om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding.
               </p>
             </details>
           </div>

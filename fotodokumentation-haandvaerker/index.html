@@ -7,15 +7,15 @@
     <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Billede dokumentation til håndværkere | Billederapport</title>
-    <meta name="description" content="Billede dokumentation til håndværkere og håndværksmestre: før- og efter-billeder med pile og noter, samlet i en PDF til kunden, inden du kører. 14 dage gratis." />
+    <title>Billede dokumentation til håndværkere: app og eksempel</title>
+    <meta name="description" content="Billede dokumentation til håndværkere: hvilke billeder du skal tage, et udfyldt eksempel, og en app, der samler dem i en PDF til kunden. 14 dage gratis." />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="da_DK" />
-    <meta property="og:title" content="Billede dokumentation til håndværkere" />
+    <meta property="og:title" content="Billede dokumentation til håndværkere: app og eksempel" />
     <meta
       property="og:description"
-      content="Før/efter-billeder af udført arbejde og en branded PDF til kunden, inden du kører videre. 14 dage gratis."
+      content="Hvilke billeder du skal tage før, under og efter arbejdet, et udfyldt eksempel, og en app, der samler dem i en PDF til kunden."
     />
     <meta property="og:image" content="https://billederapport.dk/assets/og/og-fotodokumentation-haandvaerker.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,13 +39,13 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="billede dokumentation til håndværkere, billede dokumentation håndværksmester, billededokumentation, fotodokumentation håndværker, håndværker app, rapport app håndværker, før efter billeder, opgavedokumentation, dokumentation udført arbejde, servicerapport, GDPR" />
+    <meta name="keywords" content="billede dokumentation til håndværkere, billede dokumentation håndværksmester, billeddokumentation, fotodokumentation byggeri, fotodokumentation app, dokumentation af udført arbejde, før og efter billeder" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Fotodokumentation-app til håndværkere og servicemontører" />
     <meta property="og:image:type" content="image/png" />
-    <meta name="twitter:title" content="Billede dokumentation til håndværkere" />
-    <meta name="twitter:description" content="Før/efter-billeder af udført arbejde og en branded PDF til kunden, inden du kører videre. 14 dage gratis." />
+    <meta name="twitter:title" content="Billede dokumentation til håndværkere: app og eksempel" />
+    <meta name="twitter:description" content="Hvilke billeder du skal tage før, under og efter arbejdet, et udfyldt eksempel, og en app, der samler dem i en PDF til kunden." />
     <meta name="twitter:image:alt" content="Fotodokumentation-app til håndværkere og servicemontører" />
 
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1339,8 +1377,8 @@ button {
           "@type": "WebPage",
           "@id": "https://billederapport.dk/fotodokumentation-haandvaerker/#webpage",
           "url": "https://billederapport.dk/fotodokumentation-haandvaerker/",
-          "name": "Billede dokumentation til håndværkere",
-          "description": "Billede dokumentation til håndværkere, håndværksmestre og servicemontører: hvilke billeder du skal tage, før/efter-billeder med pile og cirkler, og en branded PDF-rapport til kunden, inden du kører videre.",
+          "name": "Billede dokumentation til håndværkere: app og eksempel",
+          "description": "Billede dokumentation til håndværkere og håndværksmestre: hvilke billeder du skal tage, et udfyldt eksempel, fotodokumentation i byggeriet fase for fase, typiske fejl, og en app, der samler billederne i en PDF til kunden.",
           "inLanguage": "da-DK",
           "dateModified": "2026-12-24",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
@@ -1375,7 +1413,7 @@ button {
               "name": "Hvad er billede dokumentation for håndværkere?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Billede dokumentation er de billeder, du tager før, under og efter en opgave, samlet med en kort note. Den viser kunden, hvad der er lavet, og giver dig noget at gå tilbage til, hvis der senere kommer spørgsmål. I Billederapport samles billederne i en PDF med dit logo, som kunden får på mail, inden du kører."
+                "text": "Billede dokumentation er de billeder, du tager før, under og efter en opgave, samlet med en kort note. Den viser kunden, hvad der er lavet, og giver dig noget at gå tilbage til, hvis der senere kommer spørgsmål."
               }
             },
             {
@@ -1383,7 +1421,23 @@ button {
               "name": "Hvilke billeder skal en håndværker tage?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Tag før-billeder af rummet og af skader, der var der i forvejen. Tag billeder af det, der bliver lukket inde, fx rør, kabler og membran, og af materialer og typeskilte. Slut med efter-billeder fra samme vinkel som før-billederne, og tag billeder af afvigelser og ekstraarbejde."
+                "text": "Tag før-billeder af rummet og af skader, der var der i forvejen. Tag billeder af det, der bliver lukket inde, og af materialer og typeskilte. Slut med efter-billeder fra samme vinkel som før-billederne, og tag billeder af afvigelser og ekstraarbejde."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvilken app er bedst til fotodokumentation på sagen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Det afhænger af, hvad billederne skal bruges til. Skal kunden have en færdig PDF fra dig, passer Billederapport. Skal hele byggeholdet dele billeder på tegninger og fordele opgaver, er et byggestyringssystem bedre. Er det kun til dig selv, kan en delt billedmappe være nok."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Findes der en billig app til dokumentation af udført arbejde?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Billederapport koster 199 kr om måneden ekskl. moms for hele firmaet. Prisen er den samme, uanset om I er to eller femten, og der er ikke loft over rapporter og billeder. Du kan prøve gratis i 14 dage uden at indtaste et kort."
               }
             },
             {
@@ -1391,31 +1445,31 @@ button {
               "name": "Kan billederne bruges som KS-dokumentation?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Billeder ved hvert kontrolpunkt er en stor del af KS-dokumentationen på en byggesag. Arbejder du efter en fast KS-plan, kan punkterne ligge som skabelon i appen, så billederne havner det rigtige sted. Læs mere om KS-dokumentation på billederapport.dk/ks-dokumentation."
+                "text": "Ja, når de ligger ved et kontrolpunkt med resultat, dato og navn. Løse billeder er ikke nok. Læg punkterne fra sagens kontrolplan ind som skabelon, og læs mere om KS-dokumentation."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan jeg sende rapporten som kvittering for udført arbejde?",
+              "name": "Kommer dato og tidspunkt på billederne?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja — det er præcis det, den er. Når du afslutter opgaven, samler appen billeder, tjekliste og noter i én PDF med dit logo og dine kontaktoplysninger, og kunden får den på mail med det samme. Kunden står med en pæn kvittering for det udførte arbejde, og du har en kopi arkiveret pr. kunde."
+                "text": "Nej, ikke på selve billederne. PDF’en viser datoen, hvor rapporten er afsluttet, og hvem der har udført arbejdet. Er et bestemt tidspunkt vigtigt, så skriv det i teksten ved punktet, og behold originalbilledet på telefonen."
               }
             },
             {
               "@type": "Question",
-              "name": "Virker det med både firma- og privatkunder?",
+              "name": "Hvad hvis kunden klager et halvt år senere?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Kundekartoteket rummer både privatkunder og firmakunder, så du kan bruge samme app hos boligejeren, ejendomsselskabet og hovedentreprenøren. Rapporterne arkiveres pr. kunde, så du altid kan finde tidligere opgaver frem igen."
+                "text": "Så finder du rapporten frem på kunden og kan se, hvordan der så ud før og efter. Du kan sende PDF’en igen fra appen. Den afgør ikke, hvem der har ret, men den viser, hvordan arbejdet så ud, da du gik."
               }
             },
             {
               "@type": "Question",
-              "name": "Hvad koster det pr. svend?",
+              "name": "Skal svendene installere noget?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ingenting ekstra. Billederapport koster 199 kr om måneden ekskl. moms for hele firmaet — med ubegrænset antal brugere, kunder og rapporter. Om I er to mand eller femten, er prisen den samme."
+                "text": "Nej. Appen kører i telefonens browser. Svendene får en invitation på mail, logger ind på app.billederapport.dk og kan lægge den på hjemmeskærmen."
               }
             },
             {
@@ -1424,30 +1478,6 @@ button {
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal på loftet eller i kælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Hvordan får jeg flere anmeldelser ud af det?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Hver rapport kan indeholde et anmeldelses-link og en QR-kode til din Trustpilot- eller Google-profil. Kunden får rapporten, mens oplevelsen stadig er frisk, og ét klik fører direkte til anmeldelsen — det er dér, stjernerne kommer fra."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Skal svendene installere noget?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Nej. Billederapport er en PWA, der kører i telefonens browser. Svendene åbner app.billederapport.dk, logger ind og tilføjer den til hjemmeskærmen — så ligger den som en app, uden App Store og uden opdateringer, der skal rulles ud."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Hvad hvis kunden klager et halvt år senere?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Så finder du kunden frem i appen og har alle rapporter med før- og efter-billeder liggende pr. kunde, med dato og navn på den, der lavede dem. Du kan se præcis, hvordan arbejdet så ud, da du forlod adressen — og sende dokumentationen igen med få klik. Det afgør de fleste diskussioner, før de bliver til sager."
               }
             }
           ]
@@ -1507,12 +1537,10 @@ button {
         <div class="container hero-grid">
           <div class="hero-copy">
             <h1>
-              Dokumentationen er klaret,
-              før du sætter dig i bilen.
+              Dokumentationen er klaret, før du sætter dig i bilen.
             </h1>
             <p class="lede">
-              Tag før- og efter-billeder af arbejdet, skriv to linjer, og send
-              en pæn PDF med dit logo til kunden — så aftenerne er dine igen.
+              Tag billeder før, under og efter arbejdet, skriv to linjer, og send en PDF med dit logo til kunden. Så slipper du for at lede i kamerarullen bagefter.
             </p>
 
             <div class="cta-row">
@@ -1540,7 +1568,7 @@ button {
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Kvittering til kunden med det samme
+                PDF på mail til kunden fra adressen
               </li>
             </ul>
           </div>
@@ -1591,7 +1619,7 @@ button {
       <!-- STRIP / SOCIAL PROOF -->
       <section class="strip" aria-label="Bruges til">
         <div class="container strip-inner">
-          <span class="strip-text">Bruges af håndværkere i alle fag</span>
+          <span class="strip-text">Til håndværkere i alle fag</span>
           <ul class="strip-icons">
             <li>VVS</li>
             <li>El</li>
@@ -1602,42 +1630,139 @@ button {
         </div>
       </section>
 
+      <!-- GUIDE -->
+      <section id="billeder" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Billede dokumentation til håndværkere: de billeder, du skal tage.</h2>
+            <p class="section-lede">
+              God billeddokumentation viser, hvordan der så ud, før du gik i gang, hvad der blev lavet undervejs, og hvordan arbejdet blev afleveret. Fem slags billeder dækker de fleste opgaver, uanset om du er VVS’er, elektriker, tømrer eller maler.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Billede</th><th scope="col" role="columnheader">Det skal du have med</th><th scope="col" role="columnheader">Det kan du bruge det til</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Før arbejdet</th>
+                  <td role="cell" data-label="Det skal du have med">Hele rummet og et nærbillede af det, du skal arbejde på. Tag også skader, der var der i forvejen.</td>
+                  <td class="step-where" role="cell" data-label="Det kan du bruge det til">Ingen tvivl om, hvem der lavede ridsen</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Det, der bliver lukket inde</th>
+                  <td role="cell" data-label="Det skal du have med">Rør, kabler, membran, isolering og samlinger, før de forsvinder bag væg, loft eller fliser.</td>
+                  <td class="step-where" role="cell" data-label="Det kan du bruge det til">Kan aldrig tages igen</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Materialer og typeskilte</th>
+                  <td role="cell" data-label="Det skal du have med">Produkt, model og serienummer, og batchnummer, hvis det står på emballagen.</td>
+                  <td class="step-where" role="cell" data-label="Det kan du bruge det til">Reklamation og reservedele</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Efter arbejdet</th>
+                  <td role="cell" data-label="Det skal du have med">Samme vinkel som før-billedet, så man kan se forskellen. Både helhed og detaljer.</td>
+                  <td class="step-where" role="cell" data-label="Det kan du bruge det til">Kvittering til kunden</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Afvigelser og ekstraarbejde</th>
+                  <td role="cell" data-label="Det skal du have med">Det, der ikke kunne laves som aftalt, eller som kunden bad om undervejs. Skriv to linjer til.</td>
+                  <td class="step-where" role="cell" data-label="Det kan du bruge det til">Forklarer fakturaen</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXAMPLE -->
+      <section id="eksempel" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Eksempel: dokumentation af et nyt badeværelsesgulv.</h2>
+              <p class="section-lede">
+                Opgaven er opdigtet. Læg mærke til, at teksten er kort. Billedet viser, hvordan det ser ud, og teksten siger det, billedet ikke kan vise.
+              </p>
+            </div>
+
+            <div class="table-wrap">
+              <table class="steps steps-stack" role="table">
+                <thead role="rowgroup">
+                  <tr role="row"><th scope="col" role="columnheader">Punkt i rapporten</th><th scope="col" role="columnheader">Teksten</th><th scope="col" role="columnheader">Billeder</th></tr>
+                </thead>
+                <tbody role="rowgroup">
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Før arbejdet</th>
+                    <td role="cell" data-label="Teksten">Gulv med revnede fliser omkring afløbet. Hak i dørkarmen var der ved ankomst.</td>
+                    <td class="step-where" role="cell" data-label="Billeder">Rummet fra døren, afløb, dørkarm med pil</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Skjulte installationer</th>
+                    <td role="cell" data-label="Teksten">Nyt afløb monteret og prøvet med vand i 15 minutter, tæt. Membran påført, også op ad væggen.</td>
+                    <td class="step-where" role="cell" data-label="Billeder">Afløb, membran i hjørner, membran på hele gulvet</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Materialer</th>
+                    <td role="cell" data-label="Teksten">Membran og fliseklæb som aftalt i tilbuddet.</td>
+                    <td class="step-where" role="cell" data-label="Billeder">Etiketter med batchnummer</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Ekstraarbejde</th>
+                    <td role="cell" data-label="Teksten">Undergulvet var råddent på ca. 0,5 m² ved væggen. Skiftet efter aftale med kunden på telefon samme dag.</td>
+                    <td class="step-where" role="cell" data-label="Billeder">Rådden plade med cirkel, ny plade</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Efter arbejdet</th>
+                    <td role="cell" data-label="Teksten">Fliser og fuger færdige. Kunden har fået at vide, hvornår gulvet må tages i brug.</td>
+                    <td class="step-where" role="cell" data-label="Billeder">Rummet fra døren, fald mod afløb</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-secondary" href="/#rapport">Se en eksempel-rapport som PDF</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- FEATURES -->
       <section id="features" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Dokumentationen laves, mens du alligevel står der.</h2>
+            <h2>En app til fotodokumentation, ikke endnu en billedmappe.</h2>
             <p class="section-lede">
-              Billederapport er bygget til hverdagen mellem opgaver: billeder,
-              tjekliste og to linjers note samles i én rapport, der er sendt til
-              kunden, før værktøjet er pakket.
+              I kamerarullen ligger billederne efter dato. I Billederapport ligger de ved den opgave, den kunde og det punkt, de handler om.
             </p>
           </div>
 
           <dl class="features">
             <div class="feature">
-              <dt>Hurtig dokumentation mellem opgaver</dt>
-              <dd>Tag billederne, mens du pakker sammen. Rapporten er skrevet og sendt, inden du taster næste adresse ind i GPS'en.</dd>
+              <dt>Tag billedet i rapporten</dt>
+              <dd>Brug kameraet i appen, eller vælg billeder, du allerede har taget. De lægger sig ved det punkt, du står i.</dd>
             </div>
             <div class="feature">
-              <dt>Før og efter-billeder</dt>
-              <dd>Kunden ser forskellen sort på hvidt — og du har beviset liggende, hvis der bliver klaget et halvt år senere.</dd>
+              <dt>Pil eller cirkel</dt>
+              <dd>Vis præcis, hvilken samling eller ridse du mener. Markeringen kommer med i PDF’en.</dd>
             </div>
             <div class="feature">
-              <dt>Anmeldelses-link i rapporten</dt>
-              <dd>Tilfredse kunder sendes direkte til dit Trustpilot- eller Google-link i bunden af hver rapport — mens oplevelsen er frisk.</dd>
+              <dt>Skabelon til opgaven</dt>
+              <dd>Start med standardskabelonen “Før og Efter”, eller lav din egen. Punkter kan mærkes “Foto kræves”, så svendene kan se, hvor der skal et billede.</dd>
             </div>
             <div class="feature">
-              <dt>Branded PDF der styrker firmaet</dt>
-              <dd>Dit logo, dine farver og dine kontaktoplysninger på hver eneste rapport. Det ser professionelt ud hos kunden.</dd>
+              <dt>PDF med dit logo</dt>
+              <dd>Kunden får billeder og tekst i ét dokument med firmanavn, logo, dato, og hvem der har udført arbejdet.</dd>
             </div>
             <div class="feature">
-              <dt>Egne skabeloner til opgaverne</dt>
-              <dd>Lav dine egne punkter med hjælpetekst, og markér, hvor der skal være foto. Så ved svendene, hvad der skal dokumenteres.</dd>
+              <dt>Link til anmeldelser</dt>
+              <dd>Læg dit Trustpilot- eller Google-link ind én gang. Så står det med en QR-kode i dine rapporter.</dd>
             </div>
             <div class="feature">
-              <dt>GDPR og EU-hosting</dt>
-              <dd>Kundedata hostes i EU, databehandleraftale er klar fra dag ét, og du kan eksportere eller slette alt med ét klik.</dd>
+              <dt>Find opgaven igen</dt>
+              <dd>Søg på kunde eller titel. Alle rapporter til samme kunde ligger samlet.</dd>
             </div>
           </dl>
         </div>
@@ -1648,7 +1773,7 @@ button {
         <div class="container">
           <div class="well">
             <div class="section-head">
-              <h2>Fra første billede til sendt rapport — på adressen.</h2>
+              <h2>Fra første billede til sendt rapport.</h2>
             </div>
 
             <div class="table-wrap">
@@ -1660,20 +1785,20 @@ button {
                   <tr>
                     <td class="step-n">1</td>
                     <th scope="row">Før du går i gang</th>
-                    <td>Åbn appen, vælg kunden i kartoteket, og tag før-billeder af opgaven. Det tager under et minut — og skabelonen holder styr på resten.</td>
-                    <td class="step-where">Før arbejdet</td>
+                    <td>Opret rapporten på kunden, og tag før-billederne. Så er de også der, når du får travlt.</td>
+                    <td class="step-where">Ved ankomst</td>
                   </tr>
                   <tr>
                     <td class="step-n">2</td>
-                    <th scope="row">Gør arbejdet færdigt</th>
-                    <td>Tag efter-billeder, kryds tjeklisten af, og skriv to linjers note. Sæt pil eller cirkel på det, kunden skal lægge mærke til.</td>
-                    <td class="step-where">Efter arbejdet</td>
+                    <th scope="row">Undervejs</th>
+                    <td>Tag billeder, hver gang noget er ved at blive lukket. Skriv ekstraarbejde ned, mens aftalen er frisk.</td>
+                    <td class="step-where">Under arbejdet</td>
                   </tr>
                   <tr>
                     <td class="step-n">3</td>
-                    <th scope="row">Send og kør videre</th>
-                    <td>Tryk "Afslut". Kunden får en branded PDF på mail med det samme, og rapporten arkiveres pr. kunde, så du altid kan finde den frem igen.</td>
-                    <td class="step-where">Kundens mail</td>
+                    <th scope="row">Afslut og send</th>
+                    <td>Tag efter-billederne, tryk “Afslut rapport” og derefter “Send til kunde”.</td>
+                    <td class="step-where">Før du kører</td>
                   </tr>
                 </tbody>
               </table>
@@ -1682,131 +1807,72 @@ button {
         </div>
       </section>
 
-      <!-- WHY -->
-      <section class="section">
+      <!-- CONSTRUCTION, MISTAKES -->
+      <section id="byggeri" class="section">
         <div class="container">
-          <div class="why-copy" style="max-width: 760px;">
-            <h2>Papirarbejdet skal ikke med hjem på spisebordet.</h2>
+          <div class="section-head">
+            <h2>Fotodokumentation i byggeriet: tag billedet, før der lukkes.</h2>
             <p class="section-lede">
-              De fleste håndværkere dokumenterer allerede — billederne ligger
-              bare i kamerarullen, og rapporten venter til efter aftensmaden.
-              Billederapport flytter arbejdet ud på adressen, hvor det tager to
-              minutter i stedet for en aften.
+              På en byggeplads er der ofte kun en dag eller to, hvor arbejdet kan ses. Her er de steder, hvor billedet er mest værd bagefter.
             </p>
-
-            <ul class="why-list">
-              <li>
-                <strong>Færdig på stedet.</strong> Ingen billeder der skal
-                "ordnes senere", ingen mapper på skrivebordet. Rapporten laves,
-                mens du alligevel står der — og er sendt, før du kører.
-              </li>
-              <li>
-                <strong>Hvis kunden klager.</strong> Rapporten med før- og
-                efter-billeder ligger arkiveret pr. kunde. Det afgør de fleste
-                diskussioner, før de når at blive til sager.
-              </li>
-              <li>
-                <strong>Flere anmeldelser.</strong> Anmeldelses-linket ligger i
-                hver eneste rapport, så tilfredse kunder bliver til stjerner på
-                Trustpilot eller Google — uden at du skal bede om det.
-              </li>
-              <li>
-                <strong>Uafhængigt dansk firma.</strong> Billederapport drives af
-                12F ApS — vi er ikke ejet af en kæde, en grossist eller et
-                forsikringsselskab. Dine kunder er dine.
-              </li>
-              <li>
-                <strong>Også til service og KS.</strong> Samme app laver <a href="/servicerapport-app/">servicerapporter</a>, <a href="/ks-dokumentation/">KS-dokumentation</a>, <a href="/tagrapport-app/">tagrapporter</a> og <a href="/elinstallatoer-dokumentation/">dokumentation for elinstallatører</a> — én pris for det hele.
-              </li>
-            </ul>
           </div>
-        </div>
-      </section>
 
-      <!-- GUIDE -->
-      <section id="billeder" class="section">
-        <div class="container">
-          <div class="why-copy">
-            <h2>Billede dokumentation til håndværkere: de billeder, du skal tage.</h2>
-            <p class="section-lede">
-              God billede dokumentation viser, hvordan der så ud, før du gik i
-              gang, hvad der blev lavet undervejs, og hvordan arbejdet blev
-              afleveret. Fem slags billeder dækker de fleste opgaver, uanset
-              om du er VVS'er, elektriker, tømrer eller maler.
-            </p>
-
-            <ul class="why-list">
-              <li>
-                <strong>Før-billeder.</strong> Et oversigtsbillede af rummet og
-                nærbilleder af det, du skal arbejde på. Tag også billeder af
-                skader, der var der i forvejen, så der ikke senere er tvivl om,
-                hvem der lavede dem.
-              </li>
-              <li>
-                <strong>Det, der bliver lukket inde.</strong> Rør, kabler,
-                membran, isolering og samlinger, før de forsvinder bag væg,
-                loft eller fliser. Bagefter kan ingen se dem, heller ikke dig.
-              </li>
-              <li>
-                <strong>Materialer og typeskilte.</strong> Produkt, typeskilt og
-                serienummer, og batch- eller lotnummer, hvor det står på
-                emballagen. Så kan du finde det frem, hvis der kommer en
-                reklamation.
-              </li>
-              <li>
-                <strong>Efter-billeder.</strong> Fra samme vinkel som
-                før-billedet, så forskellen kan ses. Tag både oversigt og
-                detaljer.
-              </li>
-              <li>
-                <strong>Afvigelser og ekstraarbejde.</strong> Noget, der ikke
-                kunne laves som aftalt, eller noget, kunden bad om undervejs. Et
-                billede og to linjers note sparer en diskussion om fakturaen.
-              </li>
-            </ul>
-
-            <h3 style="margin-top: 2rem;">Sådan bliver billederne til dokumentation</h3>
-            <ul class="why-list">
-              <li>
-                <strong>Dato og navn på rapporten.</strong> PDF'en viser, hvornår
-                rapporten er afsluttet, og hvem der har lavet den.
-              </li>
-              <li>
-                <strong>Billedet ved det punkt, det hører til.</strong> Ikke
-                spredt i kamerarullen mellem ferie- og børnebilleder, men samlet
-                i rapporten for den opgave og den kunde.
-              </li>
-              <li>
-                <strong>Markér det, du mener.</strong> Pile og cirkler på
-                billedet viser kunden præcis, hvor revnen eller samlingen er.
-              </li>
-              <li>
-                <strong>Send det, mens du er der.</strong> Kunden får PDF'en på
-                mail, inden du kører, og du har en kopi liggende pr. kunde.
-              </li>
-            </ul>
-
-            <h3 style="margin-top: 2rem;">Når dokumentationen skal mere end til kunden</h3>
-            <ul class="why-list">
-              <li>
-                <strong>Kvalitetssikring.</strong> Arbejder du efter en KS-ordning
-                eller et udbud, skal billederne ofte følge en fast plan. Se
-                <a href="/ks-dokumentation/">KS-dokumentation i appen</a> og den
-                gratis <a href="/ks-skabelon/">KS-skabelon</a>.
-              </li>
-              <li>
-                <strong>Aflevering og mangler.</strong> Ved aflevering af en
-                entreprise kan billederne kobles til en
-                <a href="/mangelliste-skabelon/">mangelliste</a> eller en
-                <a href="/afleveringsforretning-app/">afleveringsforretning</a>.
-              </li>
-              <li>
-                <strong>Service og skader.</strong> Til faste serviceeftersyn er
-                der en <a href="/servicerapport-skabelon/">servicerapport-skabelon</a>,
-                og finder du en vandskade, kan du lave en
-                <a href="/skadesrapport-app/">skadesrapport</a> i samme app.
-              </li>
-            </ul>
+          <div class="table-wrap">
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Fase</th><th scope="col" role="columnheader">Fotografér</th><th scope="col" role="columnheader">Vis også</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Jord og kloak</th>
+                  <td role="cell" data-label="Fotografér">Rør, samlinger og faskine, før der fyldes til.</td>
+                  <td class="step-where" role="cell" data-label="Vis også">Dybde og afstand til hus med målebånd</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Fundament</th>
+                  <td role="cell" data-label="Fotografér">Armering og rørgennemføringer, før der støbes.</td>
+                  <td class="step-where" role="cell" data-label="Vis også">Tegningens modullinje på et skilt eller papir</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Tag og ydervæg</th>
+                  <td role="cell" data-label="Fotografér">Undertag, inddækninger, vindspærre og isolering.</td>
+                  <td class="step-where" role="cell" data-label="Vis også">Hvilken side af huset det er</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Indvendige vægge</th>
+                  <td role="cell" data-label="Fotografér">Dampspærre, el og vand, før gipsen sættes op.</td>
+                  <td class="step-where" role="cell" data-label="Vis også">Dør eller vindue, så væggen kan kendes</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Vådrum</th>
+                  <td role="cell" data-label="Fotografér">Membran i hjørner, ved rør og ved afløb.</td>
+                  <td class="step-where" role="cell" data-label="Vis også">Hele rummet, før fliserne sættes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="why-copy" style="max-width: 760px;">
+          <h3 style="margin-top: 48px;">Fem fejl, der gør billederne svære at bruge</h3>
+          <ul class="why-list">
+            <li>
+              <strong>Kun nærbilleder.</strong> Et rør ligner et andet. Tag altid et billede, hvor rummet kan genkendes.
+            </li>
+            <li>
+              <strong>Ingen størrelse.</strong> Læg en tommestok ved revnen, eller hold målebåndet mod røret.
+            </li>
+            <li>
+              <strong>Titlen er “Opgave”.</strong> Skriv adresse, rum og arbejde, fx “Birkevej 5, bad 1. sal, nyt gulv”. Så kan du søge den frem.
+            </li>
+            <li>
+              <strong>Mørke og slør.</strong> Tænd lampen, tør linsen af, og se på billedet, før væggen lukkes.
+            </li>
+            <li>
+              <strong>Uvedkommende på billedet.</strong> Undgå ansigter og private ting, der ikke har med opgaven at gøre.
+            </li>
+          </ul>
+          <p class="section-lede">
+            Kræver kunden kontrolplan og løbende kontrol, er det <a href="/ks-dokumentation/">KS-dokumentation</a>, du skal lave. Til faste eftersyn af anlæg passer <a href="/servicerapport-app/">servicerapporten</a> bedre, og ved en skade <a href="/skadesrapport-app/">skadesrapporten</a>. Det er samme app og samme pris. Billederapport drives af 12F ApS, som ikke er ejet af en kæde eller en grossist.
+          </p>
           </div>
         </div>
       </section>
@@ -1829,14 +1895,14 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Rapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Svende og kunder</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Dit logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>Anmeldelses-link i hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -1849,7 +1915,7 @@ button {
       <section id="faq" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Det håndværkere plejer at spørge om.</h2>
+            <h2>Spørgsmål om billeddokumentation.</h2>
           </div>
 
           <div class="faq-list">
@@ -1861,9 +1927,10 @@ button {
                 </svg>
               </summary>
               <p>
-                Billede dokumentation er de billeder, du tager før, under og efter en opgave, samlet med en kort note. Den viser kunden, hvad der er lavet, og giver dig noget at gå tilbage til, hvis der senere kommer spørgsmål. I Billederapport samles billederne i en PDF med dit logo, som kunden får på mail, inden du kører.
+                Billede dokumentation er de billeder, du tager før, under og efter en opgave, samlet med en kort note. Den viser kunden, hvad der er lavet, og giver dig noget at gå tilbage til, hvis der senere kommer spørgsmål.
               </p>
             </details>
+
             <details class="faq-item">
               <summary>
                 <span class="faq-q">Hvilke billeder skal en håndværker tage?</span>
@@ -1872,9 +1939,34 @@ button {
                 </svg>
               </summary>
               <p>
-                Tag <a href="#billeder">før-billeder</a> af rummet og af skader, der var der i forvejen. Tag billeder af det, der bliver lukket inde, fx rør, kabler og membran, og af materialer og typeskilte. Slut med efter-billeder fra samme vinkel som før-billederne, og tag billeder af afvigelser og ekstraarbejde.
+                Tag <a href="#billeder">før-billeder</a> af rummet og af skader, der var der i forvejen. Tag billeder af det, der bliver lukket inde, og af materialer og typeskilte. Slut med efter-billeder fra samme vinkel som før-billederne, og tag billeder af afvigelser og ekstraarbejde.
               </p>
             </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvilken app er bedst til fotodokumentation på sagen?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Det afhænger af, hvad billederne skal bruges til. Skal kunden have en færdig PDF fra dig, passer Billederapport. Skal hele byggeholdet dele billeder på tegninger og fordele opgaver, er et byggestyringssystem bedre. Er det kun til dig selv, kan en delt billedmappe være nok.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Findes der en billig app til dokumentation af udført arbejde?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Billederapport koster 199 kr om måneden ekskl. moms for hele firmaet. Prisen er den samme, uanset om I er to eller femten, og der er ikke loft over rapporter og billeder. Du kan prøve gratis i 14 dage uden at indtaste et kort.
+              </p>
+            </details>
+
             <details class="faq-item">
               <summary>
                 <span class="faq-q">Kan billederne bruges som KS-dokumentation?</span>
@@ -1883,42 +1975,43 @@ button {
                 </svg>
               </summary>
               <p>
-                Ja. Billeder ved hvert kontrolpunkt er en stor del af KS-dokumentationen på en byggesag. Arbejder du efter en fast KS-plan, kan punkterne ligge som skabelon i appen, så billederne havner det rigtige sted. Læs mere om <a href="/ks-dokumentation/">KS-dokumentation</a>.
-              </p>
-            </details>
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Kan jeg sende rapporten som kvittering for udført arbejde?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                Ja — det er præcis det, den er. Når du afslutter opgaven, samler appen billeder, tjekliste og noter i én PDF med dit logo og dine kontaktoplysninger, og kunden får den på mail med det samme. Kunden står med en pæn kvittering for det udførte arbejde, og du har en kopi arkiveret pr. kunde.
+                Ja, når de ligger ved et kontrolpunkt med resultat, dato og navn. Løse billeder er ikke nok. Læg punkterne fra sagens kontrolplan ind som skabelon, og læs mere om <a href="/ks-dokumentation/">KS-dokumentation</a>.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Virker det med både firma- og privatkunder?</span>
+                <span class="faq-q">Kommer dato og tidspunkt på billederne?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Kundekartoteket rummer både privatkunder og firmakunder, så du kan bruge samme app hos boligejeren, ejendomsselskabet og hovedentreprenøren. Rapporterne arkiveres pr. kunde, så du altid kan finde tidligere opgaver frem igen.
+                Nej, ikke på selve billederne. PDF’en viser datoen, hvor rapporten er afsluttet, og hvem der har udført arbejdet. Er et bestemt tidspunkt vigtigt, så skriv det i teksten ved punktet, og behold originalbilledet på telefonen.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvad koster det pr. svend?</span>
+                <span class="faq-q">Hvad hvis kunden klager et halvt år senere?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ingenting ekstra. Billederapport koster 199 kr om måneden ekskl. moms for hele firmaet — med ubegrænset antal brugere, kunder og rapporter. Om I er to mand eller femten, er prisen den samme.
+                Så finder du rapporten frem på kunden og kan se, hvordan der så ud før og efter. Du kan sende PDF’en igen fra appen. Den afgør ikke, hvem der har ret, men den viser, hvordan arbejdet så ud, da du gik.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Skal svendene installere noget?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Nej. Appen kører i telefonens browser. Svendene får en invitation på mail, logger ind på app.billederapport.dk og kan lægge den på hjemmeskærmen.
               </p>
             </details>
 
@@ -1931,42 +2024,6 @@ button {
               </summary>
               <p>
                 Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal på loftet eller i kælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Hvordan får jeg flere anmeldelser ud af det?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                Hver rapport kan indeholde et anmeldelses-link og en QR-kode til din Trustpilot- eller Google-profil. Kunden får rapporten, mens oplevelsen stadig er frisk, og ét klik fører direkte til anmeldelsen — det er dér, stjernerne kommer fra.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Skal svendene installere noget?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                Nej. Billederapport er en PWA, der kører i telefonens browser. Svendene åbner app.billederapport.dk, logger ind og tilføjer den til hjemmeskærmen — så ligger den som en app, uden App Store og uden opdateringer, der skal rulles ud.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Hvad hvis kunden klager et halvt år senere?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                Så finder du kunden frem i appen og har alle rapporter med før- og efter-billeder liggende pr. kunde, med dato og navn på den, der lavede dem. Du kan se præcis, hvordan arbejdet så ud, da du forlod adressen — og sende dokumentationen igen med få klik. Det afgør de fleste diskussioner, før de bliver til sager.
               </p>
             </details>
           </div>
