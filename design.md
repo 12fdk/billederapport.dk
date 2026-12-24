@@ -4,7 +4,7 @@ The single source of truth for the visual language of `billederapport.dk`. Match
 
 The system is adapted from **Cadrify** (designmd.ai, `eugene-mccarthy/cadrify`): quiet operational software that looks like a well-run public service, not a start-up landing page. It replaced the earlier cream-paper-and-orange system in December 2026 because that look had become the default output of AI site generators and no longer set Billederapport apart.
 
-> **Migration status (2026-12-06).** Every page, the 404 page, the logo, the icons, the app (app repo PR #383) and the framed app screenshots follow this system. Still in the old orange look: the example PDF report and the OG cards. See the "Migration checklist" at the end of this file.
+> **Migration status (2026-12-24).** Finished: every page, the logo, the icons, the app, the framed screenshots, the example PDF and the OG cards follow this system.
 
 ## Design principles
 
@@ -231,7 +231,7 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 
 - **Logo mark:** the document-and-photo mark is kept but recoloured: document `--ink`, photo white with a `--ink` stroke, landscape `--ink`, the sun `--brand`. Light and dark variants in `assets/logo/` (`logo-color.svg`, `logo-dark.svg`), 26×26 in the nav, 24×24 in the footer. The orange sun is retired.
 - **Favicon and app icons:** regenerate from the recoloured mark at the existing sizes.
-- **OG cards:** `assets/og/og-card.png` plus one per vertical page, 1200×630, captured from the page's own hero in light mode exactly as before. Recapture every card after the migration.
+- **OG cards:** `assets/og/og-card.png` plus one per page, 1200×630, captured from the page's own hero in light mode with only the brand, headline, lede and phone. Run `make og-cards` after changing a headline, lede or hero screenshot.
 - **No raster decoration.** The phone screenshots and the report images are the only raster content. No stock photography, no illustration.
 
 ## Accessibility
@@ -305,5 +305,5 @@ Work in this order so the live site never mixes the two systems for long:
 2. ~~**Components.**~~ Done 2026-12-06, including the 404 page. Rebuild header, hero (fact row, upright phone), strip, features (definition list), steps (table), quote well, pricing card, carousel chrome, FAQ, CTA well and footer per this document. Delete the gradient blobs, the plan badge and the accent ring.
 3. ~~**Logo and icons.**~~ Done 2026-12-06 (dark variant: light ink, sun `#6FAF95` so it reads on the dark canvas). The app repo's own `logo/` assets are part of step 4. Recolour `assets/logo/*.svg`, regenerate favicon and app icons.
 4. ~~**App.**~~ Done 2026-12-06 in app repo PR #383. Port the same tokens to `app.billederapport.dk/sites/app/src/app.css` (Inter stays as the app font). Issue #380 there currently aligns the app to the *old* palette; redirect it to this one before merging.
-5. **Screenshots, report and OG cards.** Screenshots done 2026-12-06 (`make import-screenshots`), including a real trade screenshot in every vertical page's hero. Still to do: the example PDF (`make import-report-pdf`) from the restyled app, then every OG card. The OG cards show the hero, so recapture them after the screenshots.
-6. **Check.** Light and dark, 360 / 760 / 1200 px, contrast of every state pill, `lastmod` bumps.
+5. ~~**Screenshots, report and OG cards.**~~ Done 2026-12-24 (`make import-screenshots`, `make import-report-pdf`, `make og-cards`).
+6. ~~**Check.**~~ Done 2026-12-24. Light and dark, 360 / 760 / 1200 px, contrast of every state pill, `lastmod` bumps.
