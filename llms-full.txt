@@ -209,7 +209,7 @@ Billederapport har dedikerede sider for de vigtigste brancher. Kernefunktionerne
 
 ### Skadesrapport-app — <https://billederapport.dk/skadesrapport-app/>
 
-Til skadesservice, forsikring og taksation. "Skadesrapport-app til forsikring, taksation og skadesservice." Dokumentér skaden på stedet med billeder, pile og cirkler, og send kunden en branded PDF, før du forlader adressen. En firmakunde kan have ekstra modtagere, fx taksator, og PDF'en kan hentes og sendes videre til forsikringsselskabet. Rapporten samler billeder, tjekliste, status og noter og viser dato, og hvem der har lavet den. Kameraets metadata (EXIF, GPS) følger ikke med ind i rapporten. GDPR/databehandleraftale er på plads til billeder af private hjem.
+Til skadesservice, håndværkere og taksatorer. "Kunden har skadesrapporten, før du kører fra skadestedet." Hvad en skadesrapport skal indeholde, et opdigtet eksempel på en vandskade med fugtmålinger, hvem der læser rapporten, og hvad skadelidte selv skal gøre efter forsikringsaftaleloven. PDF'en går til kunden, som kan sende den videre til selskabet. Tidsstempel og GPS følger ikke med på billederne.
 
 ### Servicerapport-app — <https://billederapport.dk/servicerapport-app/>
 
@@ -225,19 +225,19 @@ Til professionelle skadedyrsfirmaer. "Skadedyrsrapporten er sendt, før du køre
 
 ### Rottespærre-servicerapport — <https://billederapport.dk/rottespaerre-servicerapport/>
 
-Til kloakmestre og kloak-/rotteservice. "Servicekontrollen dokumenteret, inden dækslet er lagt på." Fast tjekliste til servicekontrol af rottespærrer (rensning, klapfunktion, fastgørelse), billeder før/efter rensning, og en færdig PDF-servicerapport til kunden. På en firmakunde kan boligforening eller administrator stå som ekstra modtager. Tidligere rapporter ligger på kunden til næste kontrol. Siden viser en eksempel-rapport (rottespærre-servicekontrol, 3 sider, PDF) med opdigtede kundeoplysninger.
+Til kloakmestre og kloak- og rotteservice. "Service af rottespærrer, dokumenteret før dækslet er på." Hvad en service skal omfatte, hvor tit spærren bør ses efter (Teknologisk Institut, Rørcenter-anvisning 032: én gang om året ved parcelhuse, hver 3.-6. måned ved skoler og større byggerier), hvad der bør stå i en serviceaftale, hvem der må servicere og montere, og fem typiske fejl. Siden viser en eksempel-rapport (3 sider, PDF) med opdigtede kundeoplysninger.
 
 ### Inspektionsrapport-app — <https://billederapport.dk/inspektionsrapport-app/>
 
-Til bygningssagkyndige, ejendomsinspektører og rådgivende inspektører. Faste skabeloner pr. inspektionstype (bygningsgennemgang, flyttesyn, årsgennemgang) sikrer ensartet kvalitet, uanset hvem der inspicerer. Billeddokumentation pr. punkt, historik pr. ejendom, og en branded PDF til boligejer, køber eller administrator — sendt samme dag. Billederapport er til fri inspektions- og fotodokumentation og erstatter ikke huseftersynsordningens lovregulerede tilstandsrapport.
+Til bygningssagkyndige, ejendomsinspektører og rådgivere. "Inspektionsrapporten er færdig, når du går fra ejendommen." Hvad en inspektionsrapport skal indeholde, et opdigtet eksempel fra en etageejendom, hvad ejer, administrator, håndværker og køber kigger efter, og forskellen på en inspektionsrapport og en tilstandsrapport. Billederapport laver ikke tilstandsrapporter.
 
 ### Byggetilsyn-app — <https://billederapport.dk/byggetilsyn-app/>
 
-Til byggeledere, tilsynsfolk og bygherrerådgivere. Tilsyn pr. fag og etape, mangellister med foto og status, før/efter-billeder af udbedringer, og en branded PDF til bygherren, med entreprenør og rådgiver som ekstra modtagere på en firmakunde. Rapporterne ligger på kunden og kan findes frem ved aflevering samt 1- og 5-årsgennemgang.
+Til byggeledere, tilsynsfolk og bygherrerådgivere. "Tilsynsrapporten er sendt, før du forlader pladsen." Hvad en tilsynsrapport skal indeholde, et opdigtet eksempel før en støbning, forskellen på tilsyn, kvalitetssikring og mangelliste, og hvad AB 18 siger om tilsynet. Appen er ikke et byggestyringssystem og har ingen felter til ansvarlig, frist eller "løst".
 
 ### Fotodokumentation til håndværkere — <https://billederapport.dk/fotodokumentation-haandvaerker/>
 
-Til håndværkere og servicemontører i alle fag (VVS, el, tømrer, murer, maler, kloak, tag). Før/efter-billeder af udført arbejde, to linjers note, og en pæn PDF med firmaets logo som kvittering til kunden — færdig før bilen starter. Anmeldelses-link og QR-kode i bunden af hver rapport gør tilfredse kunder til anmeldelser. Ingen aften-administration. Siden forklarer også, hvilke billeder en håndværker bør tage: før-billeder (også af eksisterende skader), det der lukkes inde (rør, kabler, membran), materialer og typeskilte, efter-billeder fra samme vinkel samt afvigelser og ekstraarbejde.
+Til håndværkere i alle fag. "Dokumentationen er klaret, før du sætter dig i bilen." Fem slags billeder, en håndværker bør tage: før, det der lukkes inde, materialer og typeskilte, efter, samt afvigelser og ekstraarbejde. Med et opdigtet eksempel fra et badeværelsesgulv, en liste over, hvad der skal fotograferes, før der lukkes, og typiske fejl. Kunden får en PDF med firmaets logo.
 
 ### Afleveringsforretning-app — <https://billederapport.dk/afleveringsforretning-app/>
 
