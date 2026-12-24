@@ -255,7 +255,7 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 ## Voice & content
 
 - **Danish, plain, direct.** Short sentences. Say what a thing does. No SaaS jargon, no exclamation marks, no marketing superlatives.
-- **Speak to the person on site.** "Også når der ikke er dækning." "Designet til store handsker, kolde fingre og skarpt sollys."
+- **Speak to the person on site.** "Færdig, inden du kører hjem." "Designet til store handsker, kolde fingre og skarpt sollys."
 - **Sentence case everywhere**, including headings, buttons and table headings.
 - **Facts as facts.** Price, trial length and user count appear as label/value pairs or table cells, never as a sentence that restates them, and never joined with middle dots.
 - **CTAs are verbs:** "Prøv gratis i 14 dage", "Se eksempel-rapport", "Download som Word", "Åbn appen".

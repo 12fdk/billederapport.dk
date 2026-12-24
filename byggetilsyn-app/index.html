@@ -15,7 +15,7 @@
     <meta property="og:title" content="Byggetilsyn-app til tilsynsrapporter og mangellister" />
     <meta
       property="og:description"
-      content="Tilsyn pr. fag og etape, mangelliste med foto og tidsstempel, og én PDF til entreprenør og bygherre — direkte fra pladsen."
+      content="Tilsyn pr. fag og etape, mangelliste med foto og status, og én PDF til entreprenør og bygherre — direkte fra pladsen."
     />
     <meta property="og:image" content="https://billederapport.dk/assets/og/og-byggetilsyn-app.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,13 +39,13 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="byggetilsyn app, tilsynsrapport app, byggepladsrapport, mangelliste app, byggemøde dokumentation, bygherrerådgiver, fotodokumentation byggeplads, offline, GDPR" />
+    <meta name="keywords" content="byggetilsyn app, tilsynsrapport app, byggepladsrapport, mangelliste app, byggemøde dokumentation, bygherrerådgiver, fotodokumentation byggeplads, GDPR" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Byggetilsyn-app — tilsynsrapporter og mangellister på telefonen" />
     <meta property="og:image:type" content="image/png" />
     <meta name="twitter:title" content="Byggetilsyn-app til tilsynsrapporter og mangellister" />
-    <meta name="twitter:description" content="Tilsyn pr. fag og etape, mangelliste med foto og tidsstempel, og én PDF til entreprenør og bygherre — direkte fra pladsen." />
+    <meta name="twitter:description" content="Tilsyn pr. fag og etape, mangelliste med foto og status, og én PDF til entreprenør og bygherre — direkte fra pladsen." />
     <meta name="twitter:image:alt" content="Byggetilsyn-app — tilsynsrapporter og mangellister på telefonen" />
 
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
@@ -1286,7 +1286,7 @@ button {
             "height": 512
           },
           "image": "https://billederapport.dk/assets/og/og-card.png",
-          "description": "Dansk-udviklet mobil app til fotorapporter, inspektioner og skadesdokumentation. Offline-klar, GDPR-venlig og hostet i EU.",
+          "description": "Dansk-udviklet mobil app til fotorapporter, inspektioner og skadesdokumentation. GDPR-venlig og hostet i EU.",
           "areaServed": { "@type": "Country", "name": "DK" },
           "legalName": "12F ApS",
           "vatID": "DK45362957",
@@ -1340,8 +1340,8 @@ button {
           "@id": "https://billederapport.dk/byggetilsyn-app/#webpage",
           "url": "https://billederapport.dk/byggetilsyn-app/",
           "name": "Byggetilsyn-app til tilsynsrapporter og mangellister",
-          "description": "Byggetilsyn-app til byggeledere, tilsynsfolk og bygherrerådgivere. Tilsyn pr. fag og etape, mangelliste med foto og tidsstempel, og PDF til entreprenør og bygherre.",
-          "dateModified": "2026-12-06",
+          "description": "Byggetilsyn-app til byggeledere, tilsynsfolk og bygherrerådgivere. Tilsyn pr. fag og etape, mangelliste med foto og status, og PDF til entreprenør og bygherre.",
+          "dateModified": "2026-12-24",
           "inLanguage": "da-DK",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
@@ -1375,7 +1375,7 @@ button {
               "name": "Hvad er forskellen på et tilsynsnotat og en mangelliste?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Et tilsynsnotat beskriver hvad der blev gennemgået ved tilsynet — fag, etape, tjekpunkter og observationer. En mangelliste er listen over de fejl og mangler, der skal udbedres, med foto og tidsstempel pr. mangel. Med Billederapport laver du begge dele i samme rapport: tjeklisten dokumenterer tilsynet, og manglerne registreres med billeder undervejs."
+                "text": "Et tilsynsnotat beskriver hvad der blev gennemgået ved tilsynet — fag, etape, tjekpunkter og observationer. En mangelliste er listen over de fejl og mangler, der skal udbedres, med foto og beskrivelse pr. mangel. Med Billederapport laver du begge dele i samme rapport: tjeklisten dokumenterer tilsynet, og manglerne registreres med billeder undervejs."
               }
             },
             {
@@ -1383,7 +1383,7 @@ button {
               "name": "Kan rapporten bruges ved 1- og 5-årsgennemgang?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Al dokumentation ligger pr. sag med tidsstempler på billeder og noter, så du kan finde tilbage til hvad der blev registreret ved aflevering og tidligere tilsyn. Det gør det nemt at sammenligne ved 1-års og 5-årsgennemgangen — og at dokumentere hvornår en mangel blev registreret og udbedret."
+                "text": "Ja. Rapporterne ligger pr. sag med dato, billeder og noter, så du kan finde tilbage til hvad der blev registreret ved aflevering og tidligere tilsyn. Det gør det nemt at sammenligne ved 1-års og 5-årsgennemgangen — og at vise, i hvilken rapport en mangel blev registreret, og hvornår udbedringen blev dokumenteret."
               }
             },
             {
@@ -1412,10 +1412,10 @@ button {
             },
             {
               "@type": "Question",
-              "name": "Virker det uden dækning på pladsen?",
+              "name": "Kræver appen netforbindelse?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Billederapport er offline-først, så du kan tage billeder, udfylde tjeklister og skrive noter helt uden dækning — også i råhuse, kældre og tekniske rum. Når du er ude i dækning igen, synkroniseres rapporten automatisk, og PDF'en kan sendes."
+                "text": "Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i råhuset eller kælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen."
               }
             },
             {
@@ -1488,8 +1488,8 @@ button {
             </h1>
             <p class="lede">
               Før tilsyn pr. fag og etape, lav mangellisten med foto og
-              tidsstempel, og send én PDF til entreprenør og bygherre — også
-              når skurvognen ikke har net.
+              status, og send én PDF til entreprenør og bygherre, når runden
+              er gået.
             </p>
 
             <div class="cta-row">
@@ -1509,11 +1509,11 @@ button {
             <ul class="trust-points" aria-label="Fordele">
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Mangelliste med foto og tidsstempel
+                Mangelliste med foto og status
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Virker uden dækning — også i råhuset
+                Egne skabeloner pr. fag
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
@@ -1587,7 +1587,7 @@ button {
             <p class="section-lede">
               Et tilsyn skal kunne findes frem måneder senere — ved aflevering,
               gennemgange eller en tvist. Billederapport gemmer det hele:
-              tjeklister, fotos med tidsstempel og noter, pr. sag og etape.
+              tjeklister, fotos, status og noter, pr. sag og etape.
             </p>
           </div>
 
@@ -1598,15 +1598,15 @@ button {
             </div>
             <div class="feature">
               <dt>Mangelliste med foto</dt>
-              <dd>Hver mangel dokumenteres med billede, pil og tidsstempel — klar til udbedring og opfølgning, uden diskussion om hvad der blev registreret hvornår. Se felterne i vores gratis <a href="/mangelliste-skabelon/">mangelliste skabelon</a>.</dd>
+              <dd>Hver mangel dokumenteres med billede, pil og beskrivelse i en dateret rapport — klar til udbedring og opfølgning. Se felterne i vores gratis <a href="/mangelliste-skabelon/">mangelliste skabelon</a>.</dd>
             </div>
             <div class="feature">
               <dt>Før og efter udbedring</dt>
               <dd>Fotografér manglen ved tilsynet og udbedringen ved næste besøg. Så er afhjælpningen dokumenteret sort på hvidt — i samme sag.</dd>
             </div>
             <div class="feature">
-              <dt>Offline på pladsen</dt>
-              <dd>Råhuse, kældre og kraner har sjældent dækning. Alt gemmes lokalt på telefonen og synkroniserer automatisk, så snart du er ude i dækning igen.</dd>
+              <dt>Status på hver mangel</dt>
+              <dd>Sæt Kritisk, Alvorlig, Mindre eller Undersøg på hvert punkt, så entreprenøren kan se, hvad der skal laves først.</dd>
             </div>
             <div class="feature">
               <dt>Én PDF til alle parter</dt>
@@ -1643,7 +1643,7 @@ button {
                   <tr>
                     <td class="step-n">2</td>
                     <th scope="row">Gå pladsen igennem</th>
-                    <td>Kryds tjeklisten af pr. fag, fotografér mangler med pil og tidsstempel, og skriv noter. Alt gemmes lokalt — også uden dækning i råhuset eller kælderen.</td>
+                    <td>Kryds tjeklisten af pr. fag, fotografér mangler, sæt pil på det, der skal udbedres, og skriv noter. Giv hver mangel en status.</td>
                     <td class="step-where">På pladsen</td>
                   </tr>
                   <tr>
@@ -1673,8 +1673,8 @@ button {
 
             <ul class="why-list">
               <li>
-                <strong>Dokumentation der holder.</strong> Tidsstempel og fotos
-                af hver mangel giver dig belæg, når afhjælpningen skal følges
+                <strong>Dokumentation der holder.</strong> Daterede rapporter med
+                fotos af hver mangel giver dig belæg, når afhjælpningen skal følges
                 op — eller når en tvist kræver, at du kan vise hvad der blev
                 registreret hvornår.
               </li>
@@ -1725,9 +1725,9 @@ button {
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Tilsynsrapporter</span><span class="incl">Ubegrænset</span></li>
-                  <li><span>Fotolagring med EXIF</span><span class="incl">Ubegrænset</span></li>
+                  <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Skabeloner pr. fag og etape</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Offline-tilstand på telefon og tablet</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
                   <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF til entreprenør, bygherre og rådgiver</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
@@ -1753,7 +1753,7 @@ button {
                 </svg>
               </summary>
               <p>
-                Et tilsynsnotat beskriver hvad der blev gennemgået ved tilsynet — fag, etape, tjekpunkter og observationer. En mangelliste er listen over de fejl og mangler, der skal udbedres, med foto og tidsstempel pr. mangel. Med Billederapport laver du begge dele i samme rapport: tjeklisten dokumenterer tilsynet, og manglerne registreres med billeder undervejs.
+                Et tilsynsnotat beskriver hvad der blev gennemgået ved tilsynet — fag, etape, tjekpunkter og observationer. En mangelliste er listen over de fejl og mangler, der skal udbedres, med foto og beskrivelse pr. mangel. Med Billederapport laver du begge dele i samme rapport: tjeklisten dokumenterer tilsynet, og manglerne registreres med billeder undervejs.
               </p>
             </details>
 
@@ -1765,7 +1765,7 @@ button {
                 </svg>
               </summary>
               <p>
-                Ja. Al dokumentation ligger pr. sag med tidsstempler på billeder og noter, så du kan finde tilbage til hvad der blev registreret ved aflevering og tidligere tilsyn. Det gør det nemt at sammenligne ved 1-års og 5-årsgennemgangen — og at dokumentere hvornår en mangel blev registreret og udbedret.
+                Ja. Rapporterne ligger pr. sag med dato, billeder og noter, så du kan finde tilbage til hvad der blev registreret ved aflevering og tidligere tilsyn. Det gør det nemt at sammenligne ved 1-års og 5-årsgennemgangen — og at vise, i hvilken rapport en mangel blev registreret, og hvornår udbedringen blev dokumenteret.
               </p>
             </details>
 
@@ -1807,13 +1807,13 @@ button {
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Virker det uden dækning på pladsen?</span>
+                <span class="faq-q">Kræver appen netforbindelse?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Billederapport er offline-først, så du kan tage billeder, udfylde tjeklister og skrive noter helt uden dækning — også i råhuse, kældre og tekniske rum. Når du er ude i dækning igen, synkroniseres rapporten automatisk, og PDF'en kan sendes.
+                Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i råhuset eller kælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen.
               </p>
             </details>
 
@@ -1875,7 +1875,7 @@ button {
             <span class="brand-name">Billederapport</span>
           </a>
           <p class="footer-tag">
-            Fotorapporter direkte på telefonen — offline-klar og nem at dele.
+            Fotorapporter direkte på telefonen, nemme at dele.
           </p>
           <p class="footer-org">
             12F ApS, CVR <span class="cvr">45362957</span><br />
