@@ -7,15 +7,15 @@
     <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Rottespærre-servicerapport til kloakmestre | Billederapport</title>
-    <meta name="description" content="App til servicekontrol af rottespærrer: tjekliste, billeder før og efter rensning og færdig PDF-servicerapport til kunden — lavet ved brønden." />
+    <title>Rottespærre-service: rapport og aftale | Billederapport</title>
+    <meta name="description" content="Hvad en service af en rottespærre skal omfatte, hvor tit den skal ses efter, og hvad der bør stå i serviceaftalen. Lav rapporten ved brønden. 14 dage gratis." />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="da_DK" />
-    <meta property="og:title" content="Rottespærre-servicerapport app til kloakmestre" />
+    <meta property="og:title" content="Rottespærre-service: servicerapport og serviceaftale" />
     <meta
       property="og:description"
-      content="Servicekontrol af rottespærrer: fast tjekliste, billeder før og efter rensning og en færdig PDF til kunden — lavet ved brønden."
+      content="Hvad service af en rottespærre skal omfatte, hvor tit den skal ses efter, og en rapport med billeder, som kunden får fra brønden."
     />
     <meta property="og:image" content="https://billederapport.dk/assets/og/og-rottespaerre-servicerapport.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,13 +39,13 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="rottespærre servicerapport, rottespærre kontrol, rottespærre dokumentation, kloakservice app, kloakmester rapport, servicekontrol, TV-inspektion dokumentation, fotodokumentation, GDPR" />
+    <meta name="keywords" content="service rottespærre, serviceaftale rottespærre, service af rottespærre, rottespærre servicerapport, eftersyn rottespærre, kloakmester app" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Rottespærre-servicerapport — app til servicekontrol og dokumentation" />
     <meta property="og:image:type" content="image/png" />
-    <meta name="twitter:title" content="Rottespærre-servicerapport app til kloakmestre" />
-    <meta name="twitter:description" content="Servicekontrol af rottespærrer: fast tjekliste, billeder før og efter rensning og en færdig PDF til kunden — lavet ved brønden." />
+    <meta name="twitter:title" content="Rottespærre-service: servicerapport og serviceaftale" />
+    <meta name="twitter:description" content="Hvad service af en rottespærre skal omfatte, hvor tit den skal ses efter, og en rapport med billeder, som kunden får fra brønden." />
     <meta name="twitter:image:alt" content="Rottespærre-servicerapport — app til servicekontrol og dokumentation" />
 
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1339,9 +1377,10 @@ button {
           "@type": "WebPage",
           "@id": "https://billederapport.dk/rottespaerre-servicerapport/#webpage",
           "url": "https://billederapport.dk/rottespaerre-servicerapport/",
-          "name": "Rottespærre-servicerapport app til kloakmestre",
-          "description": "App til servicekontrol af rottespærrer: fast tjekliste, billeder før og efter rensning og en færdig servicerapport som PDF til kunden — lavet ved brønden.",
+          "name": "Rottespærre-service: servicerapport og serviceaftale",
+          "description": "Hvad en service af en rottespærre skal omfatte, anbefalede intervaller, hvad der bør stå i serviceaftalen, en eksempel-rapport, og hvordan kloakmestre laver servicerapporten på telefonen.",
           "inLanguage": "da-DK",
+          "dateModified": "2026-12-24",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
           "primaryImageOfPage": "https://billederapport.dk/assets/og/og-rottespaerre-servicerapport.png",
@@ -1371,26 +1410,50 @@ button {
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Hvor tit skal en rottespærre efterses?",
+              "name": "Hvor tit skal en rottespærre have service?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Typisk en til to gange om året, afhængigt af producentens anvisninger og hvad der står i serviceaftalen. Klapperne kan sætte sig fast af fedt, rødder og aflejringer, så uden regelmæssig rensning mister spærren sin virkning. Med Billederapport dokumenterer du hvert eftersyn med tjekliste og billeder, så både du og kunden kan se, at intervallet er overholdt."
+                "text": "Teknologisk Institut anbefaler kontrol én gang om året ved et almindeligt parcelhus og hver 3.-6. måned ved større byggerier og skoler. Er der meget fedt i afløbet, kan det være nødvendigt oftere. Følg også producentens vejledning. Det er kloakmesteren, der vurderer intervallet."
               }
             },
             {
               "@type": "Question",
-              "name": "Hvad skal dokumentationen af en servicekontrol indeholde?",
+              "name": "Hvad skal en serviceaftale på en rottespærre indeholde?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Som minimum: adresse og dato, hvilken spærre der er kontrolleret, om den er renset, om klapperne fungerer, og billeder der viser spærrens tilstand. Billederapport samler det hele i én PDF med dato, billeder og dit firmas logo, så kunden kan se præcis, hvad der blev gjort ved besøget."
+                "text": "Hvilke spærrer og brønde den gælder, hvor tit de ses efter, hvad et besøg omfatter, hvad der koster ekstra, og hvem der får rapporten. Skriv også, at ejeren har ansvaret for vedligeholdelsen mellem besøgene. Se punkterne til aftalen."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan jeg sende rapporten til en boligforening eller administrator?",
+              "name": "Er service af rottespærrer lovpligtig?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Tilføj flere modtagere på samme rapport, så både beboeren, administratoren og fx boligforeningen får den samme PDF i mailen — og du kun laver rapporten én gang. Det er praktisk, når serviceaftalen er indgået med en administrator, men kontrollen udføres hos den enkelte beboer."
+                "text": "Ifølge Teknologisk Instituts anvisning fra 2023 er vedligehold af rottespærrer ikke omtalt i lovgivningen. Det er ejerens ansvar, at spærren bliver passet. Producenten kan stille krav om service for at give garanti, og en serviceaftale binder jer til det, der står i den. Det er en orientering, ikke juridisk rådgivning."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Skal man være kloakmester for at servicere en rottespærre?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ikke nødvendigvis. Sættes spærren tilbage samme sted, uden at installationen ændres, regner Sikkerhedsstyrelsen det ifølge anvisningen for service. Teknologisk Institut anbefaler alligevel en autoriseret kloakmester, fordi arbejdet kræver udstyr og giver smittefare. Montering og flytning er autoriseret arbejde."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvad skal servicerapporten for en rottespærre indeholde?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Adresse, brønd og spærrens type, hvordan den så ud ved ankomst, at den er renset, om klapperne går frit, fund i brønden, at den er sat korrekt ned igen, og hvornår næste service er. Tag mindst ét billede før og ét efter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan rapporten sendes til både boligforening og administrator?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja, når kunden er oprettet som firma. Så skriver du administratorens mail som ekstra modtager på kunden, og begge får PDF’en, hver gang du sender en rapport til den kunde. Til en privatkunde går rapporten kun til kundens egen mail."
               }
             },
             {
@@ -1403,26 +1466,10 @@ button {
             },
             {
               "@type": "Question",
-              "name": "Kan jeg se hvad der blev gjort ved sidste kontrol?",
+              "name": "Hvad koster appen?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Alle rapporter arkiveres pr. kunde og adresse, så du kan slå sidste servicekontrol op, inden du løfter dækslet — med billeder, tjekliste og bemærkninger. Det gør genbesøg hurtigere, og du kan se, om et problem er nyt eller har været der før."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Kan jeg bruge min egen tjekliste?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Ja. Du bygger selv dine skabeloner med de punkter, du vil have med — fx rensning, klapfunktion, fastgørelse og bemærkninger. Lav én skabelon til rottespærre-servicekontrol, og hver rapport følger samme struktur, uanset hvem i firmaet der kører besøget."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Hvad koster det?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Billederapport koster 199 kr. om måneden ekskl. moms for hele firmaet — med ubegrænset antal rapporter og billeder. Du kan prøve gratis i 14 dage uden at indtaste et kort, og der er ingen binding, så du kan opsige når du vil."
+                "text": "Billederapport koster 199 kr om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du kan prøve gratis i 14 dage uden at indtaste et kort, og der er ingen binding."
               }
             }
           ]
@@ -1482,13 +1529,10 @@ button {
         <div class="container hero-grid">
           <div class="hero-copy">
             <h1>
-              Servicekontrollen dokumenteret,
-              inden dækslet er lagt på.
+              Service af rottespærrer, dokumenteret før dækslet er på.
             </h1>
             <p class="lede">
-              Rottespærrer skal efterses, og kontrollen skal dokumenteres. Lav
-              rapporten ved brønden: tjekliste, billeder før og efter — og en
-              færdig PDF til kunden med det samme.
+              Kunden ser aldrig selv spærren. Lav servicerapporten ved brønden med faste punkter og billeder før og efter, og send den som PDF, inden du kører.
             </p>
 
             <div class="cta-row">
@@ -1508,7 +1552,7 @@ button {
             <ul class="trust-points" aria-label="Fordele">
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Fast tjekliste til servicekontrollen
+                Faste punkter til hvert servicebesøg
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
@@ -1516,7 +1560,7 @@ button {
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                PDF til kunde og administrator i samme afsendelse
+                PDF på mail til kunden fra stedet
               </li>
             </ul>
           </div>
@@ -1578,79 +1622,59 @@ button {
         </div>
       </section>
 
-      <!-- FEATURES -->
-      <section id="features" class="section section-alt">
-        <div class="container">
-          <div class="well">
-            <div class="section-head">
-              <h2>Rapporten er leverancen. Her er værktøjet.</h2>
-              <p class="section-lede">
-                Kunden ser aldrig selv kontrollen — kun rapporten. Billederapport
-                samler tjekliste, billeder og bemærkninger i én PDF, lavet ved
-                brønden og sendt inden du kører.
-              </p>
-            </div>
-
-            <dl class="features">
-              <div class="feature">
-                <dt>Tjekliste til servicekontrol</dt>
-                <dd>Fast skabelon med rensning, klapfunktion, fastgørelse og bemærkninger. Samme punkter ved hver brønd, så intet bliver glemt — uanset hvem i firmaet der kører besøget.</dd>
-              </div>
-              <div class="feature">
-                <dt>Billeder før og efter</dt>
-                <dd>Tag foto af spærren før og efter rensning, og sæt pil eller cirkel på det, kunden skal se. Rapporten viser dato, og hvem der har udført kontrollen.</dd>
-              </div>
-              <div class="feature">
-                <dt>Status på hvert punkt</dt>
-                <dd>Sæt Kritisk, Alvorlig, Mindre eller Undersøg på det, du finder, så kunden kan se, om spærren skal repareres nu eller ses efter næste gang.</dd>
-              </div>
-              <div class="feature">
-                <dt>PDF til kunden med det samme</dt>
-                <dd>Afslut kontrollen og send en branded servicerapport på mail, inden du kører fra adressen. Se eksemplet længere nede på siden.</dd>
-              </div>
-              <div class="feature">
-                <dt>Historik pr. adresse</dt>
-                <dd>Sidste kontrol, billeder og bemærkninger ligger klar på adressen — så du ved hvad du skal se efter, når du står der igen om et halvt år.</dd>
-              </div>
-              <div class="feature">
-                <dt>GDPR og EU-hosting</dt>
-                <dd>Kundedata hostes i EU, databehandleraftale er klar fra dag ét, og du kan eksportere eller slette alle rapporter med ét klik.</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <!-- HOW IT WORKS -->
-      <section id="how" class="section">
+      <!-- WHAT IT IS -->
+      <section id="indhold" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Fra brønd til afsendt rapport — inden du kører videre.</h2>
+            <h2>Hvad skal en service af en rottespærre omfatte?</h2>
+            <p class="section-lede">
+              Et servicebesøg skal vise, at spærren sidder korrekt og virker. Teknologisk Institut skriver i <a href="https://gi.dk/media/f24d50c1/roercenter-anvisning-032-sikring-af-bygninger-mod-rotter-fra-kloakken.pdf">Rørcenter-anvisning 032</a>, at spærren skal tages op, rengøres, efterses for fejl og mangler og sættes ned igen. Det kan ikke gøres fra terræn.
+            </p>
+            <p class="section-lede">
+              Kunden kan ikke kontrollere noget af det. Derfor bør rapporten vise det trin for trin.
+            </p>
           </div>
 
           <div class="table-wrap">
-            <table class="steps">
-              <thead>
-                <tr><th scope="col"><span class="sr-only">Nr.</span></th><th scope="col">Trin</th><th scope="col">Hvad der sker</th><th scope="col">Hvor</th></tr>
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Punkt</th><th scope="col" role="columnheader">Det gør du</th><th scope="col" role="columnheader">Det skriver du i rapporten</th></tr>
               </thead>
-              <tbody>
-                <tr>
-                  <td class="step-n">1</td>
-                  <th scope="row">Ved brønden</th>
-                  <td>Vælg kunden og adressen, og start servicekontrollen fra din skabelon. Tjeklisten åbner med de faste punkter — de samme ved hvert besøg.</td>
-                  <td class="step-where">Ved brønden</td>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Brønd og spærre</th>
+                  <td role="cell" data-label="Det gør du">Find den rigtige brønd, og åbn den.</td>
+                  <td class="step-where" role="cell" data-label="Det skriver du i rapporten">Adresse, hvilken brønd, spærrens fabrikat og dimension</td>
                 </tr>
-                <tr>
-                  <td class="step-n">2</td>
-                  <th scope="row">Kontrol og billeder</th>
-                  <td>Rens og efterse spærren, kryds tjeklisten af, og tag billeder før og efter. Skriv en bemærkning, hvis noget skal følges op.</td>
-                  <td class="step-where">Ved brønden</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Før du rører noget</th>
+                  <td role="cell" data-label="Det gør du">Tag et billede af spærren, som den sidder.</td>
+                  <td class="step-where" role="cell" data-label="Det skriver du i rapporten">Om den sidder korrekt, og om der er opstemning eller tegn på rotter</td>
                 </tr>
-                <tr>
-                  <td class="step-n">3</td>
-                  <th scope="row">Send rapporten</th>
-                  <td>Tryk "Afslut". Appen samler kontrollen i én branded PDF og sender den til kunden — og evt. administrator — i samme afsendelse. Rapporten arkiveres pr. adresse.</td>
-                  <td class="step-where">Fra stedet</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Rengøring</th>
+                  <td role="cell" data-label="Det gør du">Tag spærren op, og fjern fedt, papir og sand fra klapper og lås.</td>
+                  <td class="step-where" role="cell" data-label="Det skriver du i rapporten">Hvad der sad på den, og at den er renset</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Klapper og lås</th>
+                  <td role="cell" data-label="Det gør du">Bevæg klapperne, og se efter slid og skævheder.</td>
+                  <td class="step-where" role="cell" data-label="Det skriver du i rapporten">Om de går frit, og hvad der er slidt eller skiftet</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Brønden</th>
+                  <td role="cell" data-label="Det gør du">Se efter skader og ting, der ikke hører til, fx klude.</td>
+                  <td class="step-where" role="cell" data-label="Det skriver du i rapporten">Fund med billede, også når fejlen ikke er i spærren</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Sat ned igen</th>
+                  <td role="cell" data-label="Det gør du">Montér spærren samme sted og samme vej, og afprøv den.</td>
+                  <td class="step-where" role="cell" data-label="Det skriver du i rapporten">At den sidder fast og virker, med et billede efter</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Næste besøg</th>
+                  <td role="cell" data-label="Det gør du">Vurdér, om intervallet passer til det, du fandt.</td>
+                  <td class="step-where" role="cell" data-label="Det skriver du i rapporten">Måned for næste service, og hvad kunden selv skal gøre</td>
                 </tr>
               </tbody>
             </table>
@@ -1658,161 +1682,271 @@ button {
         </div>
       </section>
 
-      <!-- WHY -->
-      <section class="section section-alt">
+      <!-- REPORT PDF SHOWCASE -->
+      <section id="rapport" class="section section-alt">
         <div class="container">
           <div class="well">
-            <div class="why-copy" style="max-width: 760px;">
-              <h2>Uden rapport er kontrollen ikke udført — set fra kundens side.</h2>
+            <div class="section-head">
+              <h2>Eksempel: servicerapport for en rottespærre.</h2>
               <p class="section-lede">
-                Servicekontrol af rottespærrer er aftalt arbejde: kunden betaler
-                for et eftersyn, de aldrig selv ser. Rapporten er den eneste
-                synlige leverance — og den skal kunne findes frem, når nogen
-                spørger. Billederapport er bygget til præcis det.
+                Tre sider fra en servicekontrol: forsiden med kunde og resumé, punkterne med billeder og til sidst rengøring og funktionstest. Kunde og adresse er opdigtede.
               </p>
+            </div>
 
-              <ul class="why-list">
-                <li>
-                  <strong>Dokumentationspligt i serviceaftalen.</strong> Kontrollen
-                  er typisk aftalt med fast interval, og rapporten er beviset for,
-                  at den er udført. Uden rapport har kunden kun dit ord.
-                </li>
-                <li>
-                  <strong>Genbesøg uden hukommelse.</strong> Historikken pr.
-                  adresse viser sidste kontrol med billeder og bemærkninger — så
-                  du ikke starter forfra ved hvert besøg.
-                </li>
-                <li>
-                  <strong>Professionelt indtryk.</strong> Administrator og
-                  boligforening får ens, brandede rapporter hver gang — ikke et
-                  foto i en sms og en linje i en mail.
-                </li>
-                <li>
-                  <strong>Uafhængigt dansk firma.</strong> Billederapport drives af
-                  12F ApS — vi er ikke ejet af en kæde eller en konkurrent i din
-                  branche. Dine kunder og adresser bliver hos dig.
-                </li>
-                <li>
-                  <strong>Også til resten af arbejdet.</strong> Samme app laver <a href="/skadedyr-rapport-app/">skadedyrsrapporter</a> for rotter, mus og insekter, <a href="/servicerapport-app/">servicerapporter</a>, <a href="/ks-dokumentation/">KS-dokumentation</a> og <a href="/ejendomsservice-rapport/">runderinger for ejendomsservice</a> — én pris for det hele.
-                </li>
-              </ul>
+              <ul class="report-pages" role="list">
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp"
+                    alt="Forside af eksempel-rapport: Rottespærre – servicekontrol Søkrogvej 7, med firmalogo, kundeinfo og resumé."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Forside</strong>
+                  Logo, kunde, resumé.
+                </p>
+              </li>
+
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp"
+                    alt="Indvendig side fra rapporten: tjekpunkter med annoterede billeder, svar og et alvorsbadge."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Punkter med billeder</strong>
+                  Foto, svar og alvor pr. punkt.
+                </p>
+              </li>
+
+              <li class="report-page">
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.avif 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.avif 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <source
+                    type="image/webp"
+                    srcset="
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp 500w,
+                      /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.webp 1200w"
+                    sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
+                  />
+                  <img
+                    src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp"
+                    alt="Side med funktionstest af rottespærren: svar og foto af den rensede brønd."
+                    width="1200" height="1697"
+                    loading="lazy" decoding="async"
+                  />
+                </picture>
+                <p class="report-page-caption">
+                  <strong>Funktionstest</strong>
+                  Resultatet dokumenteret med foto.
+                </p>
+              </li>
+            </ul>
+
+            <div class="report-cta">
+              <a
+                class="btn btn-primary btn-lg"
+                href="/assets/report/Rottespaerre_servicekontrol_Sokrogvej_7.pdf"
+                target="_blank"
+                rel="noopener"
+                data-umami-event="report-pdf-download"
+              >
+                Hent eksempel-rapport
+              </a>
+              <p class="report-cta-note">PDF · 3 sider · 2,6 MB</p>
+            </div>
+</div>
+        </div>
+      </section>
+
+      <!-- FEATURES -->
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Sådan bruger du appen ved brønden.</h2>
+            <p class="section-lede">
+              Billederapport har en standardskabelon til rottespærrer. Brug den, som den er, eller lav din egen med de punkter, I plejer at gå igennem.
+            </p>
+          </div>
+
+          <dl class="features">
+            <div class="feature">
+              <dt>Samme punkter hver gang</dt>
+              <dd>Skabelonen er fælles for hele firmaet. Hvert punkt kan have en hjælpetekst, så en ny kollega ved, hvad der skal afprøves.</dd>
+            </div>
+            <div class="feature">
+              <dt>Billeder ved punktet</dt>
+              <dd>Tag spærren før og efter rensning, og sæt pil eller cirkel på det, kunden skal se.</dd>
+            </div>
+            <div class="feature">
+              <dt>Status på det, du finder</dt>
+              <dd>Markér et fund som Kritisk, Alvorlig, Mindre eller Undersøg. Er alt i orden, skriver du bare svaret.</dd>
+            </div>
+            <div class="feature">
+              <dt>PDF fra stedet</dt>
+              <dd>Afslut rapporten, og send den til kundens mail med jeres logo, dato og navnet på den, der har udført servicen.</dd>
+            </div>
+            <div class="feature">
+              <dt>Sidste besøg på kunden</dt>
+              <dd>Alle rapporter ligger samlet på kunden. Åbn den forrige, før du løfter dækslet, og se, hvad der sad på klapperne sidst.</dd>
+            </div>
+            <div class="feature">
+              <dt>Data i EU</dt>
+              <dd>Kundedata og billeder hostes i EU, og I får en databehandleraftale, når I opretter firmaets konto.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Fra dæksel til sendt servicerapport.</h2>
+            </div>
+
+            <div class="table-wrap">
+              <table class="steps">
+                <thead>
+                  <tr><th scope="col"><span class="sr-only">Nr.</span></th><th scope="col">Trin</th><th scope="col">Hvad der sker</th><th scope="col">Hvor</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="step-n">1</td>
+                    <th scope="row">Åbn kunden</th>
+                    <td>Vælg kunden og skabelonen til rottespærrer. Kig på sidste rapport, hvis du ikke selv var der.</td>
+                    <td class="step-where">Før du løfter dækslet</td>
+                  </tr>
+                  <tr>
+                    <td class="step-n">2</td>
+                    <th scope="row">Service og billeder</th>
+                    <td>Tag det første billede, før du rører spærren. Svar på punkterne, og tag et billede igen, når den er sat ned.</td>
+                    <td class="step-where">Ved brønden</td>
+                  </tr>
+                  <tr>
+                    <td class="step-n">3</td>
+                    <th scope="row">Afslut og send</th>
+                    <td>Tryk “Afslut rapport”, og derefter “Send til kunde”. Kunden får PDF’en på mail.</td>
+                    <td class="step-where">Før du kører</td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- REPORT PDF SHOWCASE -->
-      <section id="rapport" class="section">
+      <!-- SERVICE AGREEMENT, MISTAKES -->
+      <section id="serviceaftale" class="section">
         <div class="container">
-          <div class="section-head">
-            <h2>Sådan ser servicerapporten ud efter en rottespærre-kontrol.</h2>
+          <div class="why-copy" style="max-width: 760px;">
+            <h2>Serviceaftale på en rottespærre: hvor tit og hvad?</h2>
             <p class="section-lede">
-              Et eksempel på en servicekontrol af en rottespærre — med logo,
-              tjekpunkter, annoterede billeder og funktionstest. Kunden
-              får den som PDF. Kunde og adresse i eksemplet er opdigtede.
+              Vedligehold af rottespærrer er ikke omtalt i lovgivningen, skriver Teknologisk Institut. Intervallet følger derfor af aftalen, producentens vejledning og kloakmesterens vurdering. <a href="https://gi.dk/media/f24d50c1/roercenter-anvisning-032-sikring-af-bygninger-mod-rotter-fra-kloakken.pdf">Anvisning 032</a> fra 2023 anbefaler:
             </p>
-          </div>
-
-          <ul class="report-pages" role="list">
-            <li class="report-page">
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.avif 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.avif 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <source
-                  type="image/webp"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-1200.webp 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <img
-                  src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-1-500.webp"
-                  alt="Forside af eksempel-rapport: Rottespærre – servicekontrol Søkrogvej 7, med firmalogo, kundeinfo og resumé."
-                  width="1200" height="1697"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <p class="report-page-caption">
-                <strong>Forside</strong>
-                Logo, kunde, resumé.
-              </p>
-            </li>
-
-            <li class="report-page">
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.avif 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.avif 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <source
-                  type="image/webp"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-1200.webp 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <img
-                  src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-2-500.webp"
-                  alt="Indvendig side fra rapporten: tjekpunkter med annoterede billeder, svar og et alvorsbadge."
-                  width="1200" height="1697"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <p class="report-page-caption">
-                <strong>Punkter med billeder</strong>
-                Foto, svar og alvor pr. punkt.
-              </p>
-            </li>
-
-            <li class="report-page">
-              <picture>
-                <source
-                  type="image/avif"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.avif 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.avif 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <source
-                  type="image/webp"
-                  srcset="
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp 500w,
-                    /assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-1200.webp 1200w"
-                  sizes="(min-width: 760px) min(33vw, 420px), min(90vw, 420px)"
-                />
-                <img
-                  src="/assets/report/rottespaerre-servicekontrol-sokrogvej-7-page-3-500.webp"
-                  alt="Side med funktionstest af rottespærren: svar og foto af den rensede brønd."
-                  width="1200" height="1697"
-                  loading="lazy" decoding="async"
-                />
-              </picture>
-              <p class="report-page-caption">
-                <strong>Funktionstest</strong>
-                Resultatet dokumenteret med foto.
-              </p>
-            </li>
-          </ul>
-
-          <div class="report-cta">
-            <a
-              class="btn btn-primary btn-lg"
-              href="/assets/report/Rottespaerre_servicekontrol_Sokrogvej_7.pdf"
-              target="_blank"
-              rel="noopener"
-              data-umami-event="report-pdf-download"
-            >
-              Hent eksempel-rapport
-            </a>
-            <p class="report-cta-note">PDF · 3 sider · 2,6 MB</p>
+            <ul class="why-list">
+              <li>
+                <strong>Almindeligt parcelhus:</strong> kontrol én gang om året.
+              </li>
+              <li>
+                <strong>Skoler og større byggerier:</strong> kontrol hver 3.-6. måned.
+              </li>
+              <li>
+                <strong>Ny spærre:</strong> kunden løfter selv dækslet og ser jævnligt til den de første 3 måneder.
+              </li>
+              <li>
+                <strong>Afløb med meget fedt, fx fra restauranter:</strong> intervallet må tilpasses. Erfaringen svinger fra 2 måneder til 2 år.
+              </li>
+              <li>
+                <strong>Ingen problemer gennem længere tid:</strong> et årligt tilsyn kan være nok, hvor spærren kun tages op hvert 2. eller 3. år.
+              </li>
+            </ul>
+            <h3 style="margin-top: 48px;">Det bør stå i aftalen</h3>
+            <ul class="why-list">
+              <li>
+                <strong>Hvilke spærrer.</strong> Antal, adresse og brønd. Læg gerne et billede ved, så en afløser finder den rigtige.
+              </li>
+              <li>
+                <strong>Hvad et besøg omfatter.</strong> Optagning, rengøring, funktionstest og rapport. Så er der ingen tvivl om, hvad et kig fra terræn er værd.
+              </li>
+              <li>
+                <strong>Hvad der koster ekstra.</strong> Reservedele, spuling, TV-inspektion og udkald ved tilstopning.
+              </li>
+              <li>
+                <strong>Hvem der får rapporten.</strong> Ejeren, administrator eller begge, og inden for hvor lang tid.
+              </li>
+              <li>
+                <strong>Hvem der gør hvad.</strong> Ejeren har ansvaret for, at spærren bliver vedligeholdt. Kloakmesteren skal fortælle det, vise hvor spærren sidder, og forklare hvordan den passes.
+              </li>
+            </ul>
+            <h3 style="margin-top: 48px;">Hvem må servicere og montere?</h3>
+            <p class="section-lede">
+              Ifølge anvisningen mener Sikkerhedsstyrelsen, at service ikke kræver autorisation, så længe spærren sættes tilbage samme sted og installationen ikke ændres. Flyttes den til en anden brønd eller et andet sted i brønden, er det autoriseret arbejde.
+            </p>
+            <p class="section-lede">
+              Montering i private stikledninger og afløb i jord kræver, ud over reglerne for kloakarbejde, at montøren har R1-autorisation eller certifikat som rottespærremontør (<a href="https://www.retsinformation.dk/eli/lta/2024/991">bekendtgørelse nr. 991 af 21. august 2024</a>, § 34). Kommunen skal som grundejer sætte rottespærrer op ved kommunale skoler, plejehjem og daginstitutioner, hvor det er teknisk muligt (§ 13).
+            </p>
+            <h3 style="margin-top: 48px;">Fem fejl i servicerapporten</h3>
+            <ul class="why-list">
+              <li>
+                <strong>Kun ét billede.</strong> Et billede af en ren spærre viser ikke, hvad den blev renset for. Tag ét før og ét efter fra samme vinkel.
+              </li>
+              <li>
+                <strong>Brønden kan ikke genkendes.</strong> Tag ét billede på afstand, hvor hus eller indkørsel kan ses, og skriv, hvilken brønd det er.
+              </li>
+              <li>
+                <strong>“Funktion OK”.</strong> Skriv, hvad du gjorde: “Begge klapper bevæget med stang, åbner og lukker frit”.
+              </li>
+              <li>
+                <strong>Klude og fedt bliver ikke nævnt.</strong> Sidder der vådservietter i spærren, skal kunden vide det. Ellers er den stoppet igen, før du kommer næste gang.
+              </li>
+              <li>
+                <strong>Næste service mangler.</strong> Et tidspunkt i rapporten er lettere at holde sig til end “ses efter ved lejlighed”.
+              </li>
+            </ul>
+            <p class="section-lede">
+              Laver I også anden service eller bekæmpelse, så se <a href="/servicerapport-app/">servicerapport-appen</a> og <a href="/skadedyr-rapport-app/">appen til skadedyrsrapporter</a>. Billederapport drives af 12F ApS, som ikke er ejet af en kloakkæde.
+            </p>
           </div>
         </div>
       </section>
@@ -1835,15 +1969,15 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Servicerapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Egne tjeklister og skabeloner</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
-                  <li><span>PDF til kunde og administrator</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Dit logo på hver rapport</span><span class="incl">Inkluderet</span></li>
+                  <li><span>PDF på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
             </article>
@@ -1855,43 +1989,79 @@ button {
       <section id="faq" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Det kloakfolk plejer at spørge om.</h2>
+            <h2>Spørgsmål om service af rottespærrer.</h2>
           </div>
 
           <div class="faq-list">
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvor tit skal en rottespærre efterses?</span>
+                <span class="faq-q">Hvor tit skal en rottespærre have service?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Typisk en til to gange om året, afhængigt af producentens anvisninger og hvad der står i serviceaftalen. Klapperne kan sætte sig fast af fedt, rødder og aflejringer, så uden regelmæssig rensning mister spærren sin virkning. Med Billederapport dokumenterer du hvert eftersyn med tjekliste og billeder, så både du og kunden kan se, at intervallet er overholdt.
+                Teknologisk Institut anbefaler kontrol én gang om året ved et almindeligt parcelhus og hver 3.-6. måned ved større byggerier og skoler. Er der meget fedt i afløbet, kan det være nødvendigt oftere. Følg også producentens vejledning. Det er kloakmesteren, der vurderer intervallet.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvad skal dokumentationen af en servicekontrol indeholde?</span>
+                <span class="faq-q">Hvad skal en serviceaftale på en rottespærre indeholde?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Som minimum: adresse og dato, hvilken spærre der er kontrolleret, om den er renset, om klapperne fungerer, og billeder der viser spærrens tilstand. Billederapport samler det hele i én PDF med dato, billeder og dit firmas logo, så kunden kan se præcis, hvad der blev gjort ved besøget.
+                Hvilke spærrer og brønde den gælder, hvor tit de ses efter, hvad et besøg omfatter, hvad der koster ekstra, og hvem der får rapporten. Skriv også, at ejeren har ansvaret for vedligeholdelsen mellem besøgene. Se <a href="#serviceaftale">punkterne til aftalen</a>.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan jeg sende rapporten til en boligforening eller administrator?</span>
+                <span class="faq-q">Er service af rottespærrer lovpligtig?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Tilføj flere modtagere på samme rapport, så både beboeren, administratoren og fx boligforeningen får den samme PDF i mailen — og du kun laver rapporten én gang. Det er praktisk, når serviceaftalen er indgået med en administrator, men kontrollen udføres hos den enkelte beboer.
+                Ifølge Teknologisk Instituts anvisning fra 2023 er vedligehold af rottespærrer ikke omtalt i lovgivningen. Det er ejerens ansvar, at spærren bliver passet. Producenten kan stille krav om service for at give garanti, og en serviceaftale binder jer til det, der står i den. Det er en orientering, ikke juridisk rådgivning.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Skal man være kloakmester for at servicere en rottespærre?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ikke nødvendigvis. Sættes spærren tilbage samme sted, uden at installationen ændres, regner Sikkerhedsstyrelsen det ifølge anvisningen for service. Teknologisk Institut anbefaler alligevel en autoriseret kloakmester, fordi arbejdet kræver udstyr og giver smittefare. Montering og flytning er autoriseret arbejde.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad skal servicerapporten for en rottespærre indeholde?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Adresse, brønd og spærrens type, hvordan den så ud ved ankomst, at den er renset, om klapperne går frit, fund i brønden, at den er sat korrekt ned igen, og hvornår næste service er. Tag mindst ét billede før og ét efter.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan rapporten sendes til både boligforening og administrator?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja, når kunden er oprettet som firma. Så skriver du administratorens mail som ekstra modtager på kunden, og begge får PDF’en, hver gang du sender en rapport til den kunde. Til en privatkunde går rapporten kun til kundens egen mail.
               </p>
             </details>
 
@@ -1909,37 +2079,13 @@ button {
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan jeg se hvad der blev gjort ved sidste kontrol?</span>
+                <span class="faq-q">Hvad koster appen?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Alle rapporter arkiveres pr. kunde og adresse, så du kan slå sidste servicekontrol op, inden du løfter dækslet — med billeder, tjekliste og bemærkninger. Det gør genbesøg hurtigere, og du kan se, om et problem er nyt eller har været der før.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Kan jeg bruge min egen tjekliste?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                Ja. Du bygger selv dine skabeloner med de punkter, du vil have med — fx rensning, klapfunktion, fastgørelse og bemærkninger. Lav én skabelon til rottespærre-servicekontrol, og hver rapport følger samme struktur, uanset hvem i firmaet der kører besøget.
-              </p>
-            </details>
-
-            <details class="faq-item">
-              <summary>
-                <span class="faq-q">Hvad koster det?</span>
-                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
-                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p>
-                Billederapport koster 199 kr. om måneden ekskl. moms for hele firmaet — med ubegrænset antal rapporter og billeder. Du kan prøve gratis i 14 dage uden at indtaste et kort, og der er ingen binding, så du kan opsige når du vil.
+                Billederapport koster 199 kr om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du kan prøve gratis i 14 dage uden at indtaste et kort, og der er ingen binding.
               </p>
             </details>
           </div>
@@ -2012,6 +2158,7 @@ button {
           <a href="#how">Sådan virker det</a>
           <a href="#pricing">Pris</a>
           <a href="#faq">FAQ</a>
+          <a href="/om-os/">Om os</a>
         </nav>
 
         <nav class="footer-col" aria-label="Løsninger">

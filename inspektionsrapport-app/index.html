@@ -7,15 +7,15 @@
     <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Inspektionsrapport til bygningsinspektion | Billederapport</title>
-    <meta name="description" content="Inspektionsrapport-app til bygningssagkyndige og ejendomsinspektører. Faste skabeloner, billeddokumentation og branded PDF til kunden samme dag." />
+    <title>Inspektionsrapport: indhold, eksempel og app</title>
+    <meta name="description" content="Se, hvad en inspektionsrapport skal indeholde, et udfyldt eksempel og de typiske fejl. Lav den på telefonen, og send den som PDF. Prøv 14 dage gratis." />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="da_DK" />
-    <meta property="og:title" content="Inspektionsrapport-app til bygningsinspektion" />
+    <meta property="og:title" content="Inspektionsrapport: indhold, eksempel og app" />
     <meta
       property="og:description"
-      content="Faste skabeloner pr. inspektionstype, billeddokumentation og branded PDF til kunden — sendt inden du forlader ejendommen."
+      content="Hvad en inspektionsrapport skal indeholde, et udfyldt eksempel, og hvordan du laver den på telefonen med billeder ved hvert punkt."
     />
     <meta property="og:image" content="https://billederapport.dk/assets/og/og-inspektionsrapport-app.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,13 +39,13 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="inspektionsrapport app, bygningsinspektion app, ejendomsinspektion, tilstandsvurdering, inspektionsrapport skabelon, fotodokumentation inspektion, GDPR" />
+    <meta name="keywords" content="inspektionsrapport, inspektionsrapport eksempel, inspektionsrapport app, bygningsinspektion, ejendomsinspektion, bygningsgennemgang" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Inspektionsrapport-app — fotodokumentation til bygningsinspektion og ejendomsinspektion" />
     <meta property="og:image:type" content="image/png" />
-    <meta name="twitter:title" content="Inspektionsrapport-app til bygningsinspektion" />
-    <meta name="twitter:description" content="Faste skabeloner pr. inspektionstype, billeddokumentation og branded PDF til kunden — sendt inden du forlader ejendommen." />
+    <meta name="twitter:title" content="Inspektionsrapport: indhold, eksempel og app" />
+    <meta name="twitter:description" content="Hvad en inspektionsrapport skal indeholde, et udfyldt eksempel, og hvordan du laver den på telefonen med billeder ved hvert punkt." />
     <meta name="twitter:image:alt" content="Inspektionsrapport-app — fotodokumentation til bygningsinspektion og ejendomsinspektion" />
 
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1339,8 +1377,8 @@ button {
           "@type": "WebPage",
           "@id": "https://billederapport.dk/inspektionsrapport-app/#webpage",
           "url": "https://billederapport.dk/inspektionsrapport-app/",
-          "name": "Inspektionsrapport-app til bygningsinspektion",
-          "description": "Inspektionsrapport-app til bygningssagkyndige, ejendomsinspektører og rådgivere. Faste skabeloner pr. inspektionstype, billeddokumentation og branded PDF til kunden samme dag.",
+          "name": "Inspektionsrapport: indhold, eksempel og app",
+          "description": "Hvad en inspektionsrapport er og skal indeholde, et udfyldt eksempel fra en etageejendom, forskellen på en tilstandsrapport, typiske fejl, og hvordan rapporten laves på telefonen.",
           "inLanguage": "da-DK",
           "isPartOf": { "@id": "https://billederapport.dk/#website" },
           "about": { "@id": "https://billederapport.dk/#app" },
@@ -1372,34 +1410,58 @@ button {
           "mainEntity": [
             {
               "@type": "Question",
+              "name": "Hvad er en inspektionsrapport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "En inspektionsrapport er en skriftlig beskrivelse af, hvordan en bygning, en ejendom eller et anlæg så ud på en bestemt dag. Den samler observationer, billeder, en vurdering af alvoren og en anbefaling, så ejeren kan beslutte, hvad der skal ske."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvad skal en inspektionsrapport indeholde?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "En kort konklusion, formål og omfang, adresse og dato, hvad der ikke er besigtiget, observationer med sted og billeder, en vurdering, en fast skala for alvor og en anbefaling til hvert fund. Skriv også, hvem der har udført inspektionen."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Hvad er forskellen på en tilstandsrapport og en inspektionsrapport?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "En tilstandsrapport efter huseftersynsordningen er et lovreguleret format, som kun beskikkede bygningssagkyndige må udarbejde, og som indberettes efter faste regler. En inspektionsrapport er fri dokumentation af en ejendoms stand — fx bygningsgennemgang, flytteinspektion eller årsgennemgang. Billederapport er bygget til den frie inspektions- og fotodokumentation med billeder, tjeklister og noter — ikke som en erstatning for huseftersynsordningens formater."
+                "text": "En tilstandsrapport bruges ved hussalg og hører under huseftersynsordningen med faste regler for, hvem der må lave den, og hvordan den indberettes. En inspektionsrapport har ingen fast form; du aftaler indholdet med kunden. Billederapport er til den sidste slags."
               }
             },
             {
               "@type": "Question",
-              "name": "Hvilke krav er der til fotodokumentation ved inspektion?",
+              "name": "Hvilke billeder skal med i en inspektionsrapport?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Der er ingen faste lovkrav ved fri inspektion, men kunder og administratorer forventer typisk oversigtsbilleder pr. bygningsdel, nærbilleder af skader og slid, og oplysning om hvornår ejendommen er gennemgået og af hvem. Med Billederapport ligger billederne ved det punkt, de hører til, du kan markere det vigtige med pile og cirkler direkte på billedet, og rapporten viser dato, og hvem der har udført inspektionen."
+                "text": "Et oversigtsbillede pr. bygningsdel, et nærbillede af hvert fund med noget, der viser størrelsen, og et billede af de steder, du ikke kunne komme til. Tag oversigten først, så læseren kan se, hvor nærbilledet hører til."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan flere inspektører arbejde i samme firma?",
+              "name": "Hvilken app kan lave inspektionsrapporter?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. En firma-konto har ubegrænset antal brugere uden ekstra pris pr. bruger. Alle inspektører bruger de samme skabeloner, så rapporterne ser ens ud, uanset hvem der har været på ejendommen — og alle rapporter samles ét sted."
+                "text": "Billederapport kan. Du laver skabelonen med egne punkter, udfylder den på telefonen, tager billeder og sender en PDF med jeres logo. Den er lavet til rapporter fra besøg. Den planlægger ikke inspektioner og følger ikke op på, om fund er udbedret."
               }
             },
             {
               "@type": "Question",
-              "name": "Hvor længe gemmes mine rapporter og billeder?",
+              "name": "Kan flere inspektører bruge de samme skabeloner?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Så længe din konto er aktiv, gemmes alle rapporter og billeder uden begrænsning. Opsiger du dit abonnement, opbevarer vi dine data i 365 dage efter ophør, så du kan nå at eksportere det hele — derefter slettes de permanent."
+                "text": "Ja. Skabelonerne er fælles for firmaet, og antallet af brugere er ubegrænset. Hver rapport viser, hvem der har lavet den, og alle i firmaet kan finde den frem på kunden."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kan både ejer og administrator få rapporten?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja, når kunden er oprettet som firma. Så skriver du ekstra modtagere på kunden, og de får hver rapport, du sender til den kunde. Er kunden privat, sender appen til kundens egen mail, og du kan hente PDF’en og sende den videre selv."
               }
             },
             {
@@ -1407,15 +1469,15 @@ button {
               "name": "Kræver appen netforbindelse?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i kælderen, tagrummet eller krybekælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du er ude igen."
+                "text": "Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i kælderen eller tagrummet, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan kunden eller administratoren få rapporten direkte?",
+              "name": "Hvor længe gemmes rapporterne?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Tilføj flere modtagere på samme rapport, så både boligejeren, køberen og ejendomsadministratoren får den samme PDF direkte i mailen — og du kun skal lave rapporten én gang."
+                "text": "Så længe I har et abonnement, ligger rapporter og billeder i appen. Stopper I, gemmer vi data i 365 dage. Hent de PDF’er, I skal bruge, før abonnementet udløber."
               }
             },
             {
@@ -1423,7 +1485,7 @@ button {
               "name": "Hvad koster det?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "199 kr om måneden ekskl. moms for hele firmaet — med ubegrænset antal brugere, rapporter og billeder. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding."
+                "text": "199 kr om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding."
               }
             }
           ]
@@ -1483,13 +1545,10 @@ button {
         <div class="container hero-grid">
           <div class="hero-copy">
             <h1>
-              Samme høje standard,
-              uanset hvem der inspicerer.
+              Inspektions&shy;rapporten er færdig, når du går fra ejendommen.
             </h1>
             <p class="lede">
-              Faste skabeloner pr. inspektionstype, billeddokumentation og en
-              branded PDF til boligejer eller administrator — sendt inden du
-              forlader ejendommen.
+              Gå bygningen igennem med faste punkter på telefonen, tag billeder, og skriv vurderingen, mens du kan se det, du skriver om. Kunden får rapporten som PDF.
             </p>
 
             <div class="cta-row">
@@ -1509,15 +1568,15 @@ button {
             <ul class="trust-points" aria-label="Fordele">
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Faste skabeloner pr. inspektionstype
+                Egne skabeloner pr. inspektionstype
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Pile og cirkler på billederne
+                Billeder ved hvert punkt, med pil eller cirkel
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Branded PDF til kunden samme dag
+                PDF med jeres logo til kunden samme dag
               </li>
             </ul>
           </div>
@@ -1579,42 +1638,162 @@ button {
         </div>
       </section>
 
+      <!-- WHAT IT IS -->
+      <section id="indhold" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Hvad skal en inspektionsrapport indeholde?</h2>
+            <p class="section-lede">
+              En inspektionsrapport beskriver, hvad der er set på en bygning eller et anlæg på en bestemt dag, hvor alvorligt det er, og hvad der bør ske. Læseren var der ikke selv og skal kunne tage en beslutning ud fra den.
+            </p>
+            <p class="section-lede">
+              Hold tre ting adskilt: det, du så, det, du mener, det betyder, og det, du anbefaler.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Del af rapporten</th><th scope="col" role="columnheader">Det skriver du</th><th scope="col" role="columnheader">Spørgsmålet, den svarer på</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Konklusion</th>
+                  <td role="cell" data-label="Det skriver du">Tre til fem linjer forrest: tilstanden samlet set og de vigtigste fund.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Skal jeg gøre noget nu?</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Formål og omfang</th>
+                  <td role="cell" data-label="Det skriver du">Hvorfor ejendommen er gennemgået, og hvilke bygningsdele der er med.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Hvad kan jeg bruge rapporten til?</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Tid og sted</th>
+                  <td role="cell" data-label="Det skriver du">Adresse, dato, vejret, hvis det har betydning, og hvem der var med.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Hvornår så det sådan ud?</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Ikke besigtiget</th>
+                  <td role="cell" data-label="Det skriver du">Låste rum, tage uden adgang og flader bag inventar, med årsagen.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Hvad ved vi ikke?</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Observationer</th>
+                  <td role="cell" data-label="Det skriver du">Én ad gangen med sted og mål: “Lodret revne i sokkel, 1 mm bred, 40 cm fra hjørnet mod nord”.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Hvad er der set, og hvor?</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Vurdering</th>
+                  <td role="cell" data-label="Det skriver du">Den sandsynlige årsag, og hvor sikker du er. Skriv, hvis noget skal åbnes eller måles først.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Hvad betyder det?</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Alvor</th>
+                  <td role="cell" data-label="Det skriver du">Den samme skala i hele rapporten, så to fund kan sammenlignes.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Hvad kommer først?</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Anbefaling</th>
+                  <td role="cell" data-label="Det skriver du">Hvad der bør gøres, af hvilket fag og cirka hvornår.</td>
+                  <td class="step-where" role="cell" data-label="Spørgsmålet, den svarer på">Hvem skal jeg ringe til?</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXAMPLE -->
+      <section id="eksempel" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Eksempel: inspektionsrapport for en etageejendom.</h2>
+              <p class="section-lede">
+                Ejendommen er opdigtet. Læg mærke til, at de punkter, hvor alt er i orden, også er beskrevet, og at det sted, inspektøren ikke kunne komme til, står i rapporten.
+              </p>
+            </div>
+
+            <div class="table-wrap">
+              <table class="steps steps-stack" role="table">
+                <thead role="rowgroup">
+                  <tr role="row"><th scope="col" role="columnheader">Punkt</th><th scope="col" role="columnheader">Det står der i rapporten</th><th scope="col" role="columnheader">Status og billede</th></tr>
+                </thead>
+                <tbody role="rowgroup">
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Resumé</th>
+                    <td role="cell" data-label="Det står der i rapporten">Årlig gennemgang af klimaskærm og kælder. Ejendommen er generelt i god stand. Afløbet i kælderen bør undersøges, før væggen males.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Forsiden af rapporten</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Tag, set fra lift</th>
+                    <td role="cell" data-label="Det står der i rapporten">Tegltag uden løse eller revnede sten. Inddækning ved nordlig skorsten har sluppet på 30 cm.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Alvorlig. Pil på inddækningen</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Sokkel</th>
+                    <td role="cell" data-label="Det står der i rapporten">Lodret revne, 1 mm bred, ved nordøstligt hjørne. Ingen forskydning. Ligner en svindrevne. Måles igen ved næste gennemgang.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Mindre. Billede med tommestok</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Vinduer mod gård</th>
+                    <td role="cell" data-label="Det står der i rapporten">12 vinduer åbnet og lukket. Kitfals og maling er intakt.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Oversigtsbillede</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Kælder, rum 3</th>
+                    <td role="cell" data-label="Det står der i rapporten">Afskallet puds 0-60 cm over gulv ved faldstammen. Årsagen er ikke fastslået. TV-inspektion af afløbet anbefales.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Undersøg. Overblik og nærbillede</td>
+                  </tr>
+                  <tr role="row">
+                    <th scope="row" role="rowheader">Loftsrum over opgang B</th>
+                    <td role="cell" data-label="Det står der i rapporten">Ikke besigtiget. Lemmen var låst, og viceværten havde ikke nøgle.</td>
+                    <td class="step-where" role="cell" data-label="Status og billede">Billede af lemmen</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-secondary" href="/#rapport">Se en eksempel-rapport som PDF</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- FEATURES -->
       <section id="features" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Bygget til gennemgange, der skal kunne sammenlignes.</h2>
+            <h2>Sådan laver du rapporten i appen.</h2>
             <p class="section-lede">
-              En årsgennemgang skal kunne holdes op mod den forrige.
-              Billederapport styrer strukturen — skabeloner, tjeklister og
-              billeder pr. punkt — så rapporterne ser ens ud fra gang til gang.
+              Du bygger skabelonen én gang. Derefter er en inspektion en liste, der skal svares på.
             </p>
           </div>
 
           <dl class="features">
             <div class="feature">
-              <dt>Skabeloner pr. inspektionstype</dt>
-              <dd>Bygningsgennemgang, flyttesyn og årsgennemgang har hver sin faste skabelon. Opret den én gang, og hver rapport følger samme struktur — uanset ejendom.</dd>
+              <dt>Skabelon pr. inspektionstype</dt>
+              <dd>Lav én til årsgennemgang, én til bygningsgennemgang og én til flyttesyn. Der følger en standardskabelon til bygningsgennemgang med.</dd>
             </div>
             <div class="feature">
-              <dt>Tjeklister der sikrer ensartethed</dt>
-              <dd>Alle inspektører følger de samme punkter i samme rækkefølge. Kvaliteten afhænger af skabelonen — ikke af hvem der er på sagen den dag.</dd>
+              <dt>Billeder ved hvert punkt</dt>
+              <dd>Læg både overblik og nærbillede ved det punkt, de hører til, og sæt pil eller cirkel på fejlen.</dd>
             </div>
             <div class="feature">
-              <dt>Billeddokumentation til vurderingen</dt>
-              <dd>Tag billeder pr. punkt, markér det vigtige med pile og cirkler, og skriv vurderingen ved siden af. Så kan kunden se, hvad den bygger på.</dd>
+              <dt>Én skala til alvor</dt>
+              <dd>Giv et fund status Kritisk, Alvorlig, Mindre eller Undersøg. Punkter uden fejl får bare et svar.</dd>
             </div>
             <div class="feature">
-              <dt>Begynd på stedet, skriv færdig bagefter</dt>
-              <dd>Rapporten er en kladde, indtil du afslutter den. Tag billeder og noter på telefonen, og finpuds vurderingen på computeren, før kunden får den.</dd>
+              <dt>Resumé på forsiden</dt>
+              <dd>Skriv konklusionen i feltet “Resumé”. Den står på forsiden, sammen med kunde, adresse, dato, og hvem der har udført inspektionen.</dd>
             </div>
             <div class="feature">
-              <dt>Branded PDF til kunden</dt>
-              <dd>Afslut rapporten og send en pæn PDF med dit logo til boligejer, køber eller ejendomsadministrator — samme dag som gennemgangen.</dd>
+              <dt>Begynd ude, skriv færdigt inde</dt>
+              <dd>Rapporten er en kladde, indtil du afslutter den. Tag billeder og noter på telefonen, og ret teksten til på computeren.</dd>
             </div>
             <div class="feature">
-              <dt>GDPR og EU-hosting</dt>
-              <dd>Alle data hostes i EU, databehandleraftale er klar fra dag ét, og du kan eksportere eller slette en ejendoms data helt med ét klik.</dd>
+              <dt>Tidligere gennemgange</dt>
+              <dd>Rapporterne ligger samlet på kunden. Åbn sidste års rapport ved siden af, når du skal se, om revnen er blevet større.</dd>
             </div>
           </dl>
         </div>
@@ -1625,7 +1804,7 @@ button {
         <div class="container">
           <div class="well">
             <div class="section-head">
-              <h2>Fra første punkt til afsendt rapport — på ét besøg.</h2>
+              <h2>Fra første punkt til sendt inspektionsrapport.</h2>
             </div>
 
             <div class="table-wrap">
@@ -1636,21 +1815,21 @@ button {
                 <tbody>
                   <tr>
                     <td class="step-n">1</td>
-                    <th scope="row">Vælg ejendom og skabelon</th>
-                    <td>Åbn appen, vælg ejendommen og den rigtige skabelon — bygningsgennemgang, flyttesyn eller årsgennemgang. Punkterne står klar i den rigtige rækkefølge.</td>
-                    <td class="step-where">I appen</td>
+                    <th scope="row">Vælg kunde og skabelon</th>
+                    <td>Opret rapporten på kunden, og giv den en titel med adresse og år. Punkterne fra skabelonen står klar.</td>
+                    <td class="step-where">Før du går i gang</td>
                   </tr>
                   <tr>
                     <td class="step-n">2</td>
-                    <th scope="row">Gennemgå punkt for punkt</th>
-                    <td>Kryds tjeklisten af, tag billeder og skriv noter pr. punkt. Teksten gemmes løbende, og du kan se, hvor mange punkter der er besvaret.</td>
+                    <th scope="row">Gå bygningen igennem</th>
+                    <td>Svar på punkterne i den rækkefølge, du går. Appen viser, hvor mange der er besvaret, så du kan se, om du har glemt et rum.</td>
                     <td class="step-where">På ejendommen</td>
                   </tr>
                   <tr>
                     <td class="step-n">3</td>
-                    <th scope="row">Send rapporten</th>
-                    <td>Tryk "Afslut". Appen samler en branded PDF med dit logo og sender den til kunden eller administratoren — og rapporten arkiveres pr. ejendom.</td>
-                    <td class="step-where">Kundens mail</td>
+                    <th scope="row">Skriv resumé, afslut og send</th>
+                    <td>Skriv konklusionen, når du har set det hele. Afslut rapporten, og send PDF’en til kunden.</td>
+                    <td class="step-where">På stedet eller kontoret</td>
                   </tr>
                 </tbody>
               </table>
@@ -1659,42 +1838,56 @@ button {
         </div>
       </section>
 
-      <!-- WHY -->
-      <section class="section">
+      <!-- READERS, MISTAKES -->
+      <section id="krav" class="section">
         <div class="container">
           <div class="why-copy" style="max-width: 760px;">
-            <h2>Ensartet kvalitet — på tværs af inspektører og ejendomme.</h2>
+            <h2>Hvad kigger modtageren efter?</h2>
             <p class="section-lede">
-              Når flere deler porteføljen, må kvaliteten ikke afhænge af hvem
-              der tager opgaven. Billederapport gør skabelonen til garantien
-              for en ensartet rapport — ikke den enkeltes rutine.
+              Den samme rapport bliver ofte læst af flere, og de leder efter hver sin ting.
             </p>
-
             <ul class="why-list">
               <li>
-                <strong>Ensartethed i hver rapport.</strong> Skabelonen styrer
-                gennemgangen punkt for punkt, så intet bliver glemt — heller
-                ikke på en travl dag eller med en ny kollega på sagen.
+                <strong>Ejeren eller bestyrelsen</strong> vil vide, hvad der haster, og hvad der kan vente til næste års budget.
               </li>
               <li>
-                <strong>Hurtig levering.</strong> Rapporten er færdig på
-                stedet og sendt samme dag — ikke i næste uge, når noterne
-                endelig er renskrevet på kontoret.
+                <strong>Administrator</strong> skal kunne flytte fundene over i en vedligeholdelsesplan og sammenligne med sidste gennemgang.
               </li>
               <li>
-                <strong>Historik pr. ejendom.</strong> Tidligere gennemgange
-                ligger ved hånden, så du kan se hvad der blev noteret sidst
-                og følge udviklingen fra besøg til besøg.
+                <strong>Håndværkeren</strong> skal kunne finde stedet uden dig. “Revne i kælder” er ikke nok. “Kælder, rum 3, væg mod faldstamme” er.
               </li>
               <li>
-                <strong>Uafhængigt dansk firma.</strong> Billederapport drives
-                af 12F ApS. Dine data og dine sager går ikke videre til en
-                konkurrent i din egen branche.
-              </li>
-              <li>
-                <strong>Også til flyttesyn, runderinger og skader.</strong> Samme app laver <a href="/fraflytningsrapport-app/">ind- og fraflytningsrapporter</a>, <a href="/ejendomsservice-rapport/">runderinger for ejendomsservice</a>, <a href="/legepladsinspektion-app/">legepladsinspektion</a> og <a href="/skadesrapport-app/">skadesrapporter</a> — én pris for det hele.
+                <strong>En køber eller rådgiver</strong> læser forbeholdene først: hvad er ikke undersøgt, og hvor sikker er vurderingen?
               </li>
             </ul>
+            <h3 style="margin-top: 48px;">Inspektionsrapport eller tilstandsrapport?</h3>
+            <p class="section-lede">
+              En tilstandsrapport til et hussalg er noget andet. Den hører under huseftersynsordningen, udarbejdes af en beskikket bygningssagkyndig efter Sikkerhedsstyrelsens retningslinjer og indberettes elektronisk senest 14 dage efter gennemgangen (<a href="https://www.retsinformation.dk/eli/lta/2020/1587">bekendtgørelse nr. 1587 af 10. november 2020</a>).
+            </p>
+            <p class="section-lede">
+              For tilstandsrapporter fra 1. juli 2028 og frem skal virksomheden bag være autoriseret (<a href="https://www.retsinformation.dk/eli/lta/2026/1273">lov nr. 1273 af 15. december 2026</a>). Billederapport laver ikke tilstandsrapporter. Appen er til de inspektioner, hvor du og kunden selv aftaler indholdet.
+            </p>
+            <h3 style="margin-top: 48px;">Fem fejl, der svækker rapporten</h3>
+            <ul class="why-list">
+              <li>
+                <strong>Vurderingen står alene.</strong> “Sætningsskade i sokkel” kan ingen efterprøve. Skriv først, hvad du så, og derefter hvad du tror, det er.
+              </li>
+              <li>
+                <strong>Kun fejlene er med.</strong> Så ved læseren ikke, om taget er i orden eller glemt. Skriv en linje om de dele, der er set og fundet i orden.
+              </li>
+              <li>
+                <strong>Billeder uden målestok.</strong> Læg en tommestok ved revnen. Ellers kan næste inspektør ikke se, om den er vokset.
+              </li>
+              <li>
+                <strong>Alt er “alvorligt”.</strong> Når ti fund har samme status, hjælper den ikke læseren med at vælge.
+              </li>
+              <li>
+                <strong>Punkterne skifter fra år til år.</strong> Brug den samme skabelon, og tilføj hellere et punkt end at bygge om. Ellers kan to rapporter ikke sammenlignes.
+              </li>
+            </ul>
+            <p class="section-lede">
+              Er inspektionen knyttet til en fraflytning, så brug <a href="/fraflytningsrapport-app/">fraflytningsrapporten</a>. Faste runder i opgange og kældre passer bedre i en <a href="/ejendomsservice-rapport/">rapport til ejendomsservice</a>, og tilsyn på en byggesag i <a href="/byggetilsyn-app/">byggetilsyn</a>. Det er samme app. Billederapport drives af 12F ApS, som ikke er ejet af en inspektions- eller administrationsvirksomhed.
+            </p>
           </div>
         </div>
       </section>
@@ -1718,15 +1911,15 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Inspektionsrapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Egne skabeloner pr. inspektionstype</span><span class="incl">Inkluderet</span></li>
                   <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
-                  <li><span>PDF direkte til kunde og administrator</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Dit logo på hver rapport</span><span class="incl">Inkluderet</span></li>
+                  <li><span>PDF på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
             </article>
@@ -1738,10 +1931,34 @@ button {
       <section id="faq" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Det inspektører plejer at spørge om.</h2>
+            <h2>Spørgsmål om inspektionsrapporter.</h2>
           </div>
 
           <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad er en inspektionsrapport?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                En inspektionsrapport er en skriftlig beskrivelse af, hvordan en bygning, en ejendom eller et anlæg så ud på en bestemt dag. Den samler observationer, billeder, en vurdering af alvoren og en anbefaling, så ejeren kan beslutte, hvad der skal ske.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad skal en inspektionsrapport indeholde?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                En kort konklusion, formål og omfang, adresse og dato, hvad der ikke er besigtiget, observationer med sted og billeder, en vurdering, en fast skala for alvor og en anbefaling til hvert fund. Skriv også, hvem der har udført inspektionen.
+              </p>
+            </details>
+
             <details class="faq-item">
               <summary>
                 <span class="faq-q">Hvad er forskellen på en tilstandsrapport og en inspektionsrapport?</span>
@@ -1750,43 +1967,55 @@ button {
                 </svg>
               </summary>
               <p>
-                En tilstandsrapport efter huseftersynsordningen er et lovreguleret format, som kun beskikkede bygningssagkyndige må udarbejde, og som indberettes efter faste regler. En inspektionsrapport er fri dokumentation af en ejendoms stand — fx bygningsgennemgang, flytteinspektion eller årsgennemgang. Billederapport er bygget til den frie inspektions- og fotodokumentation med billeder, tjeklister og noter — ikke som en erstatning for huseftersynsordningens formater.
+                En tilstandsrapport bruges ved hussalg og hører under huseftersynsordningen med faste regler for, hvem der må lave den, og hvordan den indberettes. En inspektionsrapport har ingen fast form; du aftaler indholdet med kunden. Billederapport er til den sidste slags.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvilke krav er der til fotodokumentation ved inspektion?</span>
+                <span class="faq-q">Hvilke billeder skal med i en inspektionsrapport?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Der er ingen faste lovkrav ved fri inspektion, men kunder og administratorer forventer typisk oversigtsbilleder pr. bygningsdel, nærbilleder af skader og slid, og oplysning om hvornår ejendommen er gennemgået og af hvem. Med Billederapport ligger billederne ved det punkt, de hører til, du kan markere det vigtige med pile og cirkler direkte på billedet, og rapporten viser dato, og hvem der har udført inspektionen.
+                Et oversigtsbillede pr. bygningsdel, et nærbillede af hvert fund med noget, der viser størrelsen, og et billede af de steder, du ikke kunne komme til. Tag oversigten først, så læseren kan se, hvor nærbilledet hører til.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan flere inspektører arbejde i samme firma?</span>
+                <span class="faq-q">Hvilken app kan lave inspektionsrapporter?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. En firma-konto har ubegrænset antal brugere uden ekstra pris pr. bruger. Alle inspektører bruger de samme skabeloner, så rapporterne ser ens ud, uanset hvem der har været på ejendommen — og alle rapporter samles ét sted.
+                Billederapport kan. Du laver skabelonen med egne punkter, udfylder den på telefonen, tager billeder og sender en PDF med jeres logo. Den er lavet til rapporter fra besøg. Den planlægger ikke inspektioner og følger ikke op på, om fund er udbedret.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Hvor længe gemmes mine rapporter og billeder?</span>
+                <span class="faq-q">Kan flere inspektører bruge de samme skabeloner?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Så længe din konto er aktiv, gemmes alle rapporter og billeder uden begrænsning. Opsiger du dit abonnement, opbevarer vi dine data i 365 dage efter ophør, så du kan nå at eksportere det hele — derefter slettes de permanent.
+                Ja. Skabelonerne er fælles for firmaet, og antallet af brugere er ubegrænset. Hver rapport viser, hvem der har lavet den, og alle i firmaet kan finde den frem på kunden.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kan både ejer og administrator få rapporten?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja, når kunden er oprettet som firma. Så skriver du ekstra modtagere på kunden, og de får hver rapport, du sender til den kunde. Er kunden privat, sender appen til kundens egen mail, og du kan hente PDF’en og sende den videre selv.
               </p>
             </details>
 
@@ -1798,19 +2027,19 @@ button {
                 </svg>
               </summary>
               <p>
-                Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i kælderen, tagrummet eller krybekælderen, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du er ude igen.
+                Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i kælderen eller tagrummet, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du har forbindelse igen.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan kunden eller administratoren få rapporten direkte?</span>
+                <span class="faq-q">Hvor længe gemmes rapporterne?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Tilføj flere modtagere på samme rapport, så både boligejeren, køberen og ejendomsadministratoren får den samme PDF direkte i mailen — og du kun skal lave rapporten én gang.
+                Så længe I har et abonnement, ligger rapporter og billeder i appen. Stopper I, gemmer vi data i 365 dage. Hent de PDF’er, I skal bruge, før abonnementet udløber.
               </p>
             </details>
 
@@ -1822,7 +2051,7 @@ button {
                 </svg>
               </summary>
               <p>
-                199 kr om måneden ekskl. moms for hele firmaet — med ubegrænset antal brugere, rapporter og billeder. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding.
+                199 kr om måneden ekskl. moms for hele firmaet, med ubegrænset antal brugere, rapporter og billeder. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding.
               </p>
             </details>
           </div>
@@ -1895,6 +2124,7 @@ button {
           <a href="#how">Sådan virker det</a>
           <a href="#pricing">Pris</a>
           <a href="#faq">FAQ</a>
+          <a href="/om-os/">Om os</a>
         </nav>
 
         <nav class="footer-col" aria-label="Løsninger">

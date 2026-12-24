@@ -4,7 +4,7 @@ The single source of truth for the visual language of `billederapport.dk`. Match
 
 The system is adapted from **Cadrify** (designmd.ai, `eugene-mccarthy/cadrify`): quiet operational software that looks like a well-run public service, not a start-up landing page. It replaced the earlier cream-paper-and-orange system in December 2026 because that look had become the default output of AI site generators and no longer set Billederapport apart.
 
-> **Migration status (2026-12-06).** Every page, the 404 page, the logo, the icons, the app (app repo PR #383) and the framed app screenshots follow this system. Still in the old orange look: the example PDF report and the OG cards. See the "Migration checklist" at the end of this file.
+> **Migration status (2026-12-24).** Finished: every page, the logo, the icons, the app, the framed screenshots, the example PDF and the OG cards follow this system.
 
 ## Design principles
 
@@ -165,6 +165,8 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 - Two columns above `900px`, single column below. White background, no gradients, no blobs.
 - Left: `h1` (max `18ch`), lede, a CTA row (`.btn-primary` + `.btn-secondary`), then `.facts`.
 - `.facts`: a row of three fact items under a `1px --hair-strong` top rule. Each item is a `--slate` label over a 600 `--ink` value: "Pris / 199 kr pr. måned ekskl. moms", "Brugere / Ubegrænset", "Prøveperiode / 14 dage, intet kort". Keep these facts identical to the pricing card and FAQ. Below `900px` the items stack with `--hair-soft` dividers. This replaces the old one-line `.hero-price` with middle dots.
+- `.hero-proof` (front page, below `900px` only): an excerpt of page 2 of the example report between the CTA row and `.facts`, so a phone visitor sees the finished product in the first screen. Full column width up to `440px`, `3 / 2` crop with `object-fit: cover`, `1px --hair` border, `--radius-sm`, and a `15px` `--slate` caption that says the example is made up. It is an image, not a link, so it never competes with the CTA. It is eager with `fetchpriority="high"`; from `900px` the `<picture>` serves an empty GIF and the figure is hidden, so desktop downloads nothing extra.
+- Front page spacing below `900px`: `24px` above the `h1`, `16px` above the lede, `24px` above the CTA row. The primary CTA and the whole report excerpt must fit in 390×844 and 360×740; measure again if the `h1` or lede gets longer.
 - Right: the **framed iPhone screenshot** (`.phone` wrapping a `<picture>`, AVIF + WebP, eager, `fetchpriority="high"`). Upright, no rotation. The frame is baked into the source PNG; the CSS adds only an ink-tinted `filter: drop-shadow(0 12px 32px rgba(14,26,43,.12))`.
 - Vertical pages: the same framed iPhone screenshot, showing a report from that trade (`trade-<key>-{360,720}`): the trade's own template, a finding with status, description and a photo from the trade, the other findings folded. The shots come from the app repo's trade showcase (`make screenshots-trades`, data in `sites/app/tests/screenshots/trades/trades.ts`). Pages for the same trade share a shot; `/loesninger` shows the report list with every trade. The floating `.hero-card` is a white panel with a `--hair` border and `--shadow-1`, above the phone's top-right corner from `900px`, and under the phone below. It is decorative (`aria-hidden`); the screenshot carries the alt text. No rotation.
 - Trust points: a plain list with `--brand` check icons (Lucide `check`, 1.5px stroke, 20px).
@@ -185,6 +187,10 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 ### Steps (`.steps`)
 - No screenshots in the steps; the gallery shows the app.
 - A three-row table, because the content is a real sequence: a `3ch` number column (tabular, `--slate`), "Trin" (600), "Hvad der sker" (`--slate`), and "Hvor" (`--slate`, 24% width). Table heading row in 600 `13px` `--slate` over a `--hair-strong` rule; body rows divided by `--hair`. The table has `min-width: 600px` inside an `overflow-x: auto` wrapper so it scrolls on a phone instead of jamming.
+
+### Content tables (`.steps.steps-stack`)
+- Three-column hairline tables for facts on the use-case pages: what the document must contain, and a worked example that is always labelled as made up. Same look as `.steps`; below `640px` each row stacks and the column name comes from `data-label`. Because the rows become blocks, the table carries explicit `role` attributes.
+- Section order on these pages: contents table (white), worked example (well), features (white), steps (well), who reads it and common mistakes (white), pricing (well), FAQ (white).
 
 ### Why / quote
 - A `--well` block with `--radius-lg`, `40px` padding. The quote is set in `clamp(1.25rem, 2.3vw, 1.625rem)` 400 `--ink`, max `34em`, no quotation glyph, no border rail. A `--slate` `15px` paragraph follows. The four "why" points move into the FAQ or stay as a plain list to the right above `760px`.
@@ -231,7 +237,7 @@ Shadows are always ink-tinted. No coloured shadows, no gradients, no glassmorphi
 
 - **Logo mark:** the document-and-photo mark is kept but recoloured: document `--ink`, photo white with a `--ink` stroke, landscape `--ink`, the sun `--brand`. Light and dark variants in `assets/logo/` (`logo-color.svg`, `logo-dark.svg`), 26×26 in the nav, 24×24 in the footer. The orange sun is retired.
 - **Favicon and app icons:** regenerate from the recoloured mark at the existing sizes.
-- **OG cards:** `assets/og/og-card.png` plus one per vertical page, 1200×630, captured from the page's own hero in light mode exactly as before. Recapture every card after the migration.
+- **OG cards:** `assets/og/og-card.png` plus one per page, 1200×630, captured from the page's own hero in light mode with only the brand, headline, lede and phone. Run `make og-cards` after changing a headline, lede or hero screenshot.
 - **No raster decoration.** The phone screenshots and the report images are the only raster content. No stock photography, no illustration.
 
 ## Accessibility
@@ -305,5 +311,5 @@ Work in this order so the live site never mixes the two systems for long:
 2. ~~**Components.**~~ Done 2026-12-06, including the 404 page. Rebuild header, hero (fact row, upright phone), strip, features (definition list), steps (table), quote well, pricing card, carousel chrome, FAQ, CTA well and footer per this document. Delete the gradient blobs, the plan badge and the accent ring.
 3. ~~**Logo and icons.**~~ Done 2026-12-06 (dark variant: light ink, sun `#6FAF95` so it reads on the dark canvas). The app repo's own `logo/` assets are part of step 4. Recolour `assets/logo/*.svg`, regenerate favicon and app icons.
 4. ~~**App.**~~ Done 2026-12-06 in app repo PR #383. Port the same tokens to `app.billederapport.dk/sites/app/src/app.css` (Inter stays as the app font). Issue #380 there currently aligns the app to the *old* palette; redirect it to this one before merging.
-5. **Screenshots, report and OG cards.** Screenshots done 2026-12-06 (`make import-screenshots`), including a real trade screenshot in every vertical page's hero. Still to do: the example PDF (`make import-report-pdf`) from the restyled app, then every OG card. The OG cards show the hero, so recapture them after the screenshots.
-6. **Check.** Light and dark, 360 / 760 / 1200 px, contrast of every state pill, `lastmod` bumps.
+5. ~~**Screenshots, report and OG cards.**~~ Done 2026-12-24 (`make import-screenshots`, `make import-report-pdf`, `make og-cards`).
+6. ~~**Check.**~~ Done 2026-12-24. Light and dark, 360 / 760 / 1200 px, contrast of every state pill, `lastmod` bumps.

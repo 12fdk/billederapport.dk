@@ -34,14 +34,14 @@ Dansk firma · Data i EU · Ikke ejet af nogen i din branche. Bruges af håndvæ
 
 Alt du skal bruge — intet du ikke skal bruge. Lavet sammen med håndværkere og inspektører, der laver rapporter til daglig. Intet unødigt fedt. En simpel løsning, der gør én ting — men gør det godt: laver pæne rapporter til dine kunder med dine oplysninger, sparer dig tid, og giver kunderne et mere professionelt indtryk af dig.
 
-- **Foto med annotering** — tag billeder direkte fra telefonen. Tegn cirkler, pile og tekst oven på, så kunden kan se præcis, hvad du mener.
+- **Foto med annotering** — tag billeder direkte fra telefonen. Sæt cirkler og pile på, så kunden kan se præcis, hvad du mener.
 - **Status på hvert punkt** — sæt Kritisk, Alvorlig, Mindre eller Undersøg med ét tryk, så kunden kan se, hvad der haster, og hvad der kan vente.
 - **Egne skabeloner med tjeklister** — lav skabeloner med dine egne spørgsmål og tjeklister, så hver rapport følger samme faste struktur, og intet bliver glemt.
 - **Før og efter-billeder** — dokumentér arbejdet fra start til slut. Tag før-billeder ved ankomst og efter-billeder når opgaven er løst, så kunden kan se forskellen sort på hvidt.
-- **PDF direkte til kunden** — afslut rapporten og få en pæn, branded PDF sendt på mail med dit firmanavn, logo og farver.
+- **PDF direkte til kunden** — afslut rapporten og send kunden en pæn PDF på mail med dit firmanavn, logo og dine kontaktoplysninger.
 - **Anmeldelser indbygget** — tilføj dit anmeldelses-link én gang, så ligger det i bunden af hver rapport, og glade kunder har én vej til at give dig stjerner.
-- **Hele holdet** — inviter dine kolleger, styr rettigheder, og hold alle rapporter samlet ét sted pr. kunde.
-- **GDPR og EU-hosting** — dine data og billeder opbevares i EU. Du kan eksportere eller slette det hele med ét klik.
+- **Hele holdet** — inviter dine kolleger som administrator eller bruger, og hold alle rapporter samlet ét sted pr. kunde.
+- **GDPR og EU-hosting** — dine data og billeder opbevares i EU. En administrator kan bestille en eksport af kunder, rapporter og svar i appen.
 
 ## Samme app til dit fag
 
@@ -50,7 +50,7 @@ Alt du skal bruge — intet du ikke skal bruge. Lavet sammen med håndværkere o
 - [Rapport til brandeftersyn](https://billederapport.dk/brandeftersyn-rapport/): Slukkere, flugtveje og nødbelysning punkt for punkt, med billeder af fejl til ejeren.
 - [Servicerapport til varmepumper](https://billederapport.dk/varmepumpe-servicerapport/): Målinger, kølemiddeldata og billeder af anlægget i én PDF til kunden.
 - [Rapport til ejendomsservice](https://billederapport.dk/ejendomsservice-rapport/): Runderinger i opgange, kældre og udearealer, med fejl og billeder til administrator.
-- [Servicerapport til rottespærrer](https://billederapport.dk/rottespaerre-servicerapport/): Rensning, funktionstest og tilstand dokumenteret ved brønden.
+- [Servicerapport til rottespærrer](https://billederapport.dk/rottespaerre-servicerapport/): Rensning, funktionstest og tilstand dokumenteret ved brønden, og hvad en serviceaftale bør indeholde.
 
 ## Sådan virker det
 
@@ -58,7 +58,7 @@ Fra ankomst til afsendt rapport — på den tid det tager at drikke en kop kaffe
 
 1. **Vælg kunde og skabelon** — åbn appen på telefonen, vælg kunden, og start en ny rapport ud fra din egen skabelon.
 2. **Gå i gang på stedet** — svar på spørgsmålene, tag billeder, og markér det vigtige med pile og cirkler. Sæt en status, så det er til at se, hvad der haster.
-3. **Afslut og send** — tryk "Afslut". Appen laver en PDF med dine firmaoplysninger og sender den til kunden. Arkiveret og klar.
+3. **Afslut og send** — afslut rapporten, så laver appen en PDF med dine firmaoplysninger. Tryk “Send til kunde”, og kunden har den på mail.
 
 ## Skærmbilleder
 
@@ -71,14 +71,14 @@ Otte skærmbilleder fra den rigtige app, taget på iPhone — fra start til afse
 - **Send som PDF** — færdig rapport sendes til kundens mail med dit logo på.
 - **Kundekartotek** — privatkunder og virksomheder samlet, med historik på tidligere rapporter.
 - **Skabeloner** — brug færdige standardskabeloner eller lav dine egne.
-- **Din branding** — logo, farver og firmaoplysninger gennem hele rapporten.
+- **Din branding** — logo og firmaoplysninger på rapporten.
 
 ## Hvorfor Billederapport
 
 Fordi du skal videre til næste opgave — ikke bruge aftenen på rapporter. Rapporten bliver sjældent lavet på stedet. Den bliver lavet klokken 21, når billederne skal findes frem i telefonen, og du ikke længere kan huske hvilken revne der sad hvor. Sådan har det været, fordi værktøjet var lavet til et skrivebord — ikke til en tagfod. Vi har bygget Billederapport sammen med folk der faktisk laver rapporterne, så det først og fremmest er en mobil-app.
 
 - **Mobil-først.** Designet til store handsker, kolde fingre og skarpt sollys.
-- **Ingen app-store.** Kør den i browseren eller installer den som app med ét tryk.
+- **Ingen app-store.** Kør den i browseren eller læg den på hjemmeskærmen.
 - **Din branding.** Logo og kontaktoplysninger gennem hele rapporten.
 - **Anmeldelser indbygget.** Opret dit link til anmeldelser, og få det tilføjet til alle rapporter, så kunderne nemt kan give dig gode anmeldelser.
 - **Dansk sprog og dansk support.** Vi svarer på dansk, og prisen er i DKK.
@@ -105,11 +105,11 @@ Eksempel-rapport (PDF, 3 sider, 2,6 MB): https://billederapport.dk/assets/report
 - Ubegrænset fotolagring
 - Ubegrænset antal skabeloner og kunder
 - Brug på telefon, tablet og computer
-- Branding med logo og farver
+- Jeres logo på hver rapport
 - PDF direkte på mail til kunden
 - Dansk support
 
-Vores del af aftalen: Intet kort før du starter. Ingen binding — opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.
+Vores del af aftalen: Intet kort før du starter. Ingen binding — opsig når du vil. Dine data er dine, og en administrator kan bestille en eksport af kunder, rapporter og svar i appen.
 
 Priser ekskl. moms. Prøv gratis i 14 dage: <https://app.billederapport.dk/signup>
 
@@ -129,7 +129,7 @@ Billederapport koster 199 kr/md ekskl. moms — én pris med ubegrænset antal r
 
 ### Hvad sker der efter de 14 dages prøve?
 
-Ingenting automatisk. Vi beder ikke om et kort før prøven starter, så du bliver hverken trukket eller bundet til noget. Når de 14 dage er gået, vælger du selv om du vil oprette et abonnement og fortsætte — eller bare lukke kontoen.
+Du bliver hverken trukket eller bundet til noget, for vi beder ikke om et kort, før prøven starter. Når de 14 dage er gået, vælger du selv, om du vil oprette et abonnement. Gør du ikke det, sletter vi rapporter, billeder og kunder tidligst 16 dage efter prøvens udløb, og vi skriver til dig på mail inden.
 
 ### Koster det ekstra at have flere kolleger med?
 
@@ -145,19 +145,19 @@ Billederapport drives af 12F ApS (CVR 45362957) — et lille, uafhængigt dansk 
 
 ### Kan I se mine kundedata eller bruge dem til noget?
 
-Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. Du kan til enhver tid eksportere eller slette alle dine data med ét klik.
+Nej. Dine rapporter, billeder og kundedata tilhører dig. Vi læser dem ikke, sælger dem ikke, og bruger dem ikke til at træne AI-modeller eller til at bygge konkurrerende produkter. Du kan slette rapporter og kunder i appen, og en administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar.
 
 ### Er Billederapport GDPR-venlig?
 
-Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. Du kan til enhver tid eksportere eller slette alle data fra din konto med ét klik, og der indgås databehandleraftale ved oprettelse af firma-konto.
+Ja. Alle data og billeder hostes i EU, og Billederapport er bygget efter GDPR. En administrator kan bestille en eksport af kunder, rapporter, spørgsmål og svar under Indstillinger; billeder og PDF’er er ikke med i filen, men PDF’erne kan hentes pr. rapport. Skal hele kontoen slettes, så skriv til support@billederapport.dk. Der indgås databehandleraftale ved oprettelse af firma-konto.
 
 ### Hvad sker der med mine data, hvis jeg stopper abonnementet?
 
-Vi gemmer dine data i 365 dage efter abonnementet er udløbet, så du har god tid til at hente det, du skal bruge. Du kan til enhver tid bestille en eksport af alle dine rapporter og billeder, hvis du ikke nåede det inden udløb.
+Vi gemmer dine data i 365 dage efter abonnementet er udløbet. Hent de PDF’er, du skal bruge, og bestil en dataeksport, før det udløber. Nåede du det ikke, så skriv til support@billederapport.dk inden for de 365 dage.
 
 ### Skal jeg installere en app fra App Store eller Google Play?
 
-Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan tilføje den til hjemmeskærmen med ét tryk, så den fungerer præcis som en almindelig app — uden app-store, uden opdateringer at huske.
+Nej. Billederapport er en progressive web app (PWA), som kører direkte i browseren på app.billederapport.dk. Du kan lægge den på hjemmeskærmen, så den åbner som en almindelig app — uden app-store, uden opdateringer at huske.
 
 ### Virker det på iPhone, Android og tablet?
 
@@ -169,11 +169,11 @@ Nej. Appen virker fra alt, der kan køre en browser — så du kan lave rapporte
 
 ### Kan jeg lave mine egne rapporter?
 
-Ja. Du kan lave dine helt egne rapporter, som kan bruges af alle medlemmer af dit firma. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner.
+Ja. En administrator kan lave jeres egne skabeloner med egne spørgsmål, og alle i firmaet kan bruge dem. Vi hjælper også gerne, hvis der er en specifik rapport, du synes mangler, blandt vores standard-skabeloner.
 
 ### Kan jeg sende rapporten med mit eget logo og firmanavn?
 
-Ja. PDF-rapporten brander automatisk med dit logo, dine farver og dine kontaktoplysninger, så kunden modtager en professionel rapport, der ligner den kommer fra dit firma — ikke fra Billederapport.
+Ja. PDF-rapporten får automatisk dit logo, firmanavn og dine kontaktoplysninger. Farverne i rapporten er faste, og nederst på siderne står der med småt “Lavet af Billederapport.dk”.
 
 ### Kan jeg få mine kunder til at anmelde mig på Trustpilot eller en anden side?
 
@@ -185,7 +185,7 @@ Rapporten bliver sendt til kunden som PDF, som de selv kan udskrive og underskri
 
 ### Kan jeg sende rapporten til flere på én gang?
 
-Ja. Du kan tilføje flere modtagere på samme rapport, så alle får den samme PDF — hver gang rapporten bliver sendt.
+Ja, når kunden er oprettet som firma. Så kan du skrive ekstra modtagere på kunden, og de får alle de rapporter, du sender til den kunde. Er kunden privat, går rapporten til kundens egen mail, og du kan selv hente PDF’en og sende den videre.
 
 ### Kan man se, hvem der har lavet en rapport?
 
@@ -193,7 +193,7 @@ Ja. Hver rapport bliver mærket med den medarbejder, der har lavet den — både
 
 ### Kan jeg redigere en rapport efter den er sendt?
 
-Ja. Rapporten ligger i din konto, så du kan altid åbne den igen, rette eller tilføje noget, og sende en opdateret PDF. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version.
+Ja. En afsluttet rapport er låst for redigering, men du kan trykke “Genåbn”, rette eller tilføje noget, og afslutte og sende den igen. Den PDF, kunden allerede har modtaget, ændrer sig ikke i deres mail — de får simpelthen en ny version.
 
 ### Hvad hvis jeg mangler funktionalitet i appen?
 
@@ -205,11 +205,11 @@ Skriv til os direkte fra appen — der er en feedback-knap, når du er logget in
 
 ## Løsninger — use-case sider
 
-Billederapport har dedikerede sider for de vigtigste brancher. Kernefunktionerne er de samme (foto med annotering, tjeklister, status pr. punkt, branded PDF, 199 kr/md ekskl. moms for hele firmaet); hver side beskriver arbejdsgangen for sin målgruppe. Appen kræver netforbindelse, og der sættes ikke tidsstempel på billederne; rapporten viser dato, og hvem der har lavet den.
+Billederapport har dedikerede sider for de vigtigste brancher. Kernefunktionerne er de samme (foto med annotering, tjeklister, status pr. punkt, PDF med firmaets logo, 199 kr/md ekskl. moms for hele firmaet); hver side beskriver arbejdsgangen for sin målgruppe. Appen kræver netforbindelse, og der sættes ikke tidsstempel på billederne; rapporten viser dato, og hvem der har lavet den.
 
 ### Skadesrapport-app — <https://billederapport.dk/skadesrapport-app/>
 
-Til skadesservice, forsikring og taksation. "Skadesrapport-app til forsikring, taksation og skadesservice." Dokumentér skaden på stedet med billeder, pile og cirkler, og send én branded PDF til kunde, forsikringsselskab og evt. taksator i samme afsendelse — før du forlader adressen. Rapporten samler billeder, tjekliste, status og noter og viser dato, og hvem der har lavet den. Kameraets metadata (EXIF, GPS) følger ikke med ind i rapporten. GDPR/databehandleraftale er på plads til billeder af private hjem.
+Til skadesservice, håndværkere og taksatorer. "Kunden har skadesrapporten, før du kører fra skadestedet." Hvad en skadesrapport skal indeholde, et opdigtet eksempel på en vandskade med fugtmålinger, hvem der læser rapporten, og hvad skadelidte selv skal gøre efter forsikringsaftaleloven. PDF'en går til kunden, som kan sende den videre til selskabet. Tidsstempel og GPS følger ikke med på billederne.
 
 ### Servicerapport-app — <https://billederapport.dk/servicerapport-app/>
 
@@ -225,59 +225,59 @@ Til professionelle skadedyrsfirmaer. "Skadedyrsrapporten er sendt, før du køre
 
 ### Rottespærre-servicerapport — <https://billederapport.dk/rottespaerre-servicerapport/>
 
-Til kloakmestre og kloak-/rotteservice. "Servicekontrollen dokumenteret, inden dækslet er lagt på." Fast tjekliste til servicekontrol af rottespærrer (rensning, klapfunktion, fastgørelse), billeder før/efter rensning, og en færdig PDF-servicerapport til kunden og evt. boligforening/administrator i samme afsendelse. Historik pr. adresse til næste kontrol. Siden viser en eksempel-rapport (rottespærre-servicekontrol, 3 sider, PDF) med opdigtede kundeoplysninger.
+Til kloakmestre og kloak- og rotteservice. "Service af rottespærrer, dokumenteret før dækslet er på." Hvad en service skal omfatte, hvor tit spærren bør ses efter (Teknologisk Institut, Rørcenter-anvisning 032: én gang om året ved parcelhuse, hver 3.-6. måned ved skoler og større byggerier), hvad der bør stå i en serviceaftale, hvem der må servicere og montere, og fem typiske fejl. Siden viser en eksempel-rapport (3 sider, PDF) med opdigtede kundeoplysninger.
 
 ### Inspektionsrapport-app — <https://billederapport.dk/inspektionsrapport-app/>
 
-Til bygningssagkyndige, ejendomsinspektører og rådgivende inspektører. Faste skabeloner pr. inspektionstype (bygningsgennemgang, flyttesyn, årsgennemgang) sikrer ensartet kvalitet, uanset hvem der inspicerer. Billeddokumentation pr. punkt, historik pr. ejendom, og en branded PDF til boligejer, køber eller administrator — sendt samme dag. Billederapport er til fri inspektions- og fotodokumentation og erstatter ikke huseftersynsordningens lovregulerede tilstandsrapport.
+Til bygningssagkyndige, ejendomsinspektører og rådgivere. "Inspektionsrapporten er færdig, når du går fra ejendommen." Hvad en inspektionsrapport skal indeholde, et opdigtet eksempel fra en etageejendom, hvad ejer, administrator, håndværker og køber kigger efter, og forskellen på en inspektionsrapport og en tilstandsrapport. Billederapport laver ikke tilstandsrapporter.
 
 ### Byggetilsyn-app — <https://billederapport.dk/byggetilsyn-app/>
 
-Til byggeledere, tilsynsfolk og bygherrerådgivere. Tilsyn pr. fag og etape, mangellister med foto og status, før/efter-billeder af udbedringer, og én branded PDF til entreprenør, bygherre og rådgiver i samme afsendelse. Dokumentationen ligger pr. sag og kan genbruges ved aflevering samt 1- og 5-årsgennemgang.
+Til byggeledere, tilsynsfolk og bygherrerådgivere. "Tilsynsrapporten er sendt, før du forlader pladsen." Hvad en tilsynsrapport skal indeholde, et opdigtet eksempel før en støbning, forskellen på tilsyn, kvalitetssikring og mangelliste, og hvad AB 18 siger om tilsynet. Appen er ikke et byggestyringssystem og har ingen felter til ansvarlig, frist eller "løst".
 
 ### Fotodokumentation til håndværkere — <https://billederapport.dk/fotodokumentation-haandvaerker/>
 
-Til håndværkere og servicemontører i alle fag (VVS, el, tømrer, murer, maler, kloak, tag). Før/efter-billeder af udført arbejde, to linjers note, og en pæn PDF med firmaets logo som kvittering til kunden — færdig før bilen starter. Anmeldelses-link og QR-kode i bunden af hver rapport gør tilfredse kunder til anmeldelser. Ingen aften-administration. Siden forklarer også, hvilke billeder en håndværker bør tage: før-billeder (også af eksisterende skader), det der lukkes inde (rør, kabler, membran), materialer og typeskilte, efter-billeder fra samme vinkel samt afvigelser og ekstraarbejde.
+Til håndværkere i alle fag. "Dokumentationen er klaret, før du sætter dig i bilen." Fem slags billeder, en håndværker bør tage: før, det der lukkes inde, materialer og typeskilte, efter, samt afvigelser og ekstraarbejde. Med et opdigtet eksempel fra et badeværelsesgulv, en liste over, hvad der skal fotograferes, før der lukkes, og typiske fejl. Kunden får en PDF med firmaets logo.
 
 ### Afleveringsforretning-app — <https://billederapport.dk/afleveringsforretning-app/>
 
-Til entreprenører, håndværkere og bygherrerådgivere. Mangelliste ved afleveringsforretningen med foto og pil pr. mangel, placering, prioritet, frist og ansvarlig, og status fra ny over i gang til løst. Én branded PDF sendes til bygherre, entreprenør og rådgiver i samme afsendelse, og hele forløbet – aflevering, afhjælpning, 1-års og 5-års eftersyn – ligger samlet pr. kunde. Siden forklarer, hvad en afleveringsprotokol skal indeholde efter AB 18 § 46, og fristerne i §§ 44, 45, 56, 57 og 58 (ABT 18: §§ 42–44 og 54–56). Ingen digital underskrift: protokollen underskrives på papir, og PDF'en mailes til parterne.
+Til entreprenører, håndværkere og bygherrerådgivere. Mangelliste ved afleveringsforretningen rum for rum med beskrivelse, foto med pil eller cirkel, bemærkning og status (Kritisk, Alvorlig, Mindre, Undersøg). PDF'en sendes til kunden, med entreprenør og rådgiver som ekstra modtagere på en firmakunde, og rapporterne fra aflevering, afhjælpning, 1-års og 5-års eftersyn ligger samlet på kunden. Siden forklarer, hvad en afleveringsprotokol skal indeholde efter AB 18 § 46, og fristerne i §§ 44, 45, 56, 57 og 58 (ABT 18: §§ 42–44 og 54–56). Ingen digital underskrift: protokollen underskrives på papir, og PDF'en mailes til parterne.
 
 ### Sikkerhedsrunde-app — <https://billederapport.dk/sikkerhedsrunde-app/>
 
-Til byggeledere, arbejdsmiljøkoordinatorer og entreprenører. Sikkerhedsrunderinger på byggepladsen med egen tjekliste (ok/bemærkning/fejl, foto krævet ved fejl), fund med foto, placering, prioritet, frist og ansvarlig – også en underentreprenør skrevet ind som fritekst – og én branded PDF til entreprenørerne fra pladsen. Siden opsummerer bekendtgørelsen om bygherrens pligter: koordinator ved to eller flere arbejdsgivere (§ 4), PSS på store byggepladser eller ved særligt farligt arbejde (§ 10), sikkerhedsmøder (§ 16) og sikkerhedsrunderinger mindst hver 14. dag på store byggepladser med flere end 10 personer (§ 19). Billederapport erstatter ikke PSS'en.
+Til byggeledere, arbejdsmiljøkoordinatorer og entreprenører. Sikkerhedsrunderinger på byggepladsen med egen tjekliste, fund med foto, bemærkning og status (Kritisk, Alvorlig, Mindre, Undersøg) og en branded PDF til entreprenørerne fra pladsen. Siden opsummerer bekendtgørelsen om bygherrens pligter: koordinator ved to eller flere arbejdsgivere (§ 4), PSS på store byggepladser eller ved særligt farligt arbejde (§ 10), sikkerhedsmøder (§ 16) og sikkerhedsrunderinger mindst hver 14. dag på store byggepladser med flere end 10 personer (§ 19). Billederapport erstatter ikke PSS'en.
 
 ### Dokumentation for elinstallatører — <https://billederapport.dk/elinstallatoer-dokumentation/>
 
-Til elinstallatører, elektrikere og serviceafdelinger. Billeder af tavler, føringer og samlinger, før de lukkes inde, egne tjeklister til slutkontrol og felter til installation, montør og opgave. Kunden får en branded PDF fra adressen, og rapporten kan gemmes som bilag i virksomhedens KLS. Siden forklarer KLS-bekendtgørelsens krav (nr. 725/2024, bilag 1, pkt. III, nr. 1) om dokumentation for slutkontrol og opbevaring i 5 år. Billederapport erstatter ikke elinstallationsrapporten i huseftersynsordningen, verifikationsrapporteringen eller jeres KLS.
+Til elinstallatører, elektrikere og serviceafdelinger. Billeder af tavler, føringer og samlinger, før de lukkes inde, egne tjeklister til slutkontrol og målinger skrevet ind ved punktet. Kunden får en branded PDF fra adressen, og rapporten kan gemmes som bilag i virksomhedens KLS. Siden forklarer KLS-bekendtgørelsens krav (nr. 725/2024, bilag 1, pkt. III, nr. 1) om dokumentation for slutkontrol og opbevaring i 5 år. Billederapport erstatter ikke elinstallationsrapporten i huseftersynsordningen, verifikationsrapporteringen eller jeres KLS.
 
 ### Fraflytningsrapport-app — <https://billederapport.dk/fraflytningsrapport-app/>
 
-Til private udlejere, ejendomsadministratorer og boligselskaber. "Fraflytningsrapporten er klar, før du låser døren." Gå lejligheden igennem rum for rum ved ind- eller fraflytningssynet med egen skabelon, sæt status (OK, bemærkning, fejl) på hvert punkt, tag billeder, og send rapporten som branded PDF på mail til lejeren, mens I står i boligen. Siden opsummerer lejelovens regler: udlejere med mere end én beboelseslejlighed skal holde ind- og fraflytningssyn (§ 90 og § 187, stk. 3), rapporten udleveres ved synet eller sendes senest 2 uger efter, og ellers bortfalder kravet på istandsættelse. Appen har ikke digital underskrift — PDF'en sendes på mail ved synet. Siden har også en gratis fraflytningsrapport-skabelon til print og som Word-fil (/assets/skabeloner/fraflytningsrapport-app.docx): lejemål og syn, nøgler og målere, gennemgang af boligen, mangler der kræves istandsat, udlevering og underskrift. Den kan også bruges som indflytningsrapport.
+Til private udlejere, ejendomsadministratorer og boligselskaber. "Fraflytningsrapporten er klar, før du låser døren." Gå lejligheden igennem rum for rum ved ind- eller fraflytningssynet med egen skabelon, beskriv standen, tag billeder, sæt status på manglerne, og send rapporten som branded PDF på mail til lejeren, mens I står i boligen. Siden opsummerer lejelovens regler: udlejere med mere end én beboelseslejlighed skal holde ind- og fraflytningssyn (§ 90 og § 187, stk. 3), rapporten udleveres ved synet eller sendes senest 2 uger efter, og ellers bortfalder kravet på istandsættelse. Appen har ikke digital underskrift — PDF'en sendes på mail ved synet. Siden har også en gratis fraflytningsrapport-skabelon til print og som Word-fil (/assets/skabeloner/fraflytningsrapport-app.docx): lejemål og syn, nøgler og målere, gennemgang af boligen, mangler der kræves istandsat, udlevering og underskrift. Den kan også bruges som indflytningsrapport.
 
 ### Ejendomsservice-rapport — <https://billederapport.dk/ejendomsservice-rapport/>
 
-Til viceværter, ejendomsservicefirmaer og driftsfolk. "Hele runderingen dokumenteret — med billede af hver fejl." Gå trappeopgange, kældre, tekniske rum og udearealer efter samme tjekliste hver gang, fotografér fejl, sæt pile på billederne, og giv hver fejl prioritet, status (ny, i gang, løst), placering, frist og en ansvarlig. Rapporten sendes som branded PDF til administrator og bestyrelse i samme afsendelse. Siden forklarer, hvad en runderingsrapport bør indeholde, og kobler det til udlejers vedligeholdelsespligt i lejelovens § 112 og vedligeholdelsesplanen i § 113. Historik pr. ejendom.
+Til viceværter, ejendomsservicefirmaer og driftsfolk. "Hele runderingen dokumenteret — med billede af hver fejl." Gå trappeopgange, kældre, tekniske rum og udearealer efter samme tjekliste hver gang, fotografér fejl, sæt pile på billederne, og sæt status på hver fejl (Kritisk, Alvorlig, Mindre, Undersøg). Rapporten sendes som branded PDF til administrator, med bestyrelsen som ekstra modtager på en firmakunde. Siden forklarer, hvad en runderingsrapport bør indeholde, og kobler det til udlejers vedligeholdelsespligt i lejelovens § 112 og vedligeholdelsesplanen i § 113. Historik pr. ejendom.
 
 ### Tagrapport-app — <https://billederapport.dk/tagrapport-app/>
 
-Til tagdækkere, blikkenslagere og taginspektører. "Tagrapporten er færdig, før stigen er pakket." Egen tjekliste til tagflade, rygning, inddækninger, skot- og tagrender, undertag og tagrum, med status ok/bemærkning/fejl pr. punkt. Billeder tages med telefonen eller vælges flere ad gangen fra kamerarullen, så billeder fra lift, drone eller et andet kamera kan lægges ind og markeres med pile og cirkler. Fund får prioritet og placering, og tagrapporten sendes som branded PDF til boligejer, administrator eller forsikringsselskab i samme afsendelse. Siden forklarer, hvad en tagrapport bør indeholde, og at den ikke er huseftersynsordningens tilstandsrapport.
+Til tagdækkere, blikkenslagere og taginspektører. "Tagrapporten er færdig, før stigen er pakket." Egen tjekliste til tagflade, rygning, inddækninger, skot- og tagrender, undertag og tagrum, med status på det, der skal udbedres. Billeder tages med telefonen eller vælges flere ad gangen fra kamerarullen, så billeder fra lift, drone eller et andet kamera kan lægges ind og markeres med pile og cirkler. Tagrapporten sendes som branded PDF til kunden og kan hentes og sendes videre til forsikringsselskabet. Siden forklarer, hvad en tagrapport bør indeholde, og at den ikke er huseftersynsordningens tilstandsrapport.
 
 ### Kvalitetskontrol af rengøring — <https://billederapport.dk/rengoering-kvalitetskontrol/>
 
-Til rengøringsfirmaer, serviceledere og facility managers. "Kvalitetskontrol af rengøring, dokumenteret lokale for lokale." Jeres egen kontrolliste pr. kunde som skabelon, status pr. punkt med krav om billede ved fejl, billeder af afvigelser, og afvigelser med prioritet, frist og ansvarlig. Kontrolrapporten sendes som branded PDF til kundens kontaktperson og egen serviceleder. Siden forklarer DS/INSTA 800-1:2018 (visuel kontrol, fire objektgrupper, to urenhedsgrupper, kvalitetsniveau 1–5 og stikprøver) og siger klart, at appen ikke udvælger stikprøver eller beregner kvalitetsniveauer, men kan rumme en kontrolliste bygget efter standarden.
+Til rengøringsfirmaer, serviceledere og facility managers. "Kvalitetskontrol af rengøring, dokumenteret lokale for lokale." Jeres egen kontrolliste pr. kunde som skabelon, billeder af afvigelser, status på det, der skal rettes, og bemærkning om, hvad der skal gøres om. Kontrolrapporten sendes som branded PDF til kunden, og servicelederen kan stå som ekstra modtager på en firmakunde. Siden forklarer DS/INSTA 800-1:2018 (visuel kontrol, fire objektgrupper, to urenhedsgrupper, kvalitetsniveau 1–5 og stikprøver) og siger klart, at appen ikke udvælger stikprøver eller beregner kvalitetsniveauer, men kan rumme en kontrolliste bygget efter standarden.
 
 ### Legepladsinspektion-app — <https://billederapport.dk/legepladsinspektion-app/>
 
-Til kommuner, daginstitutioner, skoler, boligforeninger og legepladsinspektører. Én skabelon pr. inspektionstype (rutinemæssig visuel inspektion, driftsinspektion, årlig hovedinspektion), status pr. punkt med krav om billede ved fejl, og fund med prioritet, frist og ansvarlig. Rapporten sendes som branded PDF til institution, driftsafdeling eller boligforening. Siden forklarer reglerne: BR18 kapitel 16 (§§ 358–367), vejledningen til § 367 (visuel inspektion dagligt, ugentligt eller efter behov, driftsinspektion hver 1–3 måned, årlig hovedinspektion ved certificeret legepladsinspektør eller anden kompetent person), DS/EN 1176 og DS/EN 1177 (§ 359) og DS/EN 1176-7 (§ 367, stk. 2). Billederapport giver ingen certificering og sender ikke påmindelser om næste inspektion.
+Til kommuner, daginstitutioner, skoler, boligforeninger og legepladsinspektører. Én skabelon pr. inspektionstype (rutinemæssig visuel inspektion, driftsinspektion, årlig hovedinspektion), billeder ved punktet og status på fund, så det er til at se, hvad der er farligt. Rapporten sendes som branded PDF til institution, driftsafdeling eller boligforening. Siden forklarer reglerne: BR18 kapitel 16 (§§ 358–367), vejledningen til § 367 (visuel inspektion dagligt, ugentligt eller efter behov, driftsinspektion hver 1–3 måned, årlig hovedinspektion ved certificeret legepladsinspektør eller anden kompetent person), DS/EN 1176 og DS/EN 1177 (§ 359) og DS/EN 1176-7 (§ 367, stk. 2). Billederapport giver ingen certificering og sender ikke påmindelser om næste inspektion.
 
 ### Varmepumpe-servicerapport — <https://billederapport.dk/varmepumpe-servicerapport/>
 
-Til serviceteknikere og kølemontører på varmepumper (luft/vand, luft/luft, jordvarme) og ventilation. "Varmepumpe-servicerapporten er færdig, før du pakker værktøjet." Fast skabelon pr. anlægstype med status ok/bemærkning/fejl, felter til tryk, temperaturer, kølemiddeltype og fyldning, billeder af udedel og teknikrum, fund med prioritet og frist, og en PDF med firmaets logo til kunden fra stedet. Siden forklarer også F-gasforordningen (EU) 2024/573: lækagekontrol fra 5 ton CO2-ækvivalenter (artikel 5), fortegnelser i mindst 5 år (artikel 7) og autorisation (artikel 10, i Danmark via KMO for Miljøstyrelsen indtil FAUE overtager 1. januar 2027). Billederapport er dokumentationsværktøjet og erstatter ikke autorisation.
+Til serviceteknikere og kølemontører på varmepumper (luft/vand, luft/luft, jordvarme) og ventilation. "Varmepumpe-servicerapporten er færdig, før du pakker værktøjet." Fast skabelon pr. anlægstype med punkter til tryk, temperaturer, kølemiddeltype og fyldning, billeder af udedel og teknikrum, status på det, der skal udbedres, og en PDF med firmaets logo til kunden fra stedet. Siden forklarer også F-gasforordningen (EU) 2024/573: lækagekontrol fra 5 ton CO2-ækvivalenter (artikel 5), fortegnelser i mindst 5 år (artikel 7) og autorisation (artikel 10, i Danmark via KMO for Miljøstyrelsen indtil FAUE overtager 1. januar 2027). Billederapport er dokumentationsværktøjet og erstatter ikke autorisation.
 
 ### Brandeftersyn-rapport — <https://billederapport.dk/brandeftersyn-rapport/>
 
-Til brandtekniske serviceteknikere, viceværter og driftsansvarlige, der går eftersyn og egenkontrol af håndildslukkere, flugtveje, flugtvejs- og panikbelysning, røgalarmer og ABA-anlæg. "Brandeftersynet dokumenteret, mens du går runden." Skabelon bygget efter bygningens DKV-plan, status ok/bemærkning/fejl med påkrævet billede ved fejl, fund med prioritet, frist og ansvarlig, og en PDF til ejer og driftsansvarlig, der låses, så den kan findes frem uændret til loggen. Siden opsummerer BR18 §§ 139–141 og vejledningen til kapitel 5, kapitel 7: log der kan føres mindst 5 år tilbage og minimumsterminer for de enkelte installationer. Billederapport erstatter ikke certificerede eftersyn, akkrediteret funktionsafprøvning eller en serviceaftale med et godkendt firma.
+Til brandtekniske serviceteknikere, viceværter og driftsansvarlige, der går eftersyn og egenkontrol af håndildslukkere, flugtveje, flugtvejs- og panikbelysning, røgalarmer og ABA-anlæg. "Brandeftersynet dokumenteret, mens du går runden." Skabelon bygget efter bygningens DKV-plan, billeder og status på fejl (Kritisk, Alvorlig, Mindre, Undersøg), og en PDF til ejer og driftsansvarlig, som kan gemmes i loggen. Siden opsummerer BR18 §§ 139–141 og vejledningen til kapitel 5, kapitel 7: log der kan føres mindst 5 år tilbage og minimumsterminer for de enkelte installationer. Billederapport erstatter ikke certificerede eftersyn, akkrediteret funktionsafprøvning eller en serviceaftale med et godkendt firma.
 
 ### Servicerapport-skabelon — <https://billederapport.dk/servicerapport-skabelon/>
 
@@ -289,7 +289,7 @@ Gratis KS-skema (kvalitetssikring), der kan printes direkte fra siden. "Et KS-sk
 
 ### Mangelliste-skabelon — <https://billederapport.dk/mangelliste-skabelon/>
 
-Gratis mangelliste skabelon til afleveringsforretning og byggetilsyn, der kan printes direkte fra siden. Skabelonen har sagsoplysninger, deltagere, en mangeltabel (nr., placering/rum, fag/entreprise, beskrivelse, foto, kategori, ansvarlig, frist, udbedret), aftaler om afhjælpning, opfølgning ved 1-års og 5-års eftersyn samt underskrifter. Siden opsummerer AB 18: førgennemgang (§ 44), færdigmelding og afleveringsforretning senest 10 arbejdsdage efter færdiggørelse (§ 45), afleveringsprotokollen (§ 46), afhjælpning (§ 48) og 1- og 5-års eftersyn (§§ 56–58). Samme felter kan sættes op som fælles skabelon i Billederapport, hvor hver mangel får foto, placering, frist, ansvarlig og status.
+Gratis mangelliste skabelon til afleveringsforretning og byggetilsyn, der kan printes direkte fra siden. Skabelonen har sagsoplysninger, deltagere, en mangeltabel (nr., placering/rum, fag/entreprise, beskrivelse, foto, kategori, ansvarlig, frist, udbedret), aftaler om afhjælpning, opfølgning ved 1-års og 5-års eftersyn samt underskrifter. Siden opsummerer AB 18: førgennemgang (§ 44), færdigmelding og afleveringsforretning senest 10 arbejdsdage efter færdiggørelse (§ 45), afleveringsprotokollen (§ 46), afhjælpning (§ 48) og 1- og 5-års eftersyn (§§ 56–58). I Billederapport kan man gå byggeriet igennem med en skabelon med et punkt pr. rum eller fag, hvor manglerne får beskrivelse, foto og status. Appen har ikke særskilte felter til ansvarlig og frist; de skrives i bemærkningen.
 
 ### Legepladsinspektion-skema — <https://billederapport.dk/legepladsinspektion-skema/>
 
@@ -297,8 +297,17 @@ Gratis legepladsinspektion skema, der kan printes direkte fra siden. Skemaet fø
 
 ### Skadesrapport-skabelon — <https://billederapport.dk/skadesrapport-skabelon/>
 
-Gratis skadesrapport skabelon til skadeservice, VVS, tømrere og taksatorer, der kan printes direkte fra siden. Skabelonen har ti afsnit: sagsoplysninger, skadetype (vand, brand, storm, indbrud), årsag (konstateret/formodet/ukendt), omfang pr. rum med oversigts- og nærbilleder, fugtmålinger med referencepunkt og instrument, akutte foranstaltninger, anbefalet udbedring, fotoliste, opfølgning og udtørringslog samt afslutning. Siden henviser til Forsikringsoplysningen (dokumentér med billeder, smid intet ud før det er aftalt) og BYG-ERFAs erfaringsblad om udtørring efter vandskade (referencemålinger). Samme punkter kan sættes op som skabelon pr. skadetype i Billederapport, og rapporten sendes som én PDF til kunde, selskab og taksator.
+Gratis skadesrapport skabelon til skadeservice, VVS, tømrere og taksatorer, der kan printes direkte fra siden. Skabelonen har ti afsnit: sagsoplysninger, skadetype (vand, brand, storm, indbrud), årsag (konstateret/formodet/ukendt), omfang pr. rum med oversigts- og nærbilleder, fugtmålinger med referencepunkt og instrument, akutte foranstaltninger, anbefalet udbedring, fotoliste, opfølgning og udtørringslog samt afslutning. Siden henviser til Forsikringsoplysningen (dokumentér med billeder, smid intet ud før det er aftalt) og BYG-ERFAs erfaringsblad om udtørring efter vandskade (referencemålinger). Samme punkter kan sættes op som skabelon pr. skadetype i Billederapport, og rapporten sendes som PDF til kunden, som kan sende den videre til selskab og taksator.
 
 ### Alle løsninger — <https://billederapport.dk/loesninger/>
 
 Oversigt over alle use-case sider, grupperet i byggeri og håndværk, service og vedligehold, samt ejendom, inspektion og skader.
+
+## Om os — <https://billederapport.dk/om-os/>
+
+Billederapport drives af 12F ApS, et lille, uafhængigt dansk softwarefirma i Farum. 12F ApS er ikke ejet af, eller en del af, en håndværker-, inspektions-, forsikrings- eller administrationsvirksomhed. Vi tjener vores penge på abonnementet og sælger ikke dine data. 12F laver også andre apps og webløsninger (<https://www.12f.dk/>).
+
+- Pris: 199 kr pr. måned ekskl. moms for hele firmaet, med ubegrænset antal brugere og rapporter. 14 dages gratis prøve uden kort, ingen binding.
+- Data: hostet hos EU-baserede leverandører. Databehandleraftale indgås ved oprettelse af en firmakonto. Vi læser ikke dine rapporter, sælger dem ikke og bruger dem ikke til at træne AI-modeller.
+- Firma: 12F ApS, CVR 45362957, Adjudantvænget 12, 3520 Farum.
+- Kontakt: support@billederapport.dk (dansk support).
