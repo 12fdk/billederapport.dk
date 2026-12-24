@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1632,30 +1670,30 @@ button {
           </div>
 
           <div class="table-wrap">
-            <table class="steps">
-              <thead>
-                <tr><th scope="col">Kontrol</th><th scope="col">Hvornår</th><th scope="col">Det skal dokumentationen vise</th></tr>
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Kontrol</th><th scope="col" role="columnheader">Hvornår</th><th scope="col" role="columnheader">Det skal dokumentationen vise</th></tr>
               </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Modtagekontrol</th>
-                  <td>Når materialerne kommer på pladsen</td>
-                  <td class="step-where">Rigtig vare og mængde, mærkning som beskrevet, ingen transportskader</td>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Modtagekontrol</th>
+                  <td role="cell" data-label="Hvornår">Når materialerne kommer på pladsen</td>
+                  <td class="step-where" role="cell" data-label="Det skal dokumentationen vise">Rigtig vare og mængde, mærkning som beskrevet, ingen transportskader</td>
                 </tr>
-                <tr>
-                  <th scope="row">Udførelseskontrol</th>
-                  <td>Undervejs, og altid før der lukkes</td>
-                  <td class="step-where">Hvad der er kontrolleret, hvor mange steder, hvordan (mål, visuelt, prøvning) og resultatet</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Udførelseskontrol</th>
+                  <td role="cell" data-label="Hvornår">Undervejs, og altid før der lukkes</td>
+                  <td class="step-where" role="cell" data-label="Det skal dokumentationen vise">Hvad der er kontrolleret, hvor mange steder, hvordan (mål, visuelt, prøvning) og resultatet</td>
                 </tr>
-                <tr>
-                  <th scope="row">Afvigelser</th>
-                  <td>Når noget ikke er, som det skal være</td>
-                  <td class="step-where">Hvad der var galt, hvem der rettede det, hvornår, og et billede af det færdige</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Afvigelser</th>
+                  <td role="cell" data-label="Hvornår">Når noget ikke er, som det skal være</td>
+                  <td class="step-where" role="cell" data-label="Det skal dokumentationen vise">Hvad der var galt, hvem der rettede det, hvornår, og et billede af det færdige</td>
                 </tr>
-                <tr>
-                  <th scope="row">Slutkontrol</th>
-                  <td>Når arbejdet eller etapen er færdig</td>
-                  <td class="step-where">Gennemgang rum for rum, med dato og navn på den, der kontrollerede</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Slutkontrol</th>
+                  <td role="cell" data-label="Hvornår">Når arbejdet eller etapen er færdig</td>
+                  <td class="step-where" role="cell" data-label="Det skal dokumentationen vise">Gennemgang rum for rum, med dato og navn på den, der kontrollerede</td>
                 </tr>
               </tbody>
             </table>
@@ -1709,40 +1747,40 @@ button {
             </div>
 
             <div class="table-wrap">
-            <table class="steps">
-              <thead>
-                <tr><th scope="col">Kontrolpunkt</th><th scope="col">Det står der i rapporten</th><th scope="col">Status og billede</th></tr>
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Kontrolpunkt</th><th scope="col" role="columnheader">Det står der i rapporten</th><th scope="col" role="columnheader">Status og billede</th></tr>
               </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Modtagekontrol</th>
-                  <td>Membran og manchetter modtaget. Produkt som beskrevet, emballage hel. Følgeseddel kontrolleret.</td>
-                  <td class="step-where">Billede af etiket og følgeseddel</td>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Modtagekontrol</th>
+                  <td role="cell" data-label="Det står der i rapporten">Membran og manchetter modtaget. Produkt som beskrevet, emballage hel. Følgeseddel kontrolleret.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af etiket og følgeseddel</td>
                 </tr>
-                <tr>
-                  <th scope="row">Underlag</th>
-                  <td>Alle vægge og gulv gennemgået. Tørt, rent og fast. Fald mod gulvafløb målt med vaterpas.</td>
-                  <td class="step-where">Billede med vaterpas</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Underlag</th>
+                  <td role="cell" data-label="Det står der i rapporten">Alle vægge og gulv gennemgået. Tørt, rent og fast. Fald mod gulvafløb målt med vaterpas.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede med vaterpas</td>
                 </tr>
-                <tr>
-                  <th scope="row">Membran ved rør</th>
-                  <td>To af tre gennemføringer i orden. Manchet ved koldtvandsrør slipper i den ene side.</td>
-                  <td class="step-where">Alvorlig. Pil på manchetten</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Membran ved rør</th>
+                  <td role="cell" data-label="Det står der i rapporten">To af tre gennemføringer i orden. Manchet ved koldtvandsrør slipper i den ene side.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Alvorlig. Pil på manchetten</td>
                 </tr>
-                <tr>
-                  <th scope="row">Udbedring</th>
-                  <td>Manchet skiftet og membran påført igen samme sted. Kontrolleret på ny dagen efter, i orden.</td>
-                  <td class="step-where">Billede efter udbedring</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Udbedring</th>
+                  <td role="cell" data-label="Det står der i rapporten">Manchet skiftet og membran påført igen samme sted. Kontrolleret på ny dagen efter, i orden.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede efter udbedring</td>
                 </tr>
-                <tr>
-                  <th scope="row">Membran før fliser</th>
-                  <td>Hele fladen dækket, også hjørner og overgang til afløb. Klar til fliser.</td>
-                  <td class="step-where">Billede af hver væg og gulv</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Membran før fliser</th>
+                  <td role="cell" data-label="Det står der i rapporten">Hele fladen dækket, også hjørner og overgang til afløb. Klar til fliser.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af hver væg og gulv</td>
                 </tr>
-                <tr>
-                  <th scope="row">Slutkontrol</th>
-                  <td>Fuger, afløb og tilslutninger gennemgået. Ingen bemærkninger.</td>
-                  <td class="step-where">Billede af færdigt rum</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Slutkontrol</th>
+                  <td role="cell" data-label="Det står der i rapporten">Fuger, afløb og tilslutninger gennemgået. Ingen bemærkninger.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af færdigt rum</td>
                 </tr>
               </tbody>
             </table>

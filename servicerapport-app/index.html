@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1624,50 +1662,50 @@ button {
           </div>
 
           <div class="table-wrap">
-            <table class="steps">
-              <thead>
-                <tr><th scope="col">Del af rapporten</th><th scope="col">Det skriver du</th><th scope="col">Derfor</th></tr>
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Del af rapporten</th><th scope="col" role="columnheader">Det skriver du</th><th scope="col" role="columnheader">Derfor</th></tr>
               </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Kunde og adresse</th>
-                  <td>Navn, serviceadresse, kontaktperson og evt. ordrenummer.</td>
-                  <td class="step-where">Rapporten kan findes igen</td>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Kunde og adresse</th>
+                  <td role="cell" data-label="Det skriver du">Navn, serviceadresse, kontaktperson og evt. ordrenummer.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Rapporten kan findes igen</td>
                 </tr>
-                <tr>
-                  <th scope="row">Anlægget</th>
-                  <td>Type, fabrikat, model, serienummer og placering. Et billede af typeskiltet dækker det meste.</td>
-                  <td class="step-where">Ingen tvivl om, hvilket anlæg</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Anlægget</th>
+                  <td role="cell" data-label="Det skriver du">Type, fabrikat, model, serienummer og placering. Et billede af typeskiltet dækker det meste.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Ingen tvivl om, hvilket anlæg</td>
                 </tr>
-                <tr>
-                  <th scope="row">Tilstand ved ankomst</th>
-                  <td>Var anlægget i drift? Hvilke fejlkoder eller alarmer stod der, før du nulstillede?</td>
-                  <td class="step-where">Skiller gamle fejl fra nye</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Tilstand ved ankomst</th>
+                  <td role="cell" data-label="Det skriver du">Var anlægget i drift? Hvilke fejlkoder eller alarmer stod der, før du nulstillede?</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Skiller gamle fejl fra nye</td>
                 </tr>
-                <tr>
-                  <th scope="row">Udført arbejde</th>
-                  <td>Hvert tjekpunkt for sig: hvad er renset, skiftet, justeret eller afprøvet.</td>
-                  <td class="step-where">Kunden kan se, hvad de betaler for</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Udført arbejde</th>
+                  <td role="cell" data-label="Det skriver du">Hvert tjekpunkt for sig: hvad er renset, skiftet, justeret eller afprøvet.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Kunden kan se, hvad de betaler for</td>
                 </tr>
-                <tr>
-                  <th scope="row">Målinger</th>
-                  <td>Værdi og enhed, fx tryk, temperatur eller luftmængde, og hvad normalområdet er ifølge fabrikanten.</td>
-                  <td class="step-where">Kan sammenlignes næste gang</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Målinger</th>
+                  <td role="cell" data-label="Det skriver du">Værdi og enhed, fx tryk, temperatur eller luftmængde, og hvad normalområdet er ifølge fabrikanten.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Kan sammenlignes næste gang</td>
                 </tr>
-                <tr>
-                  <th scope="row">Udskiftede dele</th>
-                  <td>Del, varenummer og antal.</td>
-                  <td class="step-where">Garanti og faktura</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Udskiftede dele</th>
+                  <td role="cell" data-label="Det skriver du">Del, varenummer og antal.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Garanti og faktura</td>
                 </tr>
-                <tr>
-                  <th scope="row">Fund og anbefaling</th>
-                  <td>Ét fund ad gangen: hvad, hvor, hvor alvorligt, og hvad du anbefaler.</td>
-                  <td class="step-where">Kunden kan sige ja eller nej</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Fund og anbefaling</th>
+                  <td role="cell" data-label="Det skriver du">Ét fund ad gangen: hvad, hvor, hvor alvorligt, og hvad du anbefaler.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Kunden kan sige ja eller nej</td>
                 </tr>
-                <tr>
-                  <th scope="row">Dato, tekniker og næste service</th>
-                  <td>Hvornår besøget er udført, af hvem, og hvornår anlægget bør ses igen.</td>
-                  <td class="step-where">Grundlag for næste aftale</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Dato, tekniker og næste service</th>
+                  <td role="cell" data-label="Det skriver du">Hvornår besøget er udført, af hvem, og hvornår anlægget bør ses igen.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Grundlag for næste aftale</td>
                 </tr>
               </tbody>
             </table>
@@ -1692,45 +1730,45 @@ button {
             </div>
 
             <div class="table-wrap">
-            <table class="steps">
-              <thead>
-                <tr><th scope="col">Punkt</th><th scope="col">Det står der i rapporten</th><th scope="col">Status og billede</th></tr>
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Punkt</th><th scope="col" role="columnheader">Det står der i rapporten</th><th scope="col" role="columnheader">Status og billede</th></tr>
               </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Anlæg</th>
-                  <td>Ventilationsanlæg i teknikrum, kælder. Fabrikat, model og serienummer fremgår af typeskiltet.</td>
-                  <td class="step-where">Billede af typeskilt</td>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Anlæg</th>
+                  <td role="cell" data-label="Det står der i rapporten">Ventilationsanlæg i teknikrum, kælder. Fabrikat, model og serienummer fremgår af typeskiltet.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af typeskilt</td>
                 </tr>
-                <tr>
-                  <th scope="row">Tilstand ved ankomst</th>
-                  <td>I drift. Filteralarm aktiv på displayet. Kunden har oplevet svagt sug på badeværelset.</td>
-                  <td class="step-where">Billede af display</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Tilstand ved ankomst</th>
+                  <td role="cell" data-label="Det står der i rapporten">I drift. Filteralarm aktiv på displayet. Kunden har oplevet svagt sug på badeværelset.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af display</td>
                 </tr>
-                <tr>
-                  <th scope="row">Filtre</th>
-                  <td>Indblæsnings- og udsugningsfilter skiftet. Udsugningsfilteret var helt tilstoppet.</td>
-                  <td class="step-where">Mindre. Før og efter</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Filtre</th>
+                  <td role="cell" data-label="Det står der i rapporten">Indblæsnings- og udsugningsfilter skiftet. Udsugningsfilteret var helt tilstoppet.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Mindre. Før og efter</td>
                 </tr>
-                <tr>
-                  <th scope="row">Kondensafløb</th>
-                  <td>Renset og afprøvet med vand. Løber frit.</td>
-                  <td class="step-where">Billede efter rensning</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Kondensafløb</th>
+                  <td role="cell" data-label="Det står der i rapporten">Renset og afprøvet med vand. Løber frit.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede efter rensning</td>
                 </tr>
-                <tr>
-                  <th scope="row">Remtræk</th>
-                  <td>Rem revnet på indersiden. Kører stadig, men bør skiftes. Ikke skiftet i dag, da remmen skal bestilles.</td>
-                  <td class="step-where">Alvorlig. Pil på revnen</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Remtræk</th>
+                  <td role="cell" data-label="Det står der i rapporten">Rem revnet på indersiden. Kører stadig, men bør skiftes. Ikke skiftet i dag, da remmen skal bestilles.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Alvorlig. Pil på revnen</td>
                 </tr>
-                <tr>
-                  <th scope="row">Alarm</th>
-                  <td>Nulstillet efter filterskift. Ingen ny alarm efter 15 minutters drift.</td>
-                  <td class="step-where">Billede af display</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Alarm</th>
+                  <td role="cell" data-label="Det står der i rapporten">Nulstillet efter filterskift. Ingen ny alarm efter 15 minutters drift.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af display</td>
                 </tr>
-                <tr>
-                  <th scope="row">Aftalt med kunden</th>
-                  <td>Kunden har fået forklaret remmen og vil have et tilbud på udskiftning. Næste service om 12 måneder.</td>
-                  <td class="step-where">Ingen</td>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Aftalt med kunden</th>
+                  <td role="cell" data-label="Det står der i rapporten">Kunden har fået forklaret remmen og vil have et tilbud på udskiftning. Næste service om 12 måneder.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Ingen</td>
                 </tr>
               </tbody>
             </table>
