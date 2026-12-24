@@ -7,15 +7,15 @@
     <meta name="theme-color" content="#0A111C" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 
-    <title>Servicerapport-app til serviceteknikere | Billederapport</title>
-    <meta name="description" content="Lav servicerapporten på mobilen: udfyld tjeklisten, tag billeder og send en PDF til kunden, inden du kører videre. Virker offline. 14 dage gratis." />
+    <title>Servicerapport på mobilen: app til teknikere | Billederapport</title>
+    <meta name="description" content="Udfyld servicerapporten hos kunden, tag billeder, og send den som PDF med jeres logo. Se også, hvad den skal indeholde. 199 kr/md., prøv 14 dage gratis." />
 
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="da_DK" />
-    <meta property="og:title" content="Servicerapport-app til serviceteknikere" />
+    <meta property="og:title" content="Servicerapport på mobilen: app til teknikere" />
     <meta
       property="og:description"
-      content="Udfyld tjeklisten, tag billeder af det udførte, og send en branded PDF-servicerapport til kunden, inden du kører videre. Virker offline."
+      content="Udfyld tjeklisten, tag billeder af det udførte, og send servicerapporten som PDF med jeres logo, inden du kører videre."
     />
     <meta property="og:image" content="https://billederapport.dk/assets/og/og-servicerapport-app.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,13 +39,13 @@
     <meta name="geo.region" content="DK" />
     <meta name="geo.placename" content="Denmark" />
     <meta name="language" content="Danish" />
-    <meta name="keywords" content="servicerapport app, servicerapport, servicerapport skabelon, vedligeholdsrapport, VVS service, ventilation service, varmepumpe service, fotodokumentation, offline, GDPR" />
+    <meta name="keywords" content="servicerapport, servicerapport app, servicerapporter, servicerapport eksempel, VVS service, ventilation service, varmepumpe service, fotodokumentation" />
 
     <meta property="og:site_name" content="Billederapport" />
     <meta property="og:image:alt" content="Servicerapport-app — fotodokumentation til service og vedligehold" />
     <meta property="og:image:type" content="image/png" />
-    <meta name="twitter:title" content="Servicerapport-app til serviceteknikere" />
-    <meta name="twitter:description" content="Udfyld tjeklisten, tag billeder af det udførte, og send en branded PDF-servicerapport til kunden, inden du kører videre. Virker offline." />
+    <meta name="twitter:title" content="Servicerapport på mobilen: app til teknikere" />
+    <meta name="twitter:description" content="Udfyld tjeklisten, tag billeder af det udførte, og send servicerapporten som PDF med jeres logo, inden du kører videre." />
     <meta name="twitter:image:alt" content="Servicerapport-app — fotodokumentation til service og vedligehold" />
 
     <meta name="apple-mobile-web-app-title" content="Billederapport" />
@@ -795,6 +795,44 @@ button {
   padding-right: 0;
 }
 
+/* Content tables: rows stack on a phone instead of scrolling sideways */
+@media (max-width: 640px) {
+  .steps-stack {
+    min-width: 0;
+  }
+  .steps-stack,
+  .steps-stack tbody,
+  .steps-stack tr,
+  .steps-stack th,
+  .steps-stack td {
+    display: block;
+  }
+  .steps-stack thead {
+    display: none;
+  }
+  .steps-stack tr {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .steps-stack tbody tr:first-child {
+    border-top: 1px solid var(--hair-strong);
+  }
+  .steps-stack tbody th,
+  .steps-stack tbody td,
+  .steps-stack .step-where {
+    width: auto;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .steps-stack tbody td {
+    margin-top: 4px;
+  }
+  .steps-stack td::before {
+    content: attr(data-label) ': ';
+    color: var(--text);
+  }
+}
+
 /* ---------- Why / quote ---------- */
 .why-grid {
   display: grid;
@@ -1286,8 +1324,11 @@ button {
             "height": 512
           },
           "image": "https://billederapport.dk/assets/og/og-card.png",
-          "description": "Dansk-udviklet mobil app til fotorapporter, inspektioner og skadesdokumentation. Offline-klar, GDPR-venlig og hostet i EU.",
-          "areaServed": { "@type": "Country", "name": "DK" },
+          "description": "Dansk-udviklet app til fotorapporter, inspektioner og skadesdokumentation. Hostet i EU.",
+          "areaServed": {
+            "@type": "Country",
+            "name": "DK"
+          },
           "legalName": "12F ApS",
           "vatID": "DK45362957",
           "address": {
@@ -1311,7 +1352,9 @@ button {
           "url": "https://billederapport.dk/",
           "name": "Billederapport",
           "inLanguage": "da-DK",
-          "publisher": { "@id": "https://billederapport.dk/#organization" }
+          "publisher": {
+            "@id": "https://billederapport.dk/#organization"
+          }
         },
         {
           "@type": "SoftwareApplication",
@@ -1324,7 +1367,9 @@ button {
           "downloadUrl": "https://app.billederapport.dk",
           "softwareVersion": "1.0",
           "inLanguage": "da-DK",
-          "publisher": { "@id": "https://billederapport.dk/#organization" },
+          "publisher": {
+            "@id": "https://billederapport.dk/#organization"
+          },
           "offers": {
             "@type": "Offer",
             "price": "199",
@@ -1332,20 +1377,30 @@ button {
             "category": "subscription",
             "availability": "https://schema.org/InStock",
             "url": "https://app.billederapport.dk/signup",
-            "eligibleRegion": { "@type": "Country", "name": "DK" }
+            "eligibleRegion": {
+              "@type": "Country",
+              "name": "DK"
+            }
           }
         },
         {
           "@type": "WebPage",
           "@id": "https://billederapport.dk/servicerapport-app/#webpage",
           "url": "https://billederapport.dk/servicerapport-app/",
-          "name": "Servicerapport-app til serviceteknikere",
-          "description": "Servicerapport-app til serviceteknikere — VVS, ventilation, varmepumper, porte og hvidevarer. Udfyld tjeklisten, tag billeder og send en branded PDF-servicerapport til kunden, inden du kører videre.",
+          "name": "Servicerapport på mobilen: app til teknikere",
+          "description": "Hvad en servicerapport er, hvad den skal indeholde, et udfyldt eksempel, og hvordan teknikere laver servicerapporten på mobilen og sender den som PDF med firmaets logo.",
           "inLanguage": "da-DK",
-          "isPartOf": { "@id": "https://billederapport.dk/#website" },
-          "about": { "@id": "https://billederapport.dk/#app" },
+          "isPartOf": {
+            "@id": "https://billederapport.dk/#website"
+          },
+          "about": {
+            "@id": "https://billederapport.dk/#app"
+          },
           "primaryImageOfPage": "https://billederapport.dk/assets/og/og-servicerapport-app.png",
-          "breadcrumb": { "@id": "https://billederapport.dk/servicerapport-app/#breadcrumb" }
+          "dateModified": "2026-12-24",
+          "breadcrumb": {
+            "@id": "https://billederapport.dk/servicerapport-app/#breadcrumb"
+          }
         },
         {
           "@type": "BreadcrumbList",
@@ -1371,42 +1426,58 @@ button {
           "mainEntity": [
             {
               "@type": "Question",
+              "name": "Hvad er en servicerapport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "En servicerapport er den skriftlige dokumentation for et servicebesøg. Den viser, hvilket anlæg der er serviceret, hvad der er lavet og målt, hvad teknikeren fandt, og hvad der anbefales. Kunden får den som kvittering, og firmaet gemmer den til næste besøg."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Hvad skal en servicerapport indeholde?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "En god servicerapport indeholder oplysninger om anlægget (type og serienummer), en tjekliste over det udførte arbejde, målinger og bemærkninger, billeder af det udførte, samt dato og navn på montøren. Med Billederapport sætter du det op som en skabelon én gang, så hver rapport automatisk får samme struktur — og kunden får det hele som en pæn PDF."
+                "text": "Kunde og adresse, anlæggets type og serienummer, tilstanden ved ankomst, det udførte arbejde punkt for punkt, målinger med enhed, udskiftede dele, fund med anbefaling samt dato og tekniker. Billeder af typeskilt, fund og færdigt arbejde gør rapporten lettere at forstå."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan jeg lave min egen servicerapport-skabelon?",
+              "name": "Er en servicerapport lovpligtig?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Du bygger dine egne skabeloner med præcis de punkter, felter og fotokrav dit arbejde kræver — fx én skabelon til varmepumper og en anden til portservice. Skabelonen genbruges på hvert besøg, så rapporterne bliver ens hver gang, uanset hvem i firmaet der kører opgaven."
+                "text": "Det afhænger af anlægget og din autorisation. Autoriserede el-, vvs- og kloakvirksomheder skal fx gemme dokumentation for slutkontrol i 5 år, og for F-gas-anlæg, der skal lækagekontrolleres, skal der føres fortegnelser. Derudover kan rapporten være aftalt i servicekontrakten. Det er en orientering, ikke juridisk rådgivning."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan kunden se hvornår servicen er udført?",
+              "name": "Hvilken app kan lave servicerapporter?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Hvert billede får dato og klokkeslæt brændt visuelt ind, og rapporten viser hvornår servicen er udført og af hvem. Kunden kan altså se sort på hvidt, at filteret faktisk blev skiftet den dag du var der — og du kan dokumentere det, hvis der senere opstår tvivl."
+                "text": "Billederapport kan. Du lægger jeres punkter ind i en skabelon, udfylder den på telefonen, tager billeder og sender en PDF med jeres logo. Den koster 199 kr om måneden ekskl. moms for hele firmaet. Appen laver rapporter; den styrer ikke ordrer, lager eller fakturaer."
               }
             },
             {
               "@type": "Question",
-              "name": "Virker det uden internet i teknikrum og kældre?",
+              "name": "Kan jeg bruge vores egen servicerapport-skabelon?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Billederapport er offline-først, så du kan udfylde tjeklister, tage billeder og skrive noter helt uden dækning — også i teknikrum, kældre og krybekældre. Når telefonen er ude i dækning igen, synkroniseres rapporten automatisk, og PDF'en kan sendes til kunden."
+                "text": "Ja. En administrator opretter jeres egne punkter med hjælpetekst og kan markere, hvor der kræves foto. Skabelonen er fælles for hele firmaet. Mangler I et udgangspunkt, så hent vores gratis servicerapport-skabelon."
               }
             },
             {
               "@type": "Question",
-              "name": "Kan flere montører bruge samme konto?",
+              "name": "Kan kunden skrive under i appen?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Der er ubegrænset antal brugere med i prisen, så hele firmaet kan køre på samme konto for 199 kr om måneden. Alle rapporter samles ét sted, og du kan se hvem der har udført hvilke servicebesøg."
+                "text": "Nej, Billederapport har ingen digital underskrift. Rapporten viser dato, og hvem der har udført arbejdet, og appen viser, hvornår den sidst er sendt til kunden. Har I aftalt en underskrift, så tag den på papir."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Kræver appen netforbindelse?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i teknikrummet, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du er ude igen."
               }
             },
             {
@@ -1414,15 +1485,15 @@ button {
               "name": "Hvad koster det?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "199 kr om måneden ekskl. moms — én pris med alt inkluderet, uanset hvor mange rapporter du laver, og hvor mange brugere I er. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding, så du kan opsige når du vil."
+                "text": "199 kr om måneden ekskl. moms, uanset hvor mange brugere I er, og hvor mange rapporter I laver. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding."
               }
             },
             {
               "@type": "Question",
-              "name": "Er det GDPR-venligt?",
+              "name": "Hvor ligger vores kundedata?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Ja. Alle billeder og kundedata hostes i EU, og du indgår en databehandleraftale ved oprettelse af firma-konto. Du kan til enhver tid eksportere eller slette alle rapporter med ét klik — vigtigt når du dokumenterer arbejde hjemme hos private kunder."
+                "text": "Billeder og kundedata hostes i EU, og der indgås en databehandleraftale, når I opretter firmaets konto. Data bliver ikke solgt."
               }
             }
           ]
@@ -1482,13 +1553,12 @@ button {
         <div class="container hero-grid">
           <div class="hero-copy">
             <h1>
-              Servicerapporten er sendt,
-              inden du kører videre.
+              Servicerapport-app: færdig, inden du kører videre.
             </h1>
             <p class="lede">
-              Fast tjekliste pr. anlægstype, billeder af det udførte, og en
-              branded PDF til kunden med det samme. Virker også i teknikrum
-              og kældre uden dækning.
+              Udfyld servicerapporten på telefonen, mens du står ved anlægget:
+              fast tjekliste, målinger og billeder. Kunden får den som PDF med
+              jeres logo.
             </p>
 
             <div class="cta-row">
@@ -1512,11 +1582,11 @@ button {
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                Virker uden dækning — også i teknikrummet
+                Billeder ved hvert punkt, med pil eller cirkel
               </li>
               <li>
                 <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
-                PDF-kvittering til kunden med det samme
+                PDF på mail til kunden fra stedet
               </li>
             </ul>
           </div>
@@ -1578,42 +1648,173 @@ button {
         </div>
       </section>
 
+      <!-- WHAT IT IS -->
+      <section id="indhold" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Hvad er en servicerapport, og hvad skal den indeholde?</h2>
+            <p class="section-lede">
+              En servicerapport er teknikerens skriftlige kvittering for et servicebesøg. Den viser, hvilket anlæg der er serviceret, hvad der er lavet og målt, hvad der blev fundet, og hvad kunden bør gøre nu.
+            </p>
+            <p class="section-lede">
+              Den skal kunne læses af en, der ikke var med: kunden, kontoret, der skal fakturere, og kollegaen, der kommer næste gang.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Del af rapporten</th><th scope="col" role="columnheader">Det skriver du</th><th scope="col" role="columnheader">Derfor</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Kunde og adresse</th>
+                  <td role="cell" data-label="Det skriver du">Navn, serviceadresse, kontaktperson og evt. ordrenummer.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Rapporten kan findes igen</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Anlægget</th>
+                  <td role="cell" data-label="Det skriver du">Type, fabrikat, model, serienummer og placering. Et billede af typeskiltet dækker det meste.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Ingen tvivl om, hvilket anlæg</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Tilstand ved ankomst</th>
+                  <td role="cell" data-label="Det skriver du">Var anlægget i drift? Hvilke fejlkoder eller alarmer stod der, før du nulstillede?</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Skiller gamle fejl fra nye</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Udført arbejde</th>
+                  <td role="cell" data-label="Det skriver du">Hvert tjekpunkt for sig: hvad er renset, skiftet, justeret eller afprøvet.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Kunden kan se, hvad de betaler for</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Målinger</th>
+                  <td role="cell" data-label="Det skriver du">Værdi og enhed, fx tryk, temperatur eller luftmængde, og hvad normalområdet er ifølge fabrikanten.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Kan sammenlignes næste gang</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Udskiftede dele</th>
+                  <td role="cell" data-label="Det skriver du">Del, varenummer og antal.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Garanti og faktura</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Fund og anbefaling</th>
+                  <td role="cell" data-label="Det skriver du">Ét fund ad gangen: hvad, hvor, hvor alvorligt, og hvad du anbefaler.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Kunden kan sige ja eller nej</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Dato, tekniker og næste service</th>
+                  <td role="cell" data-label="Det skriver du">Hvornår besøget er udført, af hvem, og hvornår anlægget bør ses igen.</td>
+                  <td class="step-where" role="cell" data-label="Derfor">Grundlag for næste aftale</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="section-lede">
+            Vil du hellere starte på papir? Hent den gratis
+            <a href="/servicerapport-skabelon/">servicerapport-skabelon i Word</a>
+            med alle felterne.
+          </p>
+        </div>
+      </section>
+
+      <!-- EXAMPLE -->
+      <section id="eksempel" class="section section-alt">
+        <div class="container">
+          <div class="well">
+            <div class="section-head">
+              <h2>Eksempel: servicerapport på et ventilationsanlæg.</h2>
+              <p class="section-lede">
+                Eksemplet er opdigtet, men viser niveauet: korte sætninger, der siger, hvad der er gjort, og hvad der mangler. Status bruges kun på de punkter, hvor noget afviger.
+              </p>
+            </div>
+
+            <div class="table-wrap">
+            <table class="steps steps-stack" role="table">
+              <thead role="rowgroup">
+                <tr role="row"><th scope="col" role="columnheader">Punkt</th><th scope="col" role="columnheader">Det står der i rapporten</th><th scope="col" role="columnheader">Status og billede</th></tr>
+              </thead>
+              <tbody role="rowgroup">
+                <tr role="row">
+                  <th scope="row" role="rowheader">Anlæg</th>
+                  <td role="cell" data-label="Det står der i rapporten">Ventilationsanlæg i teknikrum, kælder. Fabrikat, model og serienummer fremgår af typeskiltet.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af typeskilt</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Tilstand ved ankomst</th>
+                  <td role="cell" data-label="Det står der i rapporten">I drift. Filteralarm aktiv på displayet. Kunden har oplevet svagt sug på badeværelset.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af display</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Filtre</th>
+                  <td role="cell" data-label="Det står der i rapporten">Indblæsnings- og udsugningsfilter skiftet. Udsugningsfilteret var helt tilstoppet.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Mindre. Før og efter</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Kondensafløb</th>
+                  <td role="cell" data-label="Det står der i rapporten">Renset og afprøvet med vand. Løber frit.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede efter rensning</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Remtræk</th>
+                  <td role="cell" data-label="Det står der i rapporten">Rem revnet på indersiden. Kører stadig, men bør skiftes. Ikke skiftet i dag, da remmen skal bestilles.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Alvorlig. Pil på revnen</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Alarm</th>
+                  <td role="cell" data-label="Det står der i rapporten">Nulstillet efter filterskift. Ingen ny alarm efter 15 minutters drift.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Billede af display</td>
+                </tr>
+                <tr role="row">
+                  <th scope="row" role="rowheader">Aftalt med kunden</th>
+                  <td role="cell" data-label="Det står der i rapporten">Kunden har fået forklaret remmen og vil have et tilbud på udskiftning. Næste service om 12 måneder.</td>
+                  <td class="step-where" role="cell" data-label="Status og billede">Ingen</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+            <div class="cta-row">
+              <a class="btn btn-secondary" href="/#rapport">Se eksempel-rapporten som PDF</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- FEATURES -->
       <section id="features" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Rapporten laves ved anlægget, ikke på kontoret.</h2>
+            <h2>Sådan ser det ud i appen.</h2>
             <p class="section-lede">
-              Service er mange korte besøg. Billederapport samler tjekliste,
-              billeder, målinger og noter i én rapport — færdig og sendt,
-              mens du stadig står ved anlægget.
+              I Billederapport er servicerapporten en skabelon med jeres egne punkter. Teknikeren udfylder den på telefonen, og appen laver PDF’en.
             </p>
           </div>
 
           <dl class="features">
             <div class="feature">
-              <dt>Tjeklister pr. anlægstype</dt>
-              <dd>Lav en skabelon pr. anlæg — varmepumpe, ventilation, port. Hver rapport følger samme faste punkter, så intet bliver glemt, uanset hvem der kører opgaven.</dd>
+              <dt>Skabelon pr. anlægstype</dt>
+              <dd>Lav én til varmepumper, én til ventilation og én til porte. Hvert punkt kan have en hjælpetekst, så nye kolleger ved, hvad der skal ses efter.</dd>
             </div>
             <div class="feature">
-              <dt>Billeder af det udførte</dt>
-              <dd>Tag foto med pile, cirkler og indbrændt tidsstempel — fx før og efter et filterskift. Kunden kan se præcis hvad der er lavet.</dd>
+              <dt>Billeder ved punktet</dt>
+              <dd>Tag billedet, eller vælg det fra telefonen. Det hører til det punkt, det handler om, og du kan sætte pil eller cirkel på.</dd>
             </div>
             <div class="feature">
-              <dt>Offline i teknikrummet</dt>
-              <dd>Kældre og teknikrum har sjældent dækning. Alt gemmes lokalt på telefonen og synkroniserer automatisk, så snart du er ude i dækning igen.</dd>
+              <dt>Fire statusser</dt>
+              <dd>Markér fund som Kritisk, Alvorlig, Mindre eller Undersøg. Så kan kunden se, hvad der haster.</dd>
             </div>
             <div class="feature">
-              <dt>PDF-kvittering til kunden</dt>
-              <dd>Afslut rapporten og send en branded servicerapport direkte på mail, inden du kører. Kunden ved præcis hvad de betaler for.</dd>
+              <dt>PDF med jeres logo</dt>
+              <dd>Forsiden viser kunde, adresse, dato, og hvem der har udført servicen. Derefter følger punkterne med tekst og billeder.</dd>
             </div>
             <div class="feature">
-              <dt>Historik pr. kunde og anlæg</dt>
-              <dd>Find sidste servicebesøg frem, mens du står ved anlægget. Alle rapporter ligger samlet pr. kunde — klar til næste besøg.</dd>
+              <dt>Send til flere på én gang</dt>
+              <dd>Send PDF’en til kunden som vedhæftet fil eller link. Læg fx viceværten eller administrator ind som ekstra modtager på kunden.</dd>
             </div>
             <div class="feature">
-              <dt>GDPR og EU-hosting</dt>
-              <dd>Alle data hostes i EU, databehandleraftale er klar fra dag ét, og du kan eksportere eller slette alt med ét klik.</dd>
+              <dt>Tidligere besøg</dt>
+              <dd>Alle rapporter ligger samlet på kunden. Åbn den sidste, før du går i gang, og se, hvad der blev lavet og anbefalet.</dd>
             </div>
           </dl>
         </div>
@@ -1624,7 +1825,8 @@ button {
         <div class="container">
           <div class="well">
             <div class="section-head">
-              <h2>Fra ankomst til sendt servicerapport — på ét besøg.</h2>
+              <h2>Fra ankomst til sendt servicerapport.</h2>
+
             </div>
 
             <div class="table-wrap">
@@ -1636,19 +1838,19 @@ button {
                   <tr>
                     <td class="step-n">1</td>
                     <th scope="row">Ankomst</th>
-                    <td>Åbn appen, vælg kunden og servicerapport-skabelonen for anlægget. Tjeklisten står klar med de rigtige punkter fra første minut.</td>
+                    <td>Vælg kunden og skabelonen til anlægget. Kig på sidste rapport, hvis du ikke selv var der sidst.</td>
                     <td class="step-where">Ved ankomst</td>
                   </tr>
                   <tr>
                     <td class="step-n">2</td>
-                    <th scope="row">Service og dokumentation</th>
-                    <td>Kryds tjeklisten af, tag billeder af det udførte, og notér målinger og bemærkninger. Alt gemmes lokalt — også uden dækning i teknikrummet.</td>
-                    <td class="step-where">Hos kunden</td>
+                    <th scope="row">Service og billeder</th>
+                    <td>Gå punkterne igennem. Skriv målinger og bemærkninger, tag billeder, og sæt status på det, der afviger.</td>
+                    <td class="step-where">Ved anlægget</td>
                   </tr>
                   <tr>
                     <td class="step-n">3</td>
-                    <th scope="row">Send og videre</th>
-                    <td>Tryk "Afslut". Kunden får en branded PDF på mail, rapporten arkiveres pr. kunde, og du kører videre til næste opgave.</td>
+                    <th scope="row">Afslut og send</th>
+                    <td>Afslut rapporten, så den låses og bliver til en PDF. Tryk “Send til kunde”, og kør videre.</td>
                     <td class="step-where">Før du kører</td>
                   </tr>
                 </tbody>
@@ -1658,45 +1860,57 @@ button {
         </div>
       </section>
 
-      <!-- WHY -->
-      <section class="section">
+      <!-- WHO ASKS, MISTAKES -->
+      <section id="krav" class="section">
         <div class="container">
           <div class="why-copy" style="max-width: 760px;">
-            <h2>Service er mange korte besøg — dokumentationen må ikke æde dagen.</h2>
+            <h2>Hvem beder om servicerapporten?</h2>
             <p class="section-lede">
-              Fem-seks servicebesøg om dagen giver ikke plads til rapporter om
-              aftenen. Billederapport er bygget til volumen: rapporten laves
-              mens du står ved anlægget, og er sendt inden du sidder i bilen.
+              For det meste kunden. Nogle gange også reglerne. Hvad der gælder, afhænger af anlægget, din autorisation og den serviceaftale, I har skrevet under på.
             </p>
 
             <ul class="why-list">
               <li>
-                <strong>Fart på hvert besøg.</strong> Tjeklisten er sat op på
-                forhånd, billederne ryger direkte ind i rapporten, og PDF'en
-                sendes med ét tryk. Ingen renskrivning, intet kontorarbejde
-                bagefter.
+                <strong>Kunden og serviceaftalen.</strong> Boligforeninger, administratorer og virksomheder skal kunne vise, at anlægget er passet. Står det i aftalen, at I afleverer en rapport, er den en del af ydelsen.
               </li>
               <li>
-                <strong>Genbesøg uden gætteri.</strong> Historikken pr. anlæg
-                ligger i appen — se hvad der blev lavet sidst, hvilke dele der
-                blev skiftet, og hvad der blev anbefalet, inden du åbner
-                skabet.
+                <strong>Autoriserede el-, vvs- og kloakvirksomheder.</strong> Jeres kvalitetsledelsessystem skal rumme dokumentation for udført slutkontrol: hvilken installation, hvem der udførte arbejdet, hvem der lavede slutkontrollen, dato og resultat. Den gemmes i 5 år (<a href="https://www.retsinformation.dk/eli/lta/2024/725">bekendtgørelse nr. 725 af 12. juni 2024</a>, § 3 og bilag 1).
               </li>
               <li>
-                <strong>Professionelt indtryk.</strong> Kunden får en kvittering
-                med jeres logo, billeder og tjekliste — og du får færre
-                "hvad har I egentlig lavet?"-opkald bagefter.
+                <strong>Anlæg med F-gas.</strong> Skal anlægget lækagekontrolleres, skal der føres fortegnelser over bl.a. kølemiddel, påfyldning og kontroller, og de gemmes i mindst 5 år (forordning (EU) 2024/573, artikel 5 og 7). Se <a href="/varmepumpe-servicerapport/">servicerapport til varmepumper</a>.
               </li>
               <li>
-                <strong>Uafhængigt dansk firma.</strong> Billederapport drives
-                af 12F ApS — vi er ikke ejet af en servicekæde eller en
-                grossist. Dine kunder og dine data går ikke videre til nogen i
-                din egen branche.
-              </li>
-              <li>
-                <strong>Også til varmepumper, brandeftersyn og rottespærrer.</strong> Samme app laver <a href="/varmepumpe-servicerapport/">varmepumpe-servicerapporter</a>, <a href="/brandeftersyn-rapport/">brandeftersyn</a> og <a href="/rottespaerre-servicerapport/">rottespærre-servicekontroller</a> — én pris for det hele. Start med vores gratis <a href="/servicerapport-skabelon/">servicerapport-skabelon</a>.
+                <strong>Jer selv.</strong> Rapporten er jeres eget svar, når kunden ringer et halvt år senere og siger, at anlægget aldrig er blevet efterset.
               </li>
             </ul>
+
+            <h3 style="margin-top: 48px;">Fem fejl, der gør rapporten ubrugelig</h3>
+            <ul class="why-list">
+              <li>
+                <strong>Der står bare “OK”.</strong> Skriv, hvad der er gjort: “Tilluftfilter skiftet” siger mere end “Filter OK”.
+              </li>
+              <li>
+                <strong>Målinger uden enhed.</strong> “1,8” kan være hvad som helst. Skriv “1,8 bar, målt ved kold kedel”.
+              </li>
+              <li>
+                <strong>Billeder uden sammenhæng.</strong> Tag ét overblik og ét tæt på, og læg dem ved det punkt, de viser. Sæt en pil, hvis fejlen er lille.
+              </li>
+              <li>
+                <strong>Fundet mangler en anbefaling.</strong> Kunden ved ikke, om en revnet rem betyder i morgen eller næste år. Skriv, hvad du anbefaler, og hvornår.
+              </li>
+              <li>
+                <strong>Den bliver skrevet om aftenen.</strong> Efter fem besøg husker ingen, hvilket anlæg der lækkede. Skriv punktet, mens du står ved det.
+              </li>
+            </ul>
+
+            <p class="section-lede">
+              Billederapport bruges også til
+              <a href="/skadedyr-rapport-app/">skadedyrsrapporter</a>,
+              <a href="/brandeftersyn-rapport/">brandeftersyn</a> og
+              <a href="/rottespaerre-servicerapport/">rottespærre-servicerapporter</a>.
+              Prisen er den samme. Appen drives af 12F ApS, som ikke er ejet af
+              en servicekæde eller grossist.
+            </p>
           </div>
         </div>
       </section>
@@ -1719,14 +1933,14 @@ button {
                 <p class="plan-price"><span class="plan-amount">199 kr</span> <span class="plan-unit">pr. måned</span></p>
                 <p class="plan-vat">Ekskl. moms. Opsig når du vil.</p>
                 <a class="btn btn-primary btn-lg" href="https://app.billederapport.dk/signup" data-umami-event="signup-click" data-umami-event-placement="pricing">Start 14 dages prøve</a>
-                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine, og du kan hente dem hjem med ét klik.</p>
+                <p class="plan-promise"><strong>Vores del af aftalen:</strong> Intet kort før du starter. Ingen binding, opsig når du vil. Dine data er dine.</p>
               </div>
               <ul class="plan-list" aria-label="Inkluderet">
                   <li><span>Servicerapporter</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Fotolagring</span><span class="incl">Ubegrænset</span></li>
                   <li><span>Tjeklister pr. anlægstype</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Offline-tilstand på telefon og tablet</span><span class="incl">Inkluderet</span></li>
-                  <li><span>Branding med logo og farver</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Brug på telefon, tablet og computer</span><span class="incl">Inkluderet</span></li>
+                  <li><span>Jeres logo på hver rapport</span><span class="incl">Inkluderet</span></li>
                   <li><span>PDF direkte på mail til kunden</span><span class="incl">Inkluderet</span></li>
                   <li><span>Databehandleraftale og dansk support</span><span class="incl">Inkluderet</span></li>
               </ul>
@@ -1739,10 +1953,22 @@ button {
       <section id="faq" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Det serviceteknikere plejer at spørge om.</h2>
+            <h2>Spørgsmål om servicerapporter.</h2>
           </div>
 
           <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Hvad er en servicerapport?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                En servicerapport er den skriftlige dokumentation for et servicebesøg. Den viser, hvilket anlæg der er serviceret, hvad der er lavet og målt, hvad teknikeren fandt, og hvad der anbefales. Kunden får den som kvittering, og firmaet gemmer den til næste besøg.
+              </p>
+            </details>
+
             <details class="faq-item">
               <summary>
                 <span class="faq-q">Hvad skal en servicerapport indeholde?</span>
@@ -1751,55 +1977,67 @@ button {
                 </svg>
               </summary>
               <p>
-                En god servicerapport indeholder oplysninger om anlægget (type og serienummer), en tjekliste over det udførte arbejde, målinger og bemærkninger, billeder af det udførte, samt dato og navn på montøren. Med Billederapport sætter du det op som en skabelon én gang, så hver rapport automatisk får samme struktur — og kunden får det hele som en pæn PDF.
+                Kunde og adresse, anlæggets type og serienummer, tilstanden ved ankomst, det udførte arbejde punkt for punkt, målinger med enhed, udskiftede dele, fund med anbefaling samt dato og tekniker. Billeder af typeskilt, fund og færdigt arbejde gør rapporten lettere at forstå.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan jeg lave min egen servicerapport-skabelon?</span>
+                <span class="faq-q">Er en servicerapport lovpligtig?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Du bygger dine egne skabeloner med præcis de punkter, felter og fotokrav dit arbejde kræver — fx én skabelon til varmepumper og en anden til portservice. Skabelonen genbruges på hvert besøg, så rapporterne bliver ens hver gang, uanset hvem i firmaet der kører opgaven.
+                Det afhænger af anlægget og din autorisation. Autoriserede el-, vvs- og kloakvirksomheder skal fx gemme dokumentation for slutkontrol i 5 år, og for F-gas-anlæg, der skal lækagekontrolleres, skal der føres fortegnelser. Derudover kan rapporten være aftalt i servicekontrakten. Det er en orientering, ikke juridisk rådgivning.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan kunden se hvornår servicen er udført?</span>
+                <span class="faq-q">Hvilken app kan lave servicerapporter?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Hvert billede får dato og klokkeslæt brændt visuelt ind, og rapporten viser hvornår servicen er udført og af hvem. Kunden kan altså se sort på hvidt, at filteret faktisk blev skiftet den dag du var der — og du kan dokumentere det, hvis der senere opstår tvivl.
+                Billederapport kan. Du lægger jeres punkter ind i en skabelon, udfylder den på telefonen, tager billeder og sender en PDF med jeres logo. Den koster 199 kr om måneden ekskl. moms for hele firmaet. Appen laver rapporter; den styrer ikke ordrer, lager eller fakturaer.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Virker det uden internet i teknikrum og kældre?</span>
+                <span class="faq-q">Kan jeg bruge vores egen servicerapport-skabelon?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Billederapport er offline-først, så du kan udfylde tjeklister, tage billeder og skrive noter helt uden dækning — også i teknikrum, kældre og krybekældre. Når telefonen er ude i dækning igen, synkroniseres rapporten automatisk, og PDF'en kan sendes til kunden.
+                Ja. En administrator opretter jeres egne punkter med hjælpetekst og kan markere, hvor der kræves foto. Skabelonen er fælles for hele firmaet. Mangler I et udgangspunkt, så hent vores gratis <a href="/servicerapport-skabelon/">servicerapport-skabelon</a>.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Kan flere montører bruge samme konto?</span>
+                <span class="faq-q">Kan kunden skrive under i appen?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Der er ubegrænset antal brugere med i prisen, så hele firmaet kan køre på samme konto for 199 kr om måneden. Alle rapporter samles ét sted, og du kan se hvem der har udført hvilke servicebesøg.
+                Nej, Billederapport har ingen digital underskrift. Rapporten viser dato, og hvem der har udført arbejdet, og appen viser, hvornår den sidst er sendt til kunden. Har I aftalt en underskrift, så tag den på papir.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span class="faq-q">Kræver appen netforbindelse?</span>
+                <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
+                  <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </summary>
+              <p>
+                Ja, regn med at skulle have forbindelse, når du opretter og udfylder rapporten. Er der ikke signal i teknikrummet, så tag billederne med telefonens kamera, og læg dem ind med “Vælg fra billeder”, når du er ude igen.
               </p>
             </details>
 
@@ -1811,19 +2049,19 @@ button {
                 </svg>
               </summary>
               <p>
-                199 kr om måneden ekskl. moms — én pris med alt inkluderet, uanset hvor mange rapporter du laver, og hvor mange brugere I er. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding, så du kan opsige når du vil.
+                199 kr om måneden ekskl. moms, uanset hvor mange brugere I er, og hvor mange rapporter I laver. Du prøver gratis i 14 dage uden at indtaste et kort, og der er ingen binding.
               </p>
             </details>
 
             <details class="faq-item">
               <summary>
-                <span class="faq-q">Er det GDPR-venligt?</span>
+                <span class="faq-q">Hvor ligger vores kundedata?</span>
                 <svg class="faq-chev" aria-hidden="true" viewBox="0 0 20 20" width="20" height="20">
                   <path d="M5 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </summary>
               <p>
-                Ja. Alle billeder og kundedata hostes i EU, og du indgår en databehandleraftale ved oprettelse af firma-konto. Du kan til enhver tid eksportere eller slette alle rapporter med ét klik — vigtigt når du dokumenterer arbejde hjemme hos private kunder.
+                Billeder og kundedata hostes i EU, og der indgås en databehandleraftale, når I opretter firmaets konto. Data bliver ikke solgt.
               </p>
             </details>
           </div>
@@ -1873,7 +2111,7 @@ button {
             <span class="brand-name">Billederapport</span>
           </a>
           <p class="footer-tag">
-            Fotorapporter direkte på telefonen — offline-klar og nem at dele.
+            Fotorapporter direkte på telefonen, nemme at dele.
           </p>
           <p class="footer-org">
             12F ApS, CVR <span class="cvr">45362957</span><br />
